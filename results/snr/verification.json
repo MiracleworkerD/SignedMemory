@@ -1,0 +1,8 @@
+{
+  "whole_problem_weighted_SNR_matches_explicit_replication": "passed",
+  "constant_nondiscrimination_zero_and_perfect_zero_variance_undefined": "passed",
+  "positive_affine_invariance_and_signed_orientation": "passed",
+  "finite_adapter_vs_exhaustive_path_class_midpoints_and_dense_Fisher": "passed",
+  "nonbinary_constant_unequal_class_sizes": "passed",
+  "weighted_constant_and_variable_scores_match_explicit_replication": "passed"
+}

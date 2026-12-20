@@ -1,0 +1,3329 @@
+{
+  "setting": "prefix_prm_gsm",
+  "draws": 10000,
+  "seed": 20761011,
+  "independent_of_primary_bootstrap_draws": true,
+  "seconds": 123.84013652801514,
+  "band": {
+    "setting_max_t_critical": 3.1588281509733647,
+    "four_setting_max_t_critical": 3.642868417347003,
+    "six_setting_max_t_critical": 3.7449514800285524,
+    "two_setting_max_t_critical": 3.42466073603248,
+    "family": "all evaluated methods x 2 metrics x 3 reference differences; two/four/six-setting bands use Bonferroni at setting level; six-setting family is four local probes plus two frozen PRM streams",
+    "interpretation": "Exploratory bootstrap bands conditional on fixed fitted models, not confirmatory post-selection inference"
+  },
+  "summary": {
+    "per_step": {
+      "auc": 0.8740084818410014,
+      "auc_ci95": [
+        0.8592967130902898,
+        0.8879907406669768
+      ],
+      "auc_delta_per_step": 0.0,
+      "auc_delta_per_step_ci95": [
+        0.0,
+        0.0
+      ],
+      "auc_delta_per_step_simultaneous95": [
+        0.0,
+        0.0
+      ],
+      "auc_delta_per_step_four_setting95": [
+        0.0,
+        0.0
+      ],
+      "auc_delta_per_step_six_setting95": [
+        0.0,
+        0.0
+      ],
+      "auc_delta_per_step_two_setting95": [
+        0.0,
+        0.0
+      ],
+      "auc_delta_tuned_ewma": -0.020209509285248894,
+      "auc_delta_tuned_ewma_ci95": [
+        -0.02615133155472776,
+        -0.014711842311732663
+      ],
+      "auc_delta_tuned_ewma_simultaneous95": [
+        -0.029413560026818133,
+        -0.011005458543679656
+      ],
+      "auc_delta_tuned_ewma_four_setting95": [
+        -0.03082393468467752,
+        -0.00959508388582027
+      ],
+      "auc_delta_tuned_ewma_six_setting95": [
+        -0.031121379700319238,
+        -0.009297638870178551
+      ],
+      "auc_delta_tuned_ewma_two_setting95": [
+        -0.0301881310020998,
+        -0.010230887568397991
+      ],
+      "auc_delta_tuned_ewma_position": -0.0183763523974676,
+      "auc_delta_tuned_ewma_position_ci95": [
+        -0.025749330448479324,
+        -0.011395358615065236
+      ],
+      "auc_delta_tuned_ewma_position_simultaneous95": [
+        -0.02984234529893312,
+        -0.0069103594960020776
+      ],
+      "auc_delta_tuned_ewma_position_four_setting95": [
+        -0.03159932668348658,
+        -0.005153378111448621
+      ],
+      "auc_delta_tuned_ewma_position_six_setting95": [
+        -0.03196987032059638,
+        -0.004782834474338818
+      ],
+      "auc_delta_tuned_ewma_position_two_setting95": [
+        -0.030807271020621026,
+        -0.005945433774314172
+      ],
+      "position_auc": 0.8885414504246751,
+      "position_auc_ci95": [
+        0.8736579439116324,
+        0.9032345945525647
+      ],
+      "position_auc_delta_per_step": 0.0,
+      "position_auc_delta_per_step_ci95": [
+        0.0,
+        0.0
+      ],
+      "position_auc_delta_per_step_simultaneous95": [
+        0.0,
+        0.0
+      ],
+      "position_auc_delta_per_step_four_setting95": [
+        0.0,
+        0.0
+      ],
+      "position_auc_delta_per_step_six_setting95": [
+        0.0,
+        0.0
+      ],
+      "position_auc_delta_per_step_two_setting95": [
+        0.0,
+        0.0
+      ],
+      "position_auc_delta_tuned_ewma": -0.017713966140456394,
+      "position_auc_delta_tuned_ewma_ci95": [
+        -0.022913454134731157,
+        -0.012672130798564473
+      ],
+      "position_auc_delta_tuned_ewma_simultaneous95": [
+        -0.02607920119896572,
+        -0.00934873108194707
+      ],
+      "position_auc_delta_tuned_ewma_four_setting95": [
+        -0.02736104066995791,
+        -0.008066891610954875
+      ],
+      "position_auc_delta_tuned_ewma_six_setting95": [
+        -0.027631377888068548,
+        -0.0077965543928442405
+      ],
+      "position_auc_delta_tuned_ewma_two_setting95": [
+        -0.02678318126813961,
+        -0.008644751012773176
+      ],
+      "position_auc_delta_tuned_ewma_position": -0.017453267981307308,
+      "position_auc_delta_tuned_ewma_position_ci95": [
+        -0.02338996467720183,
+        -0.011648861182112138
+      ],
+      "position_auc_delta_tuned_ewma_position_simultaneous95": [
+        -0.026918437006602278,
+        -0.007988098956012338
+      ],
+      "position_auc_delta_tuned_ewma_position_four_setting95": [
+        -0.02836882389607695,
+        -0.006537712066537665
+      ],
+      "position_auc_delta_tuned_ewma_position_six_setting95": [
+        -0.028674707406265026,
+        -0.00623182855634959
+      ],
+      "position_auc_delta_tuned_ewma_position_two_setting95": [
+        -0.027714982506945592,
+        -0.007191553455669023
+      ]
+    },
+    "ewma_0.5": {
+      "auc": 0.8942179911262503,
+      "auc_ci95": [
+        0.8802800223327023,
+        0.9078970451976934
+      ],
+      "auc_delta_per_step": 0.020209509285248894,
+      "auc_delta_per_step_ci95": [
+        0.014711842311732662,
+        0.02615133155472776
+      ],
+      "auc_delta_per_step_simultaneous95": [
+        0.011005458543679656,
+        0.029413560026818133
+      ],
+      "auc_delta_per_step_four_setting95": [
+        0.00959508388582027,
+        0.03082393468467752
+      ],
+      "auc_delta_per_step_six_setting95": [
+        0.009297638870178551,
+        0.031121379700319238
+      ],
+      "auc_delta_per_step_two_setting95": [
+        0.010230887568397991,
+        0.0301881310020998
+      ],
+      "auc_delta_tuned_ewma": 0.0,
+      "auc_delta_tuned_ewma_ci95": [
+        0.0,
+        0.0
+      ],
+      "auc_delta_tuned_ewma_simultaneous95": [
+        0.0,
+        0.0
+      ],
+      "auc_delta_tuned_ewma_four_setting95": [
+        0.0,
+        0.0
+      ],
+      "auc_delta_tuned_ewma_six_setting95": [
+        0.0,
+        0.0
+      ],
+      "auc_delta_tuned_ewma_two_setting95": [
+        0.0,
+        0.0
+      ],
+      "auc_delta_tuned_ewma_position": 0.0018331568877812954,
+      "auc_delta_tuned_ewma_position_ci95": [
+        -6.787805045440075e-05,
+        0.0036902281202626313
+      ],
+      "auc_delta_tuned_ewma_position_simultaneous95": [
+        -0.0011847822625421678,
+        0.004851096038104758
+      ],
+      "auc_delta_tuned_ewma_position_four_setting95": [
+        -0.001647233526240026,
+        0.005313547301802617
+      ],
+      "auc_delta_tuned_ewma_position_six_setting95": [
+        -0.00174476351417452,
+        0.005411077289737111
+      ],
+      "auc_delta_tuned_ewma_position_two_setting95": [
+        -0.001438758271219432,
+        0.005105072046782023
+      ],
+      "position_auc": 0.9062554165651315,
+      "position_auc_ci95": [
+        0.8916221281835687,
+        0.9204788400060626
+      ],
+      "position_auc_delta_per_step": 0.017713966140456394,
+      "position_auc_delta_per_step_ci95": [
+        0.012672130798564468,
+        0.022913454134731157
+      ],
+      "position_auc_delta_per_step_simultaneous95": [
+        0.00934873108194707,
+        0.02607920119896572
+      ],
+      "position_auc_delta_per_step_four_setting95": [
+        0.008066891610954875,
+        0.02736104066995791
+      ],
+      "position_auc_delta_per_step_six_setting95": [
+        0.0077965543928442405,
+        0.027631377888068548
+      ],
+      "position_auc_delta_per_step_two_setting95": [
+        0.008644751012773176,
+        0.02678318126813961
+      ],
+      "position_auc_delta_tuned_ewma": 0.0,
+      "position_auc_delta_tuned_ewma_ci95": [
+        0.0,
+        0.0
+      ],
+      "position_auc_delta_tuned_ewma_simultaneous95": [
+        0.0,
+        0.0
+      ],
+      "position_auc_delta_tuned_ewma_four_setting95": [
+        0.0,
+        0.0
+      ],
+      "position_auc_delta_tuned_ewma_six_setting95": [
+        0.0,
+        0.0
+      ],
+      "position_auc_delta_tuned_ewma_two_setting95": [
+        0.0,
+        0.0
+      ],
+      "position_auc_delta_tuned_ewma_position": 0.00026069815914908645,
+      "position_auc_delta_tuned_ewma_position_ci95": [
+        -0.0009054569101921373,
+        0.0014537676689848477
+      ],
+      "position_auc_delta_tuned_ewma_position_simultaneous95": [
+        -0.0016346613123731431,
+        0.002156057630671316
+      ],
+      "position_auc_delta_tuned_ewma_position_four_setting95": [
+        -0.0019250950617326077,
+        0.0024464913800307806
+      ],
+      "position_auc_delta_tuned_ewma_position_six_setting95": [
+        -0.001986346921754132,
+        0.002507743240052305
+      ],
+      "position_auc_delta_tuned_ewma_position_two_setting95": [
+        -0.0017941661299352434,
+        0.0023155624482334163
+      ]
+    },
+    "theory_balanced": {
+      "auc": 0.8936027360760033,
+      "auc_ci95": [
+        0.8796977598061633,
+        0.9071144147567135
+      ],
+      "auc_delta_per_step": 0.01959425423500183,
+      "auc_delta_per_step_ci95": [
+        0.014724595317203899,
+        0.02482042334658878
+      ],
+      "auc_delta_per_step_simultaneous95": [
+        0.01151246679069742,
+        0.027676041679306238
+      ],
+      "auc_delta_per_step_four_setting95": [
+        0.010274061166728665,
+        0.02891444730327499
+      ],
+      "auc_delta_per_step_six_setting95": [
+        0.010012884054576596,
+        0.02917562441542706
+      ],
+      "auc_delta_per_step_two_setting95": [
+        0.010832340381302298,
+        0.02835616808870136
+      ],
+      "auc_delta_tuned_ewma": -0.0006152550502470655,
+      "auc_delta_tuned_ewma_ci95": [
+        -0.0015173429998795562,
+        0.00025473139775627704
+      ],
+      "auc_delta_tuned_ewma_simultaneous95": [
+        -0.002034690060787458,
+        0.0008041799602933272
+      ],
+      "auc_delta_tuned_ewma_four_setting95": [
+        -0.0022521959420081024,
+        0.0010216858415139714
+      ],
+      "auc_delta_tuned_ewma_six_setting95": [
+        -0.002298067469748138,
+        0.0010675573692540072
+      ],
+      "auc_delta_tuned_ewma_two_setting95": [
+        -0.0021541432441013696,
+        0.0009236331436072386
+      ],
+      "auc_delta_tuned_ewma_position": 0.0012179018375342299,
+      "auc_delta_tuned_ewma_position_ci95": [
+        -0.001439788473223999,
+        0.0038015948338395176
+      ],
+      "auc_delta_tuned_ewma_position_simultaneous95": [
+        -0.0029562386302823236,
+        0.005392042305350783
+      ],
+      "auc_delta_tuned_ewma_position_four_setting95": [
+        -0.003595859390690047,
+        0.006031663065758507
+      ],
+      "auc_delta_tuned_ewma_position_six_setting95": [
+        -0.003730754048661994,
+        0.006166557723730454
+      ],
+      "auc_delta_tuned_ewma_position_two_setting95": [
+        -0.0033075152740014886,
+        0.005743318949069948
+      ],
+      "position_auc": 0.9057056766434279,
+      "position_auc_ci95": [
+        0.8911339938965419,
+        0.9199027191232725
+      ],
+      "position_auc_delta_per_step": 0.0171642262187528,
+      "position_auc_delta_per_step_ci95": [
+        0.012512386729287953,
+        0.021921634969351796
+      ],
+      "position_auc_delta_per_step_simultaneous95": [
+        0.009569986194862719,
+        0.024758466242642878
+      ],
+      "position_auc_delta_per_step_four_setting95": [
+        0.008406289473046308,
+        0.02592216296445929
+      ],
+      "position_auc_delta_per_step_six_setting95": [
+        0.00816086830946113,
+        0.026167584128044465
+      ],
+      "position_auc_delta_per_step_two_setting95": [
+        0.008930889555025563,
+        0.025397562882480032
+      ],
+      "position_auc_delta_tuned_ewma": -0.0005497399217035959,
+      "position_auc_delta_tuned_ewma_ci95": [
+        -0.001376386083494638,
+        0.000268373730031282
+      ],
+      "position_auc_delta_tuned_ewma_simultaneous95": [
+        -0.0018576795572553286,
+        0.0007581997138481368
+      ],
+      "position_auc_delta_tuned_ewma_four_setting95": [
+        -0.0020581005422962585,
+        0.0009586206988890667
+      ],
+      "position_auc_delta_tuned_ewma_six_setting95": [
+        -0.002100368901769555,
+        0.001000889058362363
+      ],
+      "position_auc_delta_tuned_ewma_two_setting95": [
+        -0.001967749797800974,
+        0.0008682699543937822
+      ],
+      "position_auc_delta_tuned_ewma_position": -0.0002890417625545094,
+      "position_auc_delta_tuned_ewma_position_ci95": [
+        -0.001965346176602972,
+        0.0013945156778186333
+      ],
+      "position_auc_delta_tuned_ewma_position_simultaneous95": [
+        -0.0030031253832322673,
+        0.0024250418581232484
+      ],
+      "position_auc_delta_tuned_ewma_position_four_setting95": [
+        -0.003419015610849866,
+        0.002840932085740847
+      ],
+      "position_auc_delta_tuned_ewma_position_six_setting95": [
+        -0.0035067259753048742,
+        0.0029286424501958554
+      ],
+      "position_auc_delta_tuned_ewma_position_two_setting95": [
+        -0.003231530294948991,
+        0.002653446769839972
+      ]
+    },
+    "theory_stationary": {
+      "auc": 0.8941412484706779,
+      "auc_ci95": [
+        0.8801795634819932,
+        0.9078195953362351
+      ],
+      "auc_delta_per_step": 0.020132766629676446,
+      "auc_delta_per_step_ci95": [
+        0.014303825509600632,
+        0.02634682019390781
+      ],
+      "auc_delta_per_step_simultaneous95": [
+        0.010430673600232048,
+        0.029834859659120846
+      ],
+      "auc_delta_per_step_four_setting95": [
+        0.008943981868392506,
+        0.031321551390960385
+      ],
+      "auc_delta_per_step_six_setting95": [
+        0.008630441744165803,
+        0.03163509151518709
+      ],
+      "auc_delta_per_step_two_setting95": [
+        0.009614189655163212,
+        0.030651343604189682
+      ],
+      "auc_delta_tuned_ewma": -7.674265557244819e-05,
+      "auc_delta_tuned_ewma_ci95": [
+        -0.000554194676722991,
+        0.0003858364106038514
+      ],
+      "auc_delta_tuned_ewma_simultaneous95": [
+        -0.0008323491815920881,
+        0.0006788638704471917
+      ],
+      "auc_delta_tuned_ewma_four_setting95": [
+        -0.000948133886124212,
+        0.0007946485749793156
+      ],
+      "auc_delta_tuned_ewma_six_setting95": [
+        -0.000972552634049604,
+        0.0008190673229047076
+      ],
+      "auc_delta_tuned_ewma_two_setting95": [
+        -0.0008959375841575914,
+        0.000742452273012695
+      ],
+      "auc_delta_tuned_ewma_position": 0.0017564142322088472,
+      "auc_delta_tuned_ewma_position_ci95": [
+        0.00020893104768367755,
+        0.0032646571276161536
+      ],
+      "auc_delta_tuned_ewma_position_simultaneous95": [
+        -0.0006932424273623046,
+        0.004206070891779999
+      ],
+      "auc_delta_tuned_ewma_position_four_setting95": [
+        -0.0010686134210826834,
+        0.004581441885500378
+      ],
+      "auc_delta_tuned_ewma_position_six_setting95": [
+        -0.001147778365288407,
+        0.004660606829706102
+      ],
+      "auc_delta_tuned_ewma_position_two_setting95": [
+        -0.0008993943708038672,
+        0.0044122228352215615
+      ],
+      "position_auc": 0.9063263488507184,
+      "position_auc_ci95": [
+        0.8916711069727237,
+        0.9205299168186573
+      ],
+      "position_auc_delta_per_step": 0.01778489842604325,
+      "position_auc_delta_per_step_ci95": [
+        0.012564085086625598,
+        0.023183080983173412
+      ],
+      "position_auc_delta_per_step_simultaneous95": [
+        0.009154195241407752,
+        0.026415601610678748
+      ],
+      "position_auc_delta_per_step_four_setting95": [
+        0.007831676994508032,
+        0.027738119857578465
+      ],
+      "position_auc_delta_per_step_six_setting95": [
+        0.007552760709077467,
+        0.02801703614300903
+      ],
+      "position_auc_delta_per_step_two_setting95": [
+        0.008427874584254366,
+        0.027141922267832134
+      ],
+      "position_auc_delta_tuned_ewma": 7.093228558685549e-05,
+      "position_auc_delta_tuned_ewma_ci95": [
+        -0.00033689861641282017,
+        0.0004747393496018715
+      ],
+      "position_auc_delta_tuned_ewma_simultaneous95": [
+        -0.0005870009114705509,
+        0.0007288654826442619
+      ],
+      "position_auc_delta_tuned_ewma_four_setting95": [
+        -0.0006878187289455516,
+        0.0008296833001192626
+      ],
+      "position_auc_delta_tuned_ewma_six_setting95": [
+        -0.0007090809922234027,
+        0.0008509455633971137
+      ],
+      "position_auc_delta_tuned_ewma_two_setting95": [
+        -0.0006423695716859174,
+        0.0007842341428596284
+      ],
+      "position_auc_delta_tuned_ewma_position": 0.00033163044473594194,
+      "position_auc_delta_tuned_ewma_position_ci95": [
+        -0.0006398348705262013,
+        0.0013446387374372757
+      ],
+      "position_auc_delta_tuned_ewma_position_simultaneous95": [
+        -0.0012751468740654776,
+        0.0019384077635373614
+      ],
+      "position_auc_delta_tuned_ewma_position_four_setting95": [
+        -0.0015213599898869585,
+        0.0021846208793588427
+      ],
+      "position_auc_delta_tuned_ewma_position_six_setting95": [
+        -0.0015732858123474031,
+        0.002236546701819287
+      ],
+      "position_auc_delta_tuned_ewma_position_two_setting95": [
+        -0.001410365932481086,
+        0.00207362682195297
+      ]
+    },
+    "tuned_ewma": {
+      "auc": 0.8942179911262503,
+      "auc_ci95": [
+        0.8802800223327023,
+        0.9078970451976934
+      ],
+      "auc_delta_per_step": 0.020209509285248894,
+      "auc_delta_per_step_ci95": [
+        0.014711842311732662,
+        0.02615133155472776
+      ],
+      "auc_delta_per_step_simultaneous95": [
+        0.011005458543679656,
+        0.029413560026818133
+      ],
+      "auc_delta_per_step_four_setting95": [
+        0.00959508388582027,
+        0.03082393468467752
+      ],
+      "auc_delta_per_step_six_setting95": [
+        0.009297638870178551,
+        0.031121379700319238
+      ],
+      "auc_delta_per_step_two_setting95": [
+        0.010230887568397991,
+        0.0301881310020998
+      ],
+      "auc_delta_tuned_ewma": 0.0,
+      "auc_delta_tuned_ewma_ci95": [
+        0.0,
+        0.0
+      ],
+      "auc_delta_tuned_ewma_simultaneous95": [
+        0.0,
+        0.0
+      ],
+      "auc_delta_tuned_ewma_four_setting95": [
+        0.0,
+        0.0
+      ],
+      "auc_delta_tuned_ewma_six_setting95": [
+        0.0,
+        0.0
+      ],
+      "auc_delta_tuned_ewma_two_setting95": [
+        0.0,
+        0.0
+      ],
+      "auc_delta_tuned_ewma_position": 0.0018331568877812954,
+      "auc_delta_tuned_ewma_position_ci95": [
+        -6.787805045440075e-05,
+        0.0036902281202626313
+      ],
+      "auc_delta_tuned_ewma_position_simultaneous95": [
+        -0.0011847822625421678,
+        0.004851096038104758
+      ],
+      "auc_delta_tuned_ewma_position_four_setting95": [
+        -0.001647233526240026,
+        0.005313547301802617
+      ],
+      "auc_delta_tuned_ewma_position_six_setting95": [
+        -0.00174476351417452,
+        0.005411077289737111
+      ],
+      "auc_delta_tuned_ewma_position_two_setting95": [
+        -0.001438758271219432,
+        0.005105072046782023
+      ],
+      "position_auc": 0.9062554165651315,
+      "position_auc_ci95": [
+        0.8916221281835687,
+        0.9204788400060626
+      ],
+      "position_auc_delta_per_step": 0.017713966140456394,
+      "position_auc_delta_per_step_ci95": [
+        0.012672130798564468,
+        0.022913454134731157
+      ],
+      "position_auc_delta_per_step_simultaneous95": [
+        0.00934873108194707,
+        0.02607920119896572
+      ],
+      "position_auc_delta_per_step_four_setting95": [
+        0.008066891610954875,
+        0.02736104066995791
+      ],
+      "position_auc_delta_per_step_six_setting95": [
+        0.0077965543928442405,
+        0.027631377888068548
+      ],
+      "position_auc_delta_per_step_two_setting95": [
+        0.008644751012773176,
+        0.02678318126813961
+      ],
+      "position_auc_delta_tuned_ewma": 0.0,
+      "position_auc_delta_tuned_ewma_ci95": [
+        0.0,
+        0.0
+      ],
+      "position_auc_delta_tuned_ewma_simultaneous95": [
+        0.0,
+        0.0
+      ],
+      "position_auc_delta_tuned_ewma_four_setting95": [
+        0.0,
+        0.0
+      ],
+      "position_auc_delta_tuned_ewma_six_setting95": [
+        0.0,
+        0.0
+      ],
+      "position_auc_delta_tuned_ewma_two_setting95": [
+        0.0,
+        0.0
+      ],
+      "position_auc_delta_tuned_ewma_position": 0.00026069815914908645,
+      "position_auc_delta_tuned_ewma_position_ci95": [
+        -0.0009054569101921373,
+        0.0014537676689848477
+      ],
+      "position_auc_delta_tuned_ewma_position_simultaneous95": [
+        -0.0016346613123731431,
+        0.002156057630671316
+      ],
+      "position_auc_delta_tuned_ewma_position_four_setting95": [
+        -0.0019250950617326077,
+        0.0024464913800307806
+      ],
+      "position_auc_delta_tuned_ewma_position_six_setting95": [
+        -0.001986346921754132,
+        0.002507743240052305
+      ],
+      "position_auc_delta_tuned_ewma_position_two_setting95": [
+        -0.0017941661299352434,
+        0.0023155624482334163
+      ]
+    },
+    "finite_lmmse": {
+      "auc": 0.9201315900493521,
+      "auc_ci95": [
+        0.9080543996058614,
+        0.9320871621561103
+      ],
+      "auc_delta_per_step": 0.04612310820835064,
+      "auc_delta_per_step_ci95": [
+        0.039834818671927105,
+        0.05308301777139136
+      ],
+      "auc_delta_per_step_simultaneous95": [
+        0.035359640781766045,
+        0.05688657563493523
+      ],
+      "auc_delta_per_step_four_setting95": [
+        0.03371031027334235,
+        0.05853590614335893
+      ],
+      "auc_delta_per_step_six_setting95": [
+        0.033362469977047574,
+        0.0588837464396537
+      ],
+      "auc_delta_per_step_two_setting95": [
+        0.03445383640322558,
+        0.0577923800134757
+      ],
+      "auc_delta_tuned_ewma": 0.025913598923101744,
+      "auc_delta_tuned_ewma_ci95": [
+        0.02087745987090337,
+        0.03142624527658338
+      ],
+      "auc_delta_tuned_ewma_simultaneous95": [
+        0.017395349201032258,
+        0.03443184864517123
+      ],
+      "auc_delta_tuned_ewma_four_setting95": [
+        0.01609006266202343,
+        0.035737135184180056
+      ],
+      "auc_delta_tuned_ewma_six_setting95": [
+        0.01581478050713724,
+        0.03601241733906625
+      ],
+      "auc_delta_tuned_ewma_two_setting95": [
+        0.01667849211493245,
+        0.03514870573127104
+      ],
+      "auc_delta_tuned_ewma_position": 0.02774675581088304,
+      "auc_delta_tuned_ewma_position_ci95": [
+        0.022140195156368062,
+        0.03376875602796575
+      ],
+      "auc_delta_tuned_ewma_position_simultaneous95": [
+        0.018361865124892074,
+        0.037131646496874005
+      ],
+      "auc_delta_tuned_ewma_position_four_setting95": [
+        0.016923779616462385,
+        0.0385697320053037
+      ],
+      "auc_delta_tuned_ewma_position_six_setting95": [
+        0.016620490441373106,
+        0.03887302118039297
+      ],
+      "auc_delta_tuned_ewma_position_two_setting95": [
+        0.017572075483823616,
+        0.037921436137942466
+      ],
+      "position_auc": 0.9057824595774541,
+      "position_auc_ci95": [
+        0.8912073427050983,
+        0.919844805686904
+      ],
+      "position_auc_delta_per_step": 0.01724100915277893,
+      "position_auc_delta_per_step_ci95": [
+        0.012729683488636599,
+        0.021957571870157445
+      ],
+      "position_auc_delta_per_step_simultaneous95": [
+        0.00976011636142225,
+        0.024721901944135607
+      ],
+      "position_auc_delta_per_step_four_setting95": [
+        0.008613788303555246,
+        0.025868230002002612
+      ],
+      "position_auc_delta_per_step_six_setting95": [
+        0.008372030154255894,
+        0.026109988151301965
+      ],
+      "position_auc_delta_per_step_two_setting95": [
+        0.009130558508246964,
+        0.025351459797310898
+      ],
+      "position_auc_delta_tuned_ewma": -0.0004729569876774642,
+      "position_auc_delta_tuned_ewma_ci95": [
+        -0.0014752398228431995,
+        0.0005213927131744037
+      ],
+      "position_auc_delta_tuned_ewma_simultaneous95": [
+        -0.0020783619211929318,
+        0.0011324479458380034
+      ],
+      "position_auc_delta_tuned_ewma_four_setting95": [
+        -0.0023243647407565505,
+        0.001378450765401622
+      ],
+      "position_auc_delta_tuned_ewma_six_setting95": [
+        -0.002376246212183487,
+        0.0014303322368285588
+      ],
+      "position_auc_delta_tuned_ewma_two_setting95": [
+        -0.0022134654859156814,
+        0.0012675515105607532
+      ],
+      "position_auc_delta_tuned_ewma_position": -0.00021225882852837774,
+      "position_auc_delta_tuned_ewma_position_ci95": [
+        -0.0020839341295009334,
+        0.0016215509722193762
+      ],
+      "position_auc_delta_tuned_ewma_position_simultaneous95": [
+        -0.003165431516733868,
+        0.0027409138596771127
+      ],
+      "position_auc_delta_tuned_ewma_position_four_setting95": [
+        -0.0036179583483077434,
+        0.003193440691250988
+      ],
+      "position_auc_delta_tuned_ewma_position_six_setting95": [
+        -0.0037133952946153876,
+        0.003288877637558632
+      ],
+      "position_auc_delta_tuned_ewma_position_two_setting95": [
+        -0.003413957075045654,
+        0.0029894394179888987
+      ]
+    },
+    "hmm": {
+      "auc": 0.9202813909718724,
+      "auc_ci95": [
+        0.9078641077249554,
+        0.9326629877611993
+      ],
+      "auc_delta_per_step": 0.04627290913087101,
+      "auc_delta_per_step_ci95": [
+        0.039510722019064214,
+        0.05372333819163019
+      ],
+      "auc_delta_per_step_simultaneous95": [
+        0.034793485211415454,
+        0.057752333050326565
+      ],
+      "auc_delta_per_step_four_setting95": [
+        0.03303444573657824,
+        0.05951137252516378
+      ],
+      "auc_delta_per_step_six_setting95": [
+        0.03266346805260491,
+        0.05988235020913711
+      ],
+      "auc_delta_per_step_two_setting95": [
+        0.03382742919644737,
+        0.05871838906529465
+      ],
+      "auc_delta_tuned_ewma": 0.026063399845622115,
+      "auc_delta_tuned_ewma_ci95": [
+        0.021068569021186707,
+        0.03152866288120578
+      ],
+      "auc_delta_tuned_ewma_simultaneous95": [
+        0.017592856566335087,
+        0.03453394312490914
+      ],
+      "auc_delta_tuned_ewma_four_setting95": [
+        0.016294880282322254,
+        0.035831919408921976
+      ],
+      "auc_delta_tuned_ewma_six_setting95": [
+        0.016021139844666667,
+        0.03610565984657756
+      ],
+      "auc_delta_tuned_ewma_two_setting95": [
+        0.016880014237101653,
+        0.03524678545414257
+      ],
+      "auc_delta_tuned_ewma_position": 0.02789655673340341,
+      "auc_delta_tuned_ewma_position_ci95": [
+        0.022581428723452385,
+        0.03361254999788673
+      ],
+      "auc_delta_tuned_ewma_position_simultaneous95": [
+        0.018893635498267905,
+        0.036899477968538916
+      ],
+      "auc_delta_tuned_ewma_position_four_setting95": [
+        0.017514080744251585,
+        0.038279032722555235
+      ],
+      "auc_delta_tuned_ewma_position_six_setting95": [
+        0.017223135580780067,
+        0.03856997788602676
+      ],
+      "auc_delta_tuned_ewma_position_two_setting95": [
+        0.01813599066586947,
+        0.03765712280093735
+      ],
+      "position_auc": 0.9060186540462245,
+      "position_auc_ci95": [
+        0.8913236688142694,
+        0.9204113356276683
+      ],
+      "position_auc_delta_per_step": 0.017477203621549364,
+      "position_auc_delta_per_step_ci95": [
+        0.012475652046682184,
+        0.022710975267124473
+      ],
+      "position_auc_delta_per_step_simultaneous95": [
+        0.009169457156165867,
+        0.02578495008693286
+      ],
+      "position_auc_delta_per_step_four_setting95": [
+        0.007896426899413927,
+        0.0270579803436848
+      ],
+      "position_auc_delta_per_step_six_setting95": [
+        0.007627947525850401,
+        0.027326459717248328
+      ],
+      "position_auc_delta_per_step_two_setting95": [
+        0.008470315065062208,
+        0.02648409217803652
+      ],
+      "position_auc_delta_tuned_ewma": -0.00023676251890702993,
+      "position_auc_delta_tuned_ewma_ci95": [
+        -0.0015820353273277576,
+        0.0010845721284859797
+      ],
+      "position_auc_delta_tuned_ewma_simultaneous95": [
+        -0.002371604238414257,
+        0.001898079200600197
+      ],
+      "position_auc_delta_tuned_ewma_four_setting95": [
+        -0.002698734840393164,
+        0.002225209802579104
+      ],
+      "position_auc_delta_tuned_ewma_six_setting95": [
+        -0.0027677259885822442,
+        0.0022942009507681844
+      ],
+      "position_auc_delta_tuned_ewma_two_setting95": [
+        -0.0025512627908473103,
+        0.0020777377530332504
+      ],
+      "position_auc_delta_tuned_ewma_position": 2.3935640242056522e-05,
+      "position_auc_delta_tuned_ewma_position_ci95": [
+        -0.0016807009945999402,
+        0.0017620338561410043
+      ],
+      "position_auc_delta_tuned_ewma_position_simultaneous95": [
+        -0.0027382927489855505,
+        0.0027861640294696635
+      ],
+      "position_auc_delta_tuned_ewma_position_four_setting95": [
+        -0.003161560398064391,
+        0.003209431678548504
+      ],
+      "position_auc_delta_tuned_ewma_position_six_setting95": [
+        -0.0032508266450146685,
+        0.0032986979254987815
+      ],
+      "position_auc_delta_tuned_ewma_position_two_setting95": [
+        -0.002970749305068155,
+        0.003018620585552268
+      ]
+    },
+    "position_prior": {
+      "auc": 0.6896872566197979,
+      "auc_ci95": [
+        0.6713961646813588,
+        0.7092628500161926
+      ],
+      "auc_delta_per_step": -0.18432122522120353,
+      "auc_delta_per_step_ci95": [
+        -0.20953319281351215,
+        -0.15780417025345886
+      ],
+      "auc_delta_per_step_simultaneous95": [
+        -0.2256177194538548,
+        -0.14302473098855226
+      ],
+      "auc_delta_per_step_four_setting95": [
+        -0.23194575159530273,
+        -0.13669669884710434
+      ],
+      "auc_delta_per_step_six_setting95": [
+        -0.23328032011495486,
+        -0.1353621303274522
+      ],
+      "auc_delta_per_step_two_setting95": [
+        -0.2290930442550352,
+        -0.13954940618737185
+      ],
+      "auc_delta_tuned_ewma": -0.20453073450645243,
+      "auc_delta_tuned_ewma_ci95": [
+        -0.2290790696215757,
+        -0.17864999835359263
+      ],
+      "auc_delta_tuned_ewma_simultaneous95": [
+        -0.24507767889369086,
+        -0.163983790119214
+      ],
+      "auc_delta_tuned_ewma_four_setting95": [
+        -0.2512908544207572,
+        -0.15777061459214764
+      ],
+      "auc_delta_tuned_ewma_six_setting95": [
+        -0.25260119992472274,
+        -0.15646026908818209
+      ],
+      "auc_delta_tuned_ewma_two_setting95": [
+        -0.24848992499495043,
+        -0.16057154401795443
+      ],
+      "auc_delta_tuned_ewma_position": -0.20269757761867113,
+      "auc_delta_tuned_ewma_position_ci95": [
+        -0.22746805645868137,
+        -0.17676978716943237
+      ],
+      "auc_delta_tuned_ewma_position_simultaneous95": [
+        -0.24337609370242083,
+        -0.16201906153492143
+      ],
+      "auc_delta_tuned_ewma_position_four_setting95": [
+        -0.24960943050321996,
+        -0.1557857247341223
+      ],
+      "auc_delta_tuned_ewma_position_six_setting95": [
+        -0.2509240279769351,
+        -0.15447112726040718
+      ],
+      "auc_delta_tuned_ewma_position_two_setting95": [
+        -0.24679941227819707,
+        -0.1585957429591452
+      ],
+      "position_auc": 0.5,
+      "position_auc_ci95": [
+        0.5,
+        0.5
+      ],
+      "position_auc_delta_per_step": -0.38854145042467514,
+      "position_auc_delta_per_step_ci95": [
+        -0.4032345945525648,
+        -0.37365794391163243
+      ],
+      "position_auc_delta_per_step_simultaneous95": [
+        -0.41250210540430576,
+        -0.3645807954450445
+      ],
+      "position_auc_delta_per_step_four_setting95": [
+        -0.4161736953941738,
+        -0.36090920545517646
+      ],
+      "position_auc_delta_per_step_six_setting95": [
+        -0.4169480259139974,
+        -0.3601348749353529
+      ],
+      "position_auc_delta_per_step_two_setting95": [
+        -0.41451852495881114,
+        -0.36256437589053914
+      ],
+      "position_auc_delta_tuned_ewma": -0.40625541656513153,
+      "position_auc_delta_tuned_ewma_ci95": [
+        -0.42047884000606267,
+        -0.3916221281835687
+      ],
+      "position_auc_delta_tuned_ewma_simultaneous95": [
+        -0.4292995619262006,
+        -0.38321127120406245
+      ],
+      "position_auc_delta_tuned_ewma_four_setting95": [
+        -0.43283071136701073,
+        -0.37968012176325233
+      ],
+      "position_auc_delta_tuned_ewma_six_setting95": [
+        -0.4335754232737385,
+        -0.3789354098565246
+      ],
+      "position_auc_delta_tuned_ewma_two_setting95": [
+        -0.43123885220697245,
+        -0.3812719809232906
+      ],
+      "position_auc_delta_tuned_ewma_position": -0.40599471840598245,
+      "position_auc_delta_tuned_ewma_position_ci95": [
+        -0.42041323161488986,
+        -0.3911469930726914
+      ],
+      "position_auc_delta_tuned_ewma_position_simultaneous95": [
+        -0.42932126305203255,
+        -0.38266817375993234
+      ],
+      "position_auc_delta_tuned_ewma_position_four_setting95": [
+        -0.4328956857000552,
+        -0.3790937511119097
+      ],
+      "position_auc_delta_tuned_ewma_position_six_setting95": [
+        -0.43364952383414707,
+        -0.3783399129778178
+      ],
+      "position_auc_delta_tuned_ewma_position_two_setting95": [
+        -0.431284318769972,
+        -0.3807051180419929
+      ]
+    },
+    "memoryless_prior": {
+      "auc": 0.9022960145038377,
+      "auc_ci95": [
+        0.8896446994038467,
+        0.9149605493330367
+      ],
+      "auc_delta_per_step": 0.028287532662836234,
+      "auc_delta_per_step_ci95": [
+        0.022518072754000758,
+        0.03466587771463314
+      ],
+      "auc_delta_per_step_simultaneous95": [
+        0.018465791222211245,
+        0.038109274103461224
+      ],
+      "auc_delta_per_step_four_setting95": [
+        0.01696076527082855,
+        0.03961430005484392
+      ],
+      "auc_delta_per_step_six_setting95": [
+        0.016643358498694923,
+        0.039931706826977546
+      ],
+      "auc_delta_per_step_two_setting95": [
+        0.017639238211994764,
+        0.038935827113677705
+      ],
+      "auc_delta_tuned_ewma": 0.00807802337758734,
+      "auc_delta_tuned_ewma_ci95": [
+        0.00015748235399003774,
+        0.01613859212967285
+      ],
+      "auc_delta_tuned_ewma_simultaneous95": [
+        -0.004763165922644105,
+        0.020919212677818787
+      ],
+      "auc_delta_tuned_ewma_four_setting95": [
+        -0.006730874323470864,
+        0.022886921078645546
+      ],
+      "auc_delta_tuned_ewma_six_setting95": [
+        -0.007145859840121154,
+        0.023301906595295834
+      ],
+      "auc_delta_tuned_ewma_two_setting95": [
+        -0.0058438219076371815,
+        0.02199986866281186
+      ],
+      "auc_delta_tuned_ewma_position": 0.009911180265368635,
+      "auc_delta_tuned_ewma_position_ci95": [
+        0.001179805440290882,
+        0.01881321505500121
+      ],
+      "auc_delta_tuned_ewma_position_simultaneous95": [
+        -0.004288468940790047,
+        0.024110829471527317
+      ],
+      "auc_delta_tuned_ewma_position_four_setting95": [
+        -0.00646433975606164,
+        0.02628670028679891
+      ],
+      "auc_delta_tuned_ewma_position_six_setting95": [
+        -0.0069232262831813995,
+        0.02674558681391867
+      ],
+      "auc_delta_tuned_ewma_position_two_setting95": [
+        -0.005483446722105129,
+        0.0253058072528424
+      ],
+      "position_auc": 0.8885414504246751,
+      "position_auc_ci95": [
+        0.8736579439116324,
+        0.9032345945525647
+      ],
+      "position_auc_delta_per_step": 0.0,
+      "position_auc_delta_per_step_ci95": [
+        0.0,
+        0.0
+      ],
+      "position_auc_delta_per_step_simultaneous95": [
+        0.0,
+        0.0
+      ],
+      "position_auc_delta_per_step_four_setting95": [
+        0.0,
+        0.0
+      ],
+      "position_auc_delta_per_step_six_setting95": [
+        0.0,
+        0.0
+      ],
+      "position_auc_delta_per_step_two_setting95": [
+        0.0,
+        0.0
+      ],
+      "position_auc_delta_tuned_ewma": -0.017713966140456394,
+      "position_auc_delta_tuned_ewma_ci95": [
+        -0.022913454134731157,
+        -0.012672130798564473
+      ],
+      "position_auc_delta_tuned_ewma_simultaneous95": [
+        -0.02607920119896572,
+        -0.00934873108194707
+      ],
+      "position_auc_delta_tuned_ewma_four_setting95": [
+        -0.02736104066995791,
+        -0.008066891610954875
+      ],
+      "position_auc_delta_tuned_ewma_six_setting95": [
+        -0.027631377888068548,
+        -0.0077965543928442405
+      ],
+      "position_auc_delta_tuned_ewma_two_setting95": [
+        -0.02678318126813961,
+        -0.008644751012773176
+      ],
+      "position_auc_delta_tuned_ewma_position": -0.017453267981307308,
+      "position_auc_delta_tuned_ewma_position_ci95": [
+        -0.02338996467720183,
+        -0.011648861182112138
+      ],
+      "position_auc_delta_tuned_ewma_position_simultaneous95": [
+        -0.026918437006602278,
+        -0.007988098956012338
+      ],
+      "position_auc_delta_tuned_ewma_position_four_setting95": [
+        -0.02836882389607695,
+        -0.006537712066537665
+      ],
+      "position_auc_delta_tuned_ewma_position_six_setting95": [
+        -0.028674707406265026,
+        -0.00623182855634959
+      ],
+      "position_auc_delta_tuned_ewma_position_two_setting95": [
+        -0.027714982506945592,
+        -0.007191553455669023
+      ]
+    },
+    "fixed_gain": {
+      "auc": 0.9202240256274031,
+      "auc_ci95": [
+        0.9081337555335846,
+        0.932453229121864
+      ],
+      "auc_delta_per_step": 0.04621554378640169,
+      "auc_delta_per_step_ci95": [
+        0.03717167382727018,
+        0.05630371734598176
+      ],
+      "auc_delta_per_step_simultaneous95": [
+        0.030903065074100077,
+        0.0615280224987033
+      ],
+      "auc_delta_per_step_four_setting95": [
+        0.02855667080366177,
+        0.06387441676914161
+      ],
+      "auc_delta_per_step_six_setting95": [
+        0.028061821242530656,
+        0.06436926633027273
+      ],
+      "auc_delta_per_step_two_setting95": [
+        0.029614436631777406,
+        0.06281665094102598
+      ],
+      "auc_delta_tuned_ewma": 0.026006034501152797,
+      "auc_delta_tuned_ewma_ci95": [
+        0.01749522738725797,
+        0.035201140297281296
+      ],
+      "auc_delta_tuned_ewma_simultaneous95": [
+        0.011847169880602259,
+        0.04016489912170333
+      ],
+      "auc_delta_tuned_ewma_four_setting95": [
+        0.009677548655602178,
+        0.042334520346703416
+      ],
+      "auc_delta_tuned_ewma_six_setting95": [
+        0.009219980153778538,
+        0.04279208884852706
+      ],
+      "auc_delta_tuned_ewma_two_setting95": [
+        0.010655624344190855,
+        0.041356444658114735
+      ],
+      "auc_delta_tuned_ewma_position": 0.027839191388934093,
+      "auc_delta_tuned_ewma_position_ci95": [
+        0.01904358275683267,
+        0.037127107987248845
+      ],
+      "auc_delta_tuned_ewma_position_simultaneous95": [
+        0.013278798798433846,
+        0.04239958397943434
+      ],
+      "auc_delta_tuned_ewma_position_four_setting95": [
+        0.01104764978646915,
+        0.04463073299139904
+      ],
+      "auc_delta_tuned_ewma_position_six_setting95": [
+        0.010577105205237029,
+        0.04510127757263116
+      ],
+      "auc_delta_tuned_ewma_position_two_setting95": [
+        0.012053462497497194,
+        0.04362492028037099
+      ],
+      "position_auc": 0.9063263488507184,
+      "position_auc_ci95": [
+        0.8916711069727237,
+        0.9205299168186573
+      ],
+      "position_auc_delta_per_step": 0.01778489842604325,
+      "position_auc_delta_per_step_ci95": [
+        0.012564085086625598,
+        0.023183080983173412
+      ],
+      "position_auc_delta_per_step_simultaneous95": [
+        0.009154195241407752,
+        0.026415601610678748
+      ],
+      "position_auc_delta_per_step_four_setting95": [
+        0.007831676994508032,
+        0.027738119857578465
+      ],
+      "position_auc_delta_per_step_six_setting95": [
+        0.007552760709077467,
+        0.02801703614300903
+      ],
+      "position_auc_delta_per_step_two_setting95": [
+        0.008427874584254366,
+        0.027141922267832134
+      ],
+      "position_auc_delta_tuned_ewma": 7.093228558685549e-05,
+      "position_auc_delta_tuned_ewma_ci95": [
+        -0.00033689861641282017,
+        0.0004747393496018715
+      ],
+      "position_auc_delta_tuned_ewma_simultaneous95": [
+        -0.0005870009114705509,
+        0.0007288654826442619
+      ],
+      "position_auc_delta_tuned_ewma_four_setting95": [
+        -0.0006878187289455516,
+        0.0008296833001192626
+      ],
+      "position_auc_delta_tuned_ewma_six_setting95": [
+        -0.0007090809922234027,
+        0.0008509455633971137
+      ],
+      "position_auc_delta_tuned_ewma_two_setting95": [
+        -0.0006423695716859174,
+        0.0007842341428596284
+      ],
+      "position_auc_delta_tuned_ewma_position": 0.00033163044473594194,
+      "position_auc_delta_tuned_ewma_position_ci95": [
+        -0.0006398348705262013,
+        0.0013446387374372757
+      ],
+      "position_auc_delta_tuned_ewma_position_simultaneous95": [
+        -0.0012751468740654776,
+        0.0019384077635373614
+      ],
+      "position_auc_delta_tuned_ewma_position_four_setting95": [
+        -0.0015213599898869585,
+        0.0021846208793588427
+      ],
+      "position_auc_delta_tuned_ewma_position_six_setting95": [
+        -0.0015732858123474031,
+        0.002236546701819287
+      ],
+      "position_auc_delta_tuned_ewma_position_two_setting95": [
+        -0.001410365932481086,
+        0.00207362682195297
+      ]
+    },
+    "ar1_balanced": {
+      "auc": 0.8912048712494329,
+      "auc_ci95": [
+        0.8772108946475538,
+        0.9046474954220847
+      ],
+      "auc_delta_per_step": 0.01719638940843149,
+      "auc_delta_per_step_ci95": [
+        0.013500191360118935,
+        0.0211876018147171
+      ],
+      "auc_delta_per_step_simultaneous95": [
+        0.011064594021416484,
+        0.023328184795446495
+      ],
+      "auc_delta_per_step_four_setting95": [
+        0.010124993723260088,
+        0.02426778509360289
+      ],
+      "auc_delta_per_step_six_setting95": [
+        0.009926834018798101,
+        0.024465944798064878
+      ],
+      "auc_delta_per_step_two_setting95": [
+        0.01054857005908682,
+        0.02384420875777616
+      ],
+      "auc_delta_tuned_ewma": -0.003013119876817405,
+      "auc_delta_tuned_ewma_ci95": [
+        -0.0052392734458794775,
+        -0.0008907607017723206
+      ],
+      "auc_delta_tuned_ewma_simultaneous95": [
+        -0.006541973335375529,
+        0.000515733581740719
+      ],
+      "auc_delta_tuned_ewma_four_setting95": [
+        -0.007082714105824745,
+        0.0010564743521899352
+      ],
+      "auc_delta_tuned_ewma_six_setting95": [
+        -0.007196755184220537,
+        0.0011705154305857272
+      ],
+      "auc_delta_tuned_ewma_two_setting95": [
+        -0.0068389455644264335,
+        0.000812705810791623
+      ],
+      "auc_delta_tuned_ewma_position": -0.0011799629890361096,
+      "auc_delta_tuned_ewma_position_ci95": [
+        -0.005101567711874216,
+        0.0025950153310134337
+      ],
+      "auc_delta_tuned_ewma_position_simultaneous95": [
+        -0.007328734590692915,
+        0.004968808612620695
+      ],
+      "auc_delta_tuned_ewma_position_four_setting95": [
+        -0.008270936224238417,
+        0.005911010246166198
+      ],
+      "auc_delta_tuned_ewma_position_six_setting95": [
+        -0.008469644544801234,
+        0.006109718566729014
+      ],
+      "auc_delta_tuned_ewma_position_two_setting95": [
+        -0.00784618719390048,
+        0.00548626121582826
+      ],
+      "position_auc": 0.9034104876783076,
+      "position_auc_ci95": [
+        0.8887462157798884,
+        0.9175081636264415
+      ],
+      "position_auc_delta_per_step": 0.014869037253632422,
+      "position_auc_delta_per_step_ci95": [
+        0.011154009762443485,
+        0.018774367919027098
+      ],
+      "position_auc_delta_per_step_simultaneous95": [
+        0.0087448071031047,
+        0.020993267404160146
+      ],
+      "position_auc_delta_per_step_four_setting95": [
+        0.0078063660573385795,
+        0.021931708449926264
+      ],
+      "position_auc_delta_per_step_six_setting95": [
+        0.007608450836740108,
+        0.022129623670524737
+      ],
+      "position_auc_delta_per_step_two_setting95": [
+        0.008229419796609377,
+        0.021508654710655467
+      ],
+      "position_auc_delta_tuned_ewma": -0.002844928886823972,
+      "position_auc_delta_tuned_ewma_ci95": [
+        -0.004689274565551677,
+        -0.0010544680429597972
+      ],
+      "position_auc_delta_tuned_ewma_simultaneous95": [
+        -0.005765186074082617,
+        7.532830043467317e-05
+      ],
+      "position_auc_delta_tuned_ewma_four_setting95": [
+        -0.006212669127684201,
+        0.0005228113540362575
+      ],
+      "position_auc_delta_tuned_ewma_six_setting95": [
+        -0.006307042351945011,
+        0.0006171845782970671
+      ],
+      "position_auc_delta_tuned_ewma_two_setting95": [
+        -0.006010941613803009,
+        0.0003210838401550651
+      ],
+      "position_auc_delta_tuned_ewma_position": -0.0025842307276748855,
+      "position_auc_delta_tuned_ewma_position_ci95": [
+        -0.005238434273303364,
+        4.2744507494336745e-05
+      ],
+      "position_auc_delta_tuned_ewma_position_simultaneous95": [
+        -0.006788094981462839,
+        0.0016196335261130677
+      ],
+      "position_auc_delta_tuned_ewma_position_four_setting95": [
+        -0.007432270440192723,
+        0.002263808984842952
+      ],
+      "position_auc_delta_tuned_ewma_position_six_setting95": [
+        -0.0075681256743535055,
+        0.0023996642190037346
+      ],
+      "position_auc_delta_tuned_ewma_position_two_setting95": [
+        -0.007141873043583029,
+        0.0019734115882332577
+      ]
+    },
+    "ar1_stationary": {
+      "auc": 0.893290558170959,
+      "auc_ci95": [
+        0.8794112936031245,
+        0.9068305022103892
+      ],
+      "auc_delta_per_step": 0.019282076329957598,
+      "auc_delta_per_step_ci95": [
+        0.014719619805792597,
+        0.024201958733155424
+      ],
+      "auc_delta_per_step_simultaneous95": [
+        0.011666186098945031,
+        0.026897966560970165
+      ],
+      "auc_delta_per_step_four_setting95": [
+        0.010499171826593502,
+        0.028064980833321693
+      ],
+      "auc_delta_per_step_six_setting95": [
+        0.010253050998656506,
+        0.028311101661258692
+      ],
+      "auc_delta_per_step_two_setting95": [
+        0.011025267476318257,
+        0.02753888518359694
+      ],
+      "auc_delta_tuned_ewma": -0.0009274329552912963,
+      "auc_delta_tuned_ewma_ci95": [
+        -0.002169859737738533,
+        0.00027079217608707825
+      ],
+      "auc_delta_tuned_ewma_simultaneous95": [
+        -0.0028825129770385025,
+        0.0010276470664559098
+      ],
+      "auc_delta_tuned_ewma_four_setting95": [
+        -0.0031820979526303817,
+        0.001327232042047789
+      ],
+      "auc_delta_tuned_ewma_six_setting95": [
+        -0.003245279786800742,
+        0.0013904138762181493
+      ],
+      "auc_delta_tuned_ewma_two_setting95": [
+        -0.0030470436040111485,
+        0.0011921776934285559
+      ],
+      "auc_delta_tuned_ewma_position": 0.000905723932489999,
+      "auc_delta_tuned_ewma_position_ci95": [
+        -0.0020726457003808763,
+        0.003778446631864142
+      ],
+      "auc_delta_tuned_ewma_position_simultaneous95": [
+        -0.003726713626194299,
+        0.005538161491174297
+      ],
+      "auc_delta_tuned_ewma_position_four_setting95": [
+        -0.004436561140112983,
+        0.006248009005092981
+      ],
+      "auc_delta_tuned_ewma_position_six_setting95": [
+        -0.004586266471036355,
+        0.006397714336016353
+      ],
+      "auc_delta_tuned_ewma_position_two_setting95": [
+        -0.004116558465005971,
+        0.0059280063299859695
+      ],
+      "position_auc": 0.9053269006203555,
+      "position_auc_ci95": [
+        0.8907054912898383,
+        0.9195245531343224
+      ],
+      "position_auc_delta_per_step": 0.01678545019568034,
+      "position_auc_delta_per_step_ci95": [
+        0.01240097438196032,
+        0.02136070781817006
+      ],
+      "position_auc_delta_per_step_simultaneous95": [
+        0.009555911011962107,
+        0.024014989379398576
+      ],
+      "position_auc_delta_per_step_four_setting95": [
+        0.008448098904118467,
+        0.025122801487242212
+      ],
+      "position_auc_delta_per_step_six_setting95": [
+        0.008214463686760152,
+        0.025356436704600527
+      ],
+      "position_auc_delta_per_step_two_setting95": [
+        0.008947505933198393,
+        0.024623394458162286
+      ],
+      "position_auc_delta_tuned_ewma": -0.0009285159447760538,
+      "position_auc_delta_tuned_ewma_ci95": [
+        -0.002021951003034833,
+        0.00016382365214794004
+      ],
+      "position_auc_delta_tuned_ewma_simultaneous95": [
+        -0.0026657677232599718,
+        0.0008087358337078641
+      ],
+      "position_auc_delta_tuned_ewma_four_setting95": [
+        -0.0029319739786893206,
+        0.001074942089137213
+      ],
+      "position_auc_delta_tuned_ewma_six_setting95": [
+        -0.0029881163117700107,
+        0.001131084422217903
+      ],
+      "position_auc_delta_tuned_ewma_two_setting95": [
+        -0.0028119669177399313,
+        0.0009549350281878237
+      ],
+      "position_auc_delta_tuned_ewma_position": -0.0006678177856269674,
+      "position_auc_delta_tuned_ewma_position_ci95": [
+        -0.0025655279548670667,
+        0.0012448062833794952
+      ],
+      "position_auc_delta_tuned_ewma_position_simultaneous95": [
+        -0.0037384128999530227,
+        0.002402777328699088
+      ],
+      "position_auc_delta_tuned_ewma_position_four_setting95": [
+        -0.004208932854198077,
+        0.0028732972829441424
+      ],
+      "position_auc_delta_tuned_ewma_position_six_setting95": [
+        -0.00430816451180782,
+        0.002972528940553885
+      ],
+      "position_auc_delta_tuned_ewma_position_two_setting95": [
+        -0.0039968201946517425,
+        0.002661184623397808
+      ]
+    },
+    "kernel_balanced": {
+      "auc": 0.8935097671554633,
+      "auc_ci95": [
+        0.8796618970392214,
+        0.9070203160511525
+      ],
+      "auc_delta_per_step": 0.019501285314461825,
+      "auc_delta_per_step_ci95": [
+        0.014744966123738679,
+        0.024643726421182174
+      ],
+      "auc_delta_per_step_simultaneous95": [
+        0.011528059586164359,
+        0.02747451104275929
+      ],
+      "auc_delta_per_step_four_setting95": [
+        0.010306289321709476,
+        0.028696281307214175
+      ],
+      "auc_delta_per_step_six_setting95": [
+        0.010048620571497432,
+        0.028953950057426216
+      ],
+      "auc_delta_per_step_two_setting95": [
+        0.010857069236163822,
+        0.028145501392759828
+      ],
+      "auc_delta_tuned_ewma": -0.0007082239707870697,
+      "auc_delta_tuned_ewma_ci95": [
+        -0.0016545821420339945,
+        0.0002058351660860129
+      ],
+      "auc_delta_tuned_ewma_simultaneous95": [
+        -0.0022025065874457382,
+        0.0007860586458715989
+      ],
+      "auc_delta_tuned_ewma_four_setting95": [
+        -0.002431481676065891,
+        0.0010150337344917515
+      ],
+      "auc_delta_tuned_ewma_six_setting95": [
+        -0.002479772035252829,
+        0.00106332409367869
+      ],
+      "auc_delta_tuned_ewma_two_setting95": [
+        -0.0023282586042728867,
+        0.0009118106626987473
+      ],
+      "auc_delta_tuned_ewma_position": 0.0011249329169942257,
+      "auc_delta_tuned_ewma_position_ci95": [
+        -0.001593159179946535,
+        0.003758036005980064
+      ],
+      "auc_delta_tuned_ewma_position_simultaneous95": [
+        -0.0031038495980229893,
+        0.005353715432011441
+      ],
+      "auc_delta_tuned_ewma_position_four_setting95": [
+        -0.0037518433846980845,
+        0.006001709218686536
+      ],
+      "auc_delta_tuned_ewma_position_six_setting95": [
+        -0.0038885038961013786,
+        0.00613836973008983
+      ],
+      "auc_delta_tuned_ewma_position_two_setting95": [
+        -0.003459724667476647,
+        0.005709590501465098
+      ],
+      "position_auc": 0.9056249734722153,
+      "position_auc_ci95": [
+        0.8910257311675012,
+        0.91976041066577
+      ],
+      "position_auc_delta_per_step": 0.017083523047540128,
+      "position_auc_delta_per_step_ci95": [
+        0.012546260130426576,
+        0.021765578934324264
+      ],
+      "position_auc_delta_per_step_simultaneous95": [
+        0.009605040964588352,
+        0.024562005130491903
+      ],
+      "position_auc_delta_per_step_four_setting95": [
+        0.00845908230951336,
+        0.025707963785566897
+      ],
+      "position_auc_delta_per_step_six_setting95": [
+        0.008217402066477168,
+        0.025949644028603086
+      ],
+      "position_auc_delta_per_step_two_setting95": [
+        0.008975685985648851,
+        0.025191360109431404
+      ],
+      "position_auc_delta_tuned_ewma": -0.0006304430929162663,
+      "position_auc_delta_tuned_ewma_ci95": [
+        -0.0015377222801330136,
+        0.0002575446761730097
+      ],
+      "position_auc_delta_tuned_ewma_simultaneous95": [
+        -0.0020615953122495086,
+        0.0008007091264169758
+      ],
+      "position_auc_delta_tuned_ewma_four_setting95": [
+        -0.0022808966697019,
+        0.0010200104838693671
+      ],
+      "position_auc_delta_tuned_ewma_six_setting95": [
+        -0.002327146859560444,
+        0.0010662606737279116
+      ],
+      "position_auc_delta_tuned_ewma_two_setting95": [
+        -0.0021820345624699467,
+        0.0009211483766374141
+      ],
+      "position_auc_delta_tuned_ewma_position": -0.0003697449337671799,
+      "position_auc_delta_tuned_ewma_position_ci95": [
+        -0.00210376137258943,
+        0.0013817575886895025
+      ],
+      "position_auc_delta_tuned_ewma_position_simultaneous95": [
+        -0.0031892289109996413,
+        0.0024497390434652815
+      ],
+      "position_auc_delta_tuned_ewma_position_four_setting95": [
+        -0.0036212700699830044,
+        0.0028817802024486447
+      ],
+      "position_auc_delta_tuned_ewma_position_six_setting95": [
+        -0.003712386631511923,
+        0.002972896763977563
+      ],
+      "position_auc_delta_tuned_ewma_position_two_setting95": [
+        -0.0034265038365031085,
+        0.002687013968968749
+      ]
+    },
+    "kernel_stationary": {
+      "auc": 0.8941412484706779,
+      "auc_ci95": [
+        0.8801795634819932,
+        0.9078195953362351
+      ],
+      "auc_delta_per_step": 0.020132766629676446,
+      "auc_delta_per_step_ci95": [
+        0.014303825509600632,
+        0.02634682019390781
+      ],
+      "auc_delta_per_step_simultaneous95": [
+        0.010430673600232048,
+        0.029834859659120846
+      ],
+      "auc_delta_per_step_four_setting95": [
+        0.008943981868392506,
+        0.031321551390960385
+      ],
+      "auc_delta_per_step_six_setting95": [
+        0.008630441744165803,
+        0.03163509151518709
+      ],
+      "auc_delta_per_step_two_setting95": [
+        0.009614189655163212,
+        0.030651343604189682
+      ],
+      "auc_delta_tuned_ewma": -7.674265557244819e-05,
+      "auc_delta_tuned_ewma_ci95": [
+        -0.000554194676722991,
+        0.0003858364106038514
+      ],
+      "auc_delta_tuned_ewma_simultaneous95": [
+        -0.0008323491815920881,
+        0.0006788638704471917
+      ],
+      "auc_delta_tuned_ewma_four_setting95": [
+        -0.000948133886124212,
+        0.0007946485749793156
+      ],
+      "auc_delta_tuned_ewma_six_setting95": [
+        -0.000972552634049604,
+        0.0008190673229047076
+      ],
+      "auc_delta_tuned_ewma_two_setting95": [
+        -0.0008959375841575914,
+        0.000742452273012695
+      ],
+      "auc_delta_tuned_ewma_position": 0.0017564142322088472,
+      "auc_delta_tuned_ewma_position_ci95": [
+        0.00020893104768367755,
+        0.0032646571276161536
+      ],
+      "auc_delta_tuned_ewma_position_simultaneous95": [
+        -0.0006932424273623046,
+        0.004206070891779999
+      ],
+      "auc_delta_tuned_ewma_position_four_setting95": [
+        -0.0010686134210826834,
+        0.004581441885500378
+      ],
+      "auc_delta_tuned_ewma_position_six_setting95": [
+        -0.001147778365288407,
+        0.004660606829706102
+      ],
+      "auc_delta_tuned_ewma_position_two_setting95": [
+        -0.0008993943708038672,
+        0.0044122228352215615
+      ],
+      "position_auc": 0.9063263488507184,
+      "position_auc_ci95": [
+        0.8916711069727237,
+        0.9205299168186573
+      ],
+      "position_auc_delta_per_step": 0.01778489842604325,
+      "position_auc_delta_per_step_ci95": [
+        0.012564085086625598,
+        0.023183080983173412
+      ],
+      "position_auc_delta_per_step_simultaneous95": [
+        0.009154195241407752,
+        0.026415601610678748
+      ],
+      "position_auc_delta_per_step_four_setting95": [
+        0.007831676994508032,
+        0.027738119857578465
+      ],
+      "position_auc_delta_per_step_six_setting95": [
+        0.007552760709077467,
+        0.02801703614300903
+      ],
+      "position_auc_delta_per_step_two_setting95": [
+        0.008427874584254366,
+        0.027141922267832134
+      ],
+      "position_auc_delta_tuned_ewma": 7.093228558685549e-05,
+      "position_auc_delta_tuned_ewma_ci95": [
+        -0.00033689861641282017,
+        0.0004747393496018715
+      ],
+      "position_auc_delta_tuned_ewma_simultaneous95": [
+        -0.0005870009114705509,
+        0.0007288654826442619
+      ],
+      "position_auc_delta_tuned_ewma_four_setting95": [
+        -0.0006878187289455516,
+        0.0008296833001192626
+      ],
+      "position_auc_delta_tuned_ewma_six_setting95": [
+        -0.0007090809922234027,
+        0.0008509455633971137
+      ],
+      "position_auc_delta_tuned_ewma_two_setting95": [
+        -0.0006423695716859174,
+        0.0007842341428596284
+      ],
+      "position_auc_delta_tuned_ewma_position": 0.00033163044473594194,
+      "position_auc_delta_tuned_ewma_position_ci95": [
+        -0.0006398348705262013,
+        0.0013446387374372757
+      ],
+      "position_auc_delta_tuned_ewma_position_simultaneous95": [
+        -0.0012751468740654776,
+        0.0019384077635373614
+      ],
+      "position_auc_delta_tuned_ewma_position_four_setting95": [
+        -0.0015213599898869585,
+        0.0021846208793588427
+      ],
+      "position_auc_delta_tuned_ewma_position_six_setting95": [
+        -0.0015732858123474031,
+        0.002236546701819287
+      ],
+      "position_auc_delta_tuned_ewma_position_two_setting95": [
+        -0.001410365932481086,
+        0.00207362682195297
+      ]
+    },
+    "lag_logistic": {
+      "auc": 0.8859060591030801,
+      "auc_ci95": [
+        0.8715281274434612,
+        0.8998260514467263
+      ],
+      "auc_delta_per_step": 0.011897577262078629,
+      "auc_delta_per_step_ci95": [
+        0.007314443839200732,
+        0.016769853198160416
+      ],
+      "auc_delta_per_step_simultaneous95": [
+        0.004313767427908138,
+        0.01948138709624912
+      ],
+      "auc_delta_per_step_four_setting95": [
+        0.0031516689670824816,
+        0.02064348555707478
+      ],
+      "auc_delta_per_step_six_setting95": [
+        0.0029065848733409397,
+        0.02088856965081632
+      ],
+      "auc_delta_per_step_two_setting95": [
+        0.003675548545316166,
+        0.02011960597884109
+      ],
+      "auc_delta_tuned_ewma": -0.008311932023170265,
+      "auc_delta_tuned_ewma_ci95": [
+        -0.010594770358185606,
+        -0.0062090030954871644
+      ],
+      "auc_delta_tuned_ewma_simultaneous95": [
+        -0.011848079414368804,
+        -0.004775784631971727
+      ],
+      "auc_delta_tuned_ewma_four_setting95": [
+        -0.012389937864200829,
+        -0.0042339261821397025
+      ],
+      "auc_delta_tuned_ewma_six_setting95": [
+        -0.012504214658801284,
+        -0.004119649387539248
+      ],
+      "auc_delta_tuned_ewma_two_setting95": [
+        -0.0121456654675584,
+        -0.004478198578782131
+      ],
+      "auc_delta_tuned_ewma_position": -0.00647877513538897,
+      "auc_delta_tuned_ewma_position_ci95": [
+        -0.010200226401726142,
+        -0.0029239534012797472
+      ],
+      "auc_delta_tuned_ewma_position_simultaneous95": [
+        -0.012324063815878666,
+        -0.0006334864548992744
+      ],
+      "auc_delta_tuned_ewma_position_four_setting95": [
+        -0.013219761509677932,
+        0.0002622112388999927
+      ],
+      "auc_delta_tuned_ewma_position_six_setting95": [
+        -0.01340866224825667,
+        0.00045111197747873134
+      ],
+      "auc_delta_tuned_ewma_position_two_setting95": [
+        -0.012815976679157584,
+        -0.000141573591620355
+      ],
+      "position_auc": 0.9052767316939325,
+      "position_auc_ci95": [
+        0.8907296958728868,
+        0.9193951862634605
+      ],
+      "position_auc_delta_per_step": 0.016735281269257385,
+      "position_auc_delta_per_step_ci95": [
+        0.012390985817780545,
+        0.021273728202649285
+      ],
+      "position_auc_delta_per_step_simultaneous95": [
+        0.0095065934742142,
+        0.02396396906430057
+      ],
+      "position_auc_delta_per_step_four_setting95": [
+        0.008398911828168846,
+        0.025071650710345922
+      ],
+      "position_auc_delta_per_step_six_setting95": [
+        0.008165304124926314,
+        0.025305258413588456
+      ],
+      "position_auc_delta_per_step_two_setting95": [
+        0.008898260044442314,
+        0.024572302494072454
+      ],
+      "position_auc_delta_tuned_ewma": -0.0009786848711990093,
+      "position_auc_delta_tuned_ewma_ci95": [
+        -0.0021221008772582374,
+        0.00015225581645722988
+      ],
+      "position_auc_delta_tuned_ewma_simultaneous95": [
+        -0.0027952705719331557,
+        0.0008379008295351371
+      ],
+      "position_auc_delta_tuned_ewma_four_setting95": [
+        -0.003073633491487026,
+        0.0011162637490890076
+      ],
+      "position_auc_delta_tuned_ewma_six_setting95": [
+        -0.0031323396391757844,
+        0.0011749698967777659
+      ],
+      "position_auc_delta_tuned_ewma_two_setting95": [
+        -0.002948146147851643,
+        0.0009907764054536243
+      ],
+      "position_auc_delta_tuned_ewma_position": -0.0007179867120499228,
+      "position_auc_delta_tuned_ewma_position_ci95": [
+        -0.0026469719040575325,
+        0.0012472726237537366
+      ],
+      "position_auc_delta_tuned_ewma_position_simultaneous95": [
+        -0.0038694501841339004,
+        0.0024334767600340547
+      ],
+      "position_auc_delta_tuned_ewma_position_four_setting95": [
+        -0.004352361930385203,
+        0.002916388506285357
+      ],
+      "position_auc_delta_tuned_ewma_position_six_setting95": [
+        -0.00445420699057318,
+        0.0030182335664733348
+      ],
+      "position_auc_delta_tuned_ewma_position_two_setting95": [
+        -0.004134662991372341,
+        0.0026986895672724952
+      ]
+    },
+    "lag_logistic_position": {
+      "auc": 0.9237545248144576,
+      "auc_ci95": [
+        0.9114381336650211,
+        0.936140544960229
+      ],
+      "auc_delta_per_step": 0.049746042973456195,
+      "auc_delta_per_step_ci95": [
+        0.04121562948926377,
+        0.05915473818614589
+      ],
+      "auc_delta_per_step_simultaneous95": [
+        0.035420611646231115,
+        0.06407147430068127
+      ],
+      "auc_delta_per_step_four_setting95": [
+        0.03322546671775166,
+        0.06626661922916073
+      ],
+      "auc_delta_per_step_six_setting95": [
+        0.03276251532115013,
+        0.06672957062576226
+      ],
+      "auc_delta_per_step_two_setting95": [
+        0.03421504861469056,
+        0.06527703733222183
+      ],
+      "auc_delta_tuned_ewma": 0.0295365336882073,
+      "auc_delta_tuned_ewma_ci95": [
+        0.022274938321895334,
+        0.03738836199731189
+      ],
+      "auc_delta_tuned_ewma_simultaneous95": [
+        0.01727822744011817,
+        0.04179483993629643
+      ],
+      "auc_delta_tuned_ewma_four_setting95": [
+        0.015399836613511683,
+        0.043673230762902915
+      ],
+      "auc_delta_tuned_ewma_six_setting95": [
+        0.015003687983296482,
+        0.04406937939311812
+      ],
+      "auc_delta_tuned_ewma_two_setting95": [
+        0.01624662423708488,
+        0.04282644313932972
+      ],
+      "auc_delta_tuned_ewma_position": 0.031369690575988596,
+      "auc_delta_tuned_ewma_position_ci95": [
+        0.023891467203373904,
+        0.039281359960538303
+      ],
+      "auc_delta_tuned_ewma_position_simultaneous95": [
+        0.01889851642462179,
+        0.043840864727355405
+      ],
+      "auc_delta_tuned_ewma_position_four_setting95": [
+        0.016987506971208023,
+        0.04575187418076917
+      ],
+      "auc_delta_tuned_ewma_position_six_setting95": [
+        0.016584479141975146,
+        0.046154902010002045
+      ],
+      "auc_delta_tuned_ewma_position_two_setting95": [
+        0.017848999228708903,
+        0.04489038192326829
+      ],
+      "position_auc": 0.906578044238317,
+      "position_auc_ci95": [
+        0.8918634920406108,
+        0.9208342922132536
+      ],
+      "position_auc_delta_per_step": 0.018036593813641866,
+      "position_auc_delta_per_step_ci95": [
+        0.012537076334556205,
+        0.023699077794285237
+      ],
+      "position_auc_delta_per_step_simultaneous95": [
+        0.00902398127110003,
+        0.0270492063561837
+      ],
+      "position_auc_delta_per_step_four_setting95": [
+        0.007642941478077389,
+        0.02843024614920634
+      ],
+      "position_auc_delta_per_step_six_setting95": [
+        0.007351683123037937,
+        0.028721504504245793
+      ],
+      "position_auc_delta_per_step_two_setting95": [
+        0.008265520862425425,
+        0.027807666764858307
+      ],
+      "position_auc_delta_tuned_ewma": 0.0003226276731854716,
+      "position_auc_delta_tuned_ewma_ci95": [
+        -0.0004736835348344237,
+        0.0010980643351202464
+      ],
+      "position_auc_delta_tuned_ewma_simultaneous95": [
+        -0.0009381299140855525,
+        0.0015833852604564957
+      ],
+      "position_auc_delta_tuned_ewma_four_setting95": [
+        -0.0011313209992628854,
+        0.0017765763456338286
+      ],
+      "position_auc_delta_tuned_ewma_six_setting95": [
+        -0.001172064588232095,
+        0.0018173199346030382
+      ],
+      "position_auc_delta_tuned_ewma_two_setting95": [
+        -0.0010442295284168596,
+        0.0016894848747878027
+      ],
+      "position_auc_delta_tuned_ewma_position": 0.000583325832334558,
+      "position_auc_delta_tuned_ewma_position_ci95": [
+        -0.00022327736079569835,
+        0.0014253600119565417
+      ],
+      "position_auc_delta_tuned_ewma_position_simultaneous95": [
+        -0.0007392075665763245,
+        0.0019058592312454405
+      ],
+      "position_auc_delta_tuned_ewma_position_four_setting95": [
+        -0.0009418648141697389,
+        0.0021085164788388552
+      ],
+      "position_auc_delta_tuned_ewma_position_six_setting95": [
+        -0.0009846047966590873,
+        0.0021512564613282033
+      ],
+      "position_auc_delta_tuned_ewma_position_two_setting95": [
+        -0.0008505059517547534,
+        0.0020171576164238697
+      ]
+    },
+    "per_step_position": {
+      "auc": 0.9061386189476274,
+      "auc_ci95": [
+        0.8938328082703865,
+        0.9188689341272015
+      ],
+      "auc_delta_per_step": 0.03213013710662593,
+      "auc_delta_per_step_ci95": [
+        0.02477063111483642,
+        0.04022337913460423
+      ],
+      "auc_delta_per_step_simultaneous95": [
+        0.019664887662918053,
+        0.044595386550333814
+      ],
+      "auc_delta_per_step_four_setting95": [
+        0.017754786076895724,
+        0.046505488136356146
+      ],
+      "auc_delta_per_step_six_setting95": [
+        0.017351949714964773,
+        0.04690832449828709
+      ],
+      "auc_delta_per_step_two_setting95": [
+        0.018615869063407828,
+        0.04564440514984404
+      ],
+      "auc_delta_tuned_ewma": 0.011920627821377039,
+      "auc_delta_tuned_ewma_ci95": [
+        0.0030043049799976327,
+        0.021224799827537992
+      ],
+      "auc_delta_tuned_ewma_simultaneous95": [
+        -0.0027406183477869835,
+        0.02658187399054106
+      ],
+      "auc_delta_tuned_ewma_four_setting95": [
+        -0.004987221569587724,
+        0.028828477212341802
+      ],
+      "auc_delta_tuned_ewma_six_setting95": [
+        -0.005461025410804985,
+        0.029302281053559063
+      ],
+      "auc_delta_tuned_ewma_two_setting95": [
+        -0.003974442026398926,
+        0.027815697669153004
+      ],
+      "auc_delta_tuned_ewma_position": 0.013753784709158334,
+      "auc_delta_tuned_ewma_position_ci95": [
+        0.004153228377653606,
+        0.023659024160389227
+      ],
+      "auc_delta_tuned_ewma_position_simultaneous95": [
+        -0.0019788617225957456,
+        0.029486431140912414
+      ],
+      "auc_delta_tuned_ewma_position_four_setting95": [
+        -0.004389640025695883,
+        0.03189720944401255
+      ],
+      "auc_delta_tuned_ewma_position_six_setting95": [
+        -0.00489806804237812,
+        0.03240563746069479
+      ],
+      "auc_delta_tuned_ewma_position_two_setting95": [
+        -0.003302849565836135,
+        0.030810418984152804
+      ],
+      "position_auc": 0.8885414504246751,
+      "position_auc_ci95": [
+        0.8736579439116324,
+        0.9032345945525647
+      ],
+      "position_auc_delta_per_step": 0.0,
+      "position_auc_delta_per_step_ci95": [
+        0.0,
+        0.0
+      ],
+      "position_auc_delta_per_step_simultaneous95": [
+        0.0,
+        0.0
+      ],
+      "position_auc_delta_per_step_four_setting95": [
+        0.0,
+        0.0
+      ],
+      "position_auc_delta_per_step_six_setting95": [
+        0.0,
+        0.0
+      ],
+      "position_auc_delta_per_step_two_setting95": [
+        0.0,
+        0.0
+      ],
+      "position_auc_delta_tuned_ewma": -0.017713966140456394,
+      "position_auc_delta_tuned_ewma_ci95": [
+        -0.022913454134731157,
+        -0.012672130798564473
+      ],
+      "position_auc_delta_tuned_ewma_simultaneous95": [
+        -0.02607920119896572,
+        -0.00934873108194707
+      ],
+      "position_auc_delta_tuned_ewma_four_setting95": [
+        -0.02736104066995791,
+        -0.008066891610954875
+      ],
+      "position_auc_delta_tuned_ewma_six_setting95": [
+        -0.027631377888068548,
+        -0.0077965543928442405
+      ],
+      "position_auc_delta_tuned_ewma_two_setting95": [
+        -0.02678318126813961,
+        -0.008644751012773176
+      ],
+      "position_auc_delta_tuned_ewma_position": -0.017453267981307308,
+      "position_auc_delta_tuned_ewma_position_ci95": [
+        -0.02338996467720183,
+        -0.011648861182112138
+      ],
+      "position_auc_delta_tuned_ewma_position_simultaneous95": [
+        -0.026918437006602278,
+        -0.007988098956012338
+      ],
+      "position_auc_delta_tuned_ewma_position_four_setting95": [
+        -0.02836882389607695,
+        -0.006537712066537665
+      ],
+      "position_auc_delta_tuned_ewma_position_six_setting95": [
+        -0.028674707406265026,
+        -0.00623182855634959
+      ],
+      "position_auc_delta_tuned_ewma_position_two_setting95": [
+        -0.027714982506945592,
+        -0.007191553455669023
+      ]
+    },
+    "cusum": {
+      "auc": 0.9015996275508871,
+      "auc_ci95": [
+        0.887501170356004,
+        0.9162025893372819
+      ],
+      "auc_delta_per_step": 0.027591145709885634,
+      "auc_delta_per_step_ci95": [
+        0.01861539481788719,
+        0.03755403172530935
+      ],
+      "auc_delta_per_step_simultaneous95": [
+        0.012347624232662092,
+        0.042834667187109175
+      ],
+      "auc_delta_per_step_four_setting95": [
+        0.01001179656377357,
+        0.045170494855997695
+      ],
+      "auc_delta_per_step_six_setting95": [
+        0.009519175476435389,
+        0.04566311594333588
+      ],
+      "auc_delta_per_step_two_setting95": [
+        0.011064798917063388,
+        0.044117492502707883
+      ],
+      "auc_delta_tuned_ewma": 0.007381636424636739,
+      "auc_delta_tuned_ewma_ci95": [
+        0.0009681880138456252,
+        0.01425333128012972
+      ],
+      "auc_delta_tuned_ewma_simultaneous95": [
+        -0.0033362069654310524,
+        0.01809947981470453
+      ],
+      "auc_delta_tuned_ewma_four_setting95": [
+        -0.004978546314559863,
+        0.019741819163833343
+      ],
+      "auc_delta_tuned_ewma_six_setting95": [
+        -0.005324912190228716,
+        0.020088185039502195
+      ],
+      "auc_delta_tuned_ewma_two_setting95": [
+        -0.004238171832928683,
+        0.019001444682202162
+      ],
+      "auc_delta_tuned_ewma_position": 0.009214793312418035,
+      "auc_delta_tuned_ewma_position_ci95": [
+        0.003030137027393187,
+        0.01583295504104983
+      ],
+      "auc_delta_tuned_ewma_position_simultaneous95": [
+        -0.0011380384181356624,
+        0.019567625042971732
+      ],
+      "auc_delta_tuned_ewma_position_four_setting95": [
+        -0.0027244455251618904,
+        0.02115403214999796
+      ],
+      "auc_delta_tuned_ewma_position_six_setting95": [
+        -0.0030590154099326052,
+        0.021488602034768677
+      ],
+      "auc_delta_tuned_ewma_position_two_setting95": [
+        -0.002009285567420147,
+        0.020438872192256215
+      ],
+      "position_auc": 0.8894906449286071,
+      "position_auc_ci95": [
+        0.8735235647346262,
+        0.9051984095460003
+      ],
+      "position_auc_delta_per_step": 0.0009491945039319383,
+      "position_auc_delta_per_step_ci95": [
+        -0.007283379024932825,
+        0.009130735193026462
+      ],
+      "position_auc_delta_per_step_simultaneous95": [
+        -0.012271972828962271,
+        0.014170361836826148
+      ],
+      "position_auc_delta_per_step_four_setting95": [
+        -0.014297906830978995,
+        0.01619629583884287
+      ],
+      "position_auc_delta_per_step_six_setting95": [
+        -0.014725172003081252,
+        0.01662356101094513
+      ],
+      "position_auc_delta_per_step_two_setting95": [
+        -0.01338460603394349,
+        0.015282995041807367
+      ],
+      "position_auc_delta_tuned_ewma": -0.016764771636524456,
+      "position_auc_delta_tuned_ewma_ci95": [
+        -0.022916501510077493,
+        -0.01080320839764397
+      ],
+      "position_auc_delta_tuned_ewma_simultaneous95": [
+        -0.026610385289228176,
+        -0.006919157983820735
+      ],
+      "position_auc_delta_tuned_ewma_four_setting95": [
+        -0.028119069278130245,
+        -0.005410473994918667
+      ],
+      "position_auc_delta_tuned_ewma_six_setting95": [
+        -0.028437247522596493,
+        -0.005092295750452419
+      ],
+      "position_auc_delta_tuned_ewma_two_setting95": [
+        -0.02743894727604758,
+        -0.006090595997001333
+      ],
+      "position_auc_delta_tuned_ewma_position": -0.01650407347737537,
+      "position_auc_delta_tuned_ewma_position_ci95": [
+        -0.022679043636414386,
+        -0.010440933840691304
+      ],
+      "position_auc_delta_tuned_ewma_position_simultaneous95": [
+        -0.026451634018517144,
+        -0.006556512936233595
+      ],
+      "position_auc_delta_tuned_ewma_position_four_setting95": [
+        -0.027975939749621398,
+        -0.005032207205129339
+      ],
+      "position_auc_delta_tuned_ewma_position_six_setting95": [
+        -0.028297412586292484,
+        -0.004710734368458255
+      ],
+      "position_auc_delta_tuned_ewma_position_two_setting95": [
+        -0.027288775390981148,
+        -0.005719371563769591
+      ]
+    },
+    "signed_ar1_two_tap": {
+      "auc": 0.888387244441987,
+      "auc_ci95": [
+        0.8741167867676628,
+        0.9019305561285627
+      ],
+      "auc_delta_per_step": 0.014378762600985584,
+      "auc_delta_per_step_ci95": [
+        0.011369272792480992,
+        0.01756609135219583
+      ],
+      "auc_delta_per_step_simultaneous95": [
+        0.009420149457505012,
+        0.019337375744466156
+      ],
+      "auc_delta_per_step_four_setting95": [
+        0.008660320713394771,
+        0.020097204488576395
+      ],
+      "auc_delta_per_step_six_setting95": [
+        0.008500074447328192,
+        0.020257450754642976
+      ],
+      "auc_delta_per_step_two_setting95": [
+        0.009002855167585071,
+        0.019754670034386097
+      ],
+      "auc_delta_tuned_ewma": -0.0058307466842633104,
+      "auc_delta_tuned_ewma_ci95": [
+        -0.009076705588021306,
+        -0.002769736078754352
+      ],
+      "auc_delta_tuned_ewma_simultaneous95": [
+        -0.010942968939337714,
+        -0.0007185244291889065
+      ],
+      "auc_delta_tuned_ewma_four_setting95": [
+        -0.01172633584118863,
+        6.484247266200834e-05
+      ],
+      "auc_delta_tuned_ewma_six_setting95": [
+        -0.011891546254659827,
+        0.00023005288613320643
+      ],
+      "auc_delta_tuned_ewma_two_setting95": [
+        -0.011373190272221684,
+        -0.00028830309630493555
+      ],
+      "auc_delta_tuned_ewma_position": -0.003997589796482015,
+      "auc_delta_tuned_ewma_position_ci95": [
+        -0.008890848782188796,
+        0.0006550108337842191
+      ],
+      "auc_delta_tuned_ewma_position_simultaneous95": [
+        -0.011650886208203164,
+        0.003655706615239134
+      ],
+      "auc_delta_tuned_ewma_position_four_setting95": [
+        -0.01282363238390899,
+        0.004828452790944959
+      ],
+      "auc_delta_tuned_ewma_position_six_setting95": [
+        -0.013070962058072321,
+        0.005075782465108291
+      ],
+      "auc_delta_tuned_ewma_position_two_setting95": [
+        -0.012294952764569825,
+        0.004299773171605795
+      ],
+      "position_auc": 0.9013354373163971,
+      "position_auc_ci95": [
+        0.8866039809634023,
+        0.9154713641430582
+      ],
+      "position_auc_delta_per_step": 0.012793986891721953,
+      "position_auc_delta_per_step_ci95": [
+        0.009556244734637684,
+        0.016172766793955844
+      ],
+      "position_auc_delta_per_step_simultaneous95": [
+        0.007470419576289537,
+        0.01811755420715437
+      ],
+      "position_auc_delta_per_step_four_setting95": [
+        0.0066546673991329935,
+        0.018933306384310913
+      ],
+      "position_auc_delta_per_step_six_setting95": [
+        0.006482626999979505,
+        0.019105346783464403
+      ],
+      "position_auc_delta_per_step_two_setting95": [
+        0.007022412406047769,
+        0.018565561377396136
+      ],
+      "position_auc_delta_tuned_ewma": -0.004919979248734441,
+      "position_auc_delta_tuned_ewma_ci95": [
+        -0.007382918207294561,
+        -0.0025218082965367213
+      ],
+      "position_auc_delta_tuned_ewma_simultaneous95": [
+        -0.008885022169076882,
+        -0.0009549363283919993
+      ],
+      "position_auc_delta_tuned_ewma_four_setting95": [
+        -0.009492602049848196,
+        -0.00034735644762068536
+      ],
+      "position_auc_delta_tuned_ewma_six_setting95": [
+        -0.009620739354452002,
+        -0.00021921914301688012
+      ],
+      "position_auc_delta_tuned_ewma_two_setting95": [
+        -0.009218702115882531,
+        -0.0006212563815863508
+      ],
+      "position_auc_delta_tuned_ewma_position": -0.004659281089585354,
+      "position_auc_delta_tuned_ewma_position_ci95": [
+        -0.00788428915577093,
+        -0.0014622415752209854
+      ],
+      "position_auc_delta_tuned_ewma_position_simultaneous95": [
+        -0.009849470180815265,
+        0.0005309080016445552
+      ],
+      "position_auc_delta_tuned_ewma_position_four_setting95": [
+        -0.010644784262549768,
+        0.0013262220833790582
+      ],
+      "position_auc_delta_tuned_ewma_position_six_setting95": [
+        -0.010812514310848169,
+        0.0014939521316774604
+      ],
+      "position_auc_delta_tuned_ewma_position_two_setting95": [
+        -0.010286252847400694,
+        0.0009676906682299855
+      ]
+    },
+    "tuned_ewma_position": {
+      "auc": 0.892384834238469,
+      "auc_ci95": [
+        0.8781938209444745,
+        0.9063801383314198
+      ],
+      "auc_delta_per_step": 0.0183763523974676,
+      "auc_delta_per_step_ci95": [
+        0.011395358615065234,
+        0.02574933044847932
+      ],
+      "auc_delta_per_step_simultaneous95": [
+        0.0069103594960020776,
+        0.02984234529893312
+      ],
+      "auc_delta_per_step_four_setting95": [
+        0.005153378111448621,
+        0.03159932668348658
+      ],
+      "auc_delta_per_step_six_setting95": [
+        0.004782834474338818,
+        0.03196987032059638
+      ],
+      "auc_delta_per_step_two_setting95": [
+        0.005945433774314172,
+        0.030807271020621026
+      ],
+      "auc_delta_tuned_ewma": -0.0018331568877812954,
+      "auc_delta_tuned_ewma_ci95": [
+        -0.0036902281202626313,
+        6.78780504544006e-05
+      ],
+      "auc_delta_tuned_ewma_simultaneous95": [
+        -0.004851096038104758,
+        0.0011847822625421678
+      ],
+      "auc_delta_tuned_ewma_four_setting95": [
+        -0.005313547301802617,
+        0.001647233526240026
+      ],
+      "auc_delta_tuned_ewma_six_setting95": [
+        -0.005411077289737111,
+        0.00174476351417452
+      ],
+      "auc_delta_tuned_ewma_two_setting95": [
+        -0.005105072046782023,
+        0.001438758271219432
+      ],
+      "auc_delta_tuned_ewma_position": 0.0,
+      "auc_delta_tuned_ewma_position_ci95": [
+        0.0,
+        0.0
+      ],
+      "auc_delta_tuned_ewma_position_simultaneous95": [
+        0.0,
+        0.0
+      ],
+      "auc_delta_tuned_ewma_position_four_setting95": [
+        0.0,
+        0.0
+      ],
+      "auc_delta_tuned_ewma_position_six_setting95": [
+        0.0,
+        0.0
+      ],
+      "auc_delta_tuned_ewma_position_two_setting95": [
+        0.0,
+        0.0
+      ],
+      "position_auc": 0.9059947184059824,
+      "position_auc_ci95": [
+        0.8911469930726914,
+        0.9204132316148899
+      ],
+      "position_auc_delta_per_step": 0.017453267981307308,
+      "position_auc_delta_per_step_ci95": [
+        0.011648861182112136,
+        0.023389964677201825
+      ],
+      "position_auc_delta_per_step_simultaneous95": [
+        0.007988098956012338,
+        0.026918437006602278
+      ],
+      "position_auc_delta_per_step_four_setting95": [
+        0.006537712066537665,
+        0.02836882389607695
+      ],
+      "position_auc_delta_per_step_six_setting95": [
+        0.00623182855634959,
+        0.028674707406265026
+      ],
+      "position_auc_delta_per_step_two_setting95": [
+        0.007191553455669023,
+        0.027714982506945592
+      ],
+      "position_auc_delta_tuned_ewma": -0.00026069815914908645,
+      "position_auc_delta_tuned_ewma_ci95": [
+        -0.0014537676689848483,
+        0.0009054569101921368
+      ],
+      "position_auc_delta_tuned_ewma_simultaneous95": [
+        -0.002156057630671316,
+        0.0016346613123731431
+      ],
+      "position_auc_delta_tuned_ewma_four_setting95": [
+        -0.0024464913800307806,
+        0.0019250950617326077
+      ],
+      "position_auc_delta_tuned_ewma_six_setting95": [
+        -0.002507743240052305,
+        0.001986346921754132
+      ],
+      "position_auc_delta_tuned_ewma_two_setting95": [
+        -0.0023155624482334163,
+        0.0017941661299352434
+      ],
+      "position_auc_delta_tuned_ewma_position": 0.0,
+      "position_auc_delta_tuned_ewma_position_ci95": [
+        0.0,
+        0.0
+      ],
+      "position_auc_delta_tuned_ewma_position_simultaneous95": [
+        0.0,
+        0.0
+      ],
+      "position_auc_delta_tuned_ewma_position_four_setting95": [
+        0.0,
+        0.0
+      ],
+      "position_auc_delta_tuned_ewma_position_six_setting95": [
+        0.0,
+        0.0
+      ],
+      "position_auc_delta_tuned_ewma_position_two_setting95": [
+        0.0,
+        0.0
+      ]
+    },
+    "tuned_fixed_gain": {
+      "auc": 0.9232665642061486,
+      "auc_ci95": [
+        0.911318371558454,
+        0.9352664152257766
+      ],
+      "auc_delta_per_step": 0.04925808236514717,
+      "auc_delta_per_step_ci95": [
+        0.041272636237547775,
+        0.05803587424472178
+      ],
+      "auc_delta_per_step_simultaneous95": [
+        0.035764078356651505,
+        0.06275208637364284
+      ],
+      "auc_delta_per_step_four_setting95": [
+        0.03369633646549908,
+        0.06481982826479527
+      ],
+      "auc_delta_per_step_six_setting95": [
+        0.03326025409849856,
+        0.06525591063179578
+      ],
+      "auc_delta_per_step_two_setting95": [
+        0.03462848446013924,
+        0.0638876802701551
+      ],
+      "auc_delta_tuned_ewma": 0.029048573079898277,
+      "auc_delta_tuned_ewma_ci95": [
+        0.021884347142132228,
+        0.036795888976924616
+      ],
+      "auc_delta_tuned_ewma_simultaneous95": [
+        0.017131260795816828,
+        0.04096588536397973
+      ],
+      "auc_delta_tuned_ewma_four_setting95": [
+        0.015305121880767866,
+        0.04279202427902869
+      ],
+      "auc_delta_tuned_ewma_six_setting95": [
+        0.014919993067566485,
+        0.04317715309223007
+      ],
+      "auc_delta_tuned_ewma_two_setting95": [
+        0.016128354091171332,
+        0.04196879206862522
+      ],
+      "auc_delta_tuned_ewma_position": 0.030881729967679572,
+      "auc_delta_tuned_ewma_position_ci95": [
+        0.02341945530730097,
+        0.03886757191498609
+      ],
+      "auc_delta_tuned_ewma_position_simultaneous95": [
+        0.01847654234435456,
+        0.04328691759100459
+      ],
+      "auc_delta_tuned_ewma_position_four_setting95": [
+        0.016575644278798533,
+        0.04518781565656061
+      ],
+      "auc_delta_tuned_ewma_position_six_setting95": [
+        0.01617474891975912,
+        0.045588711015600025
+      ],
+      "auc_delta_tuned_ewma_position_two_setting95": [
+        0.017432578273996482,
+        0.04433088166136266
+      ],
+      "position_auc": 0.9062075438760445,
+      "position_auc_ci95": [
+        0.8915877297269041,
+        0.9203829199801861
+      ],
+      "position_auc_delta_per_step": 0.01766609345136938,
+      "position_auc_delta_per_step_ci95": [
+        0.012723837119843503,
+        0.022763467022059454
+      ],
+      "position_auc_delta_per_step_simultaneous95": [
+        0.009451471645194403,
+        0.02588071525754436
+      ],
+      "position_auc_delta_per_step_four_setting95": [
+        0.008192711264071928,
+        0.02713947563866683
+      ],
+      "position_auc_delta_per_step_six_setting95": [
+        0.00792724137692831,
+        0.02740494552581045
+      ],
+      "position_auc_delta_per_step_two_setting95": [
+        0.008760166501118875,
+        0.026572020401619885
+      ],
+      "position_auc_delta_tuned_ewma": -4.787268908701403e-05,
+      "position_auc_delta_tuned_ewma_ci95": [
+        -0.0003202631242890996,
+        0.00022444576514473456
+      ],
+      "position_auc_delta_tuned_ewma_simultaneous95": [
+        -0.00048615130163370303,
+        0.00039040592345967497
+      ],
+      "position_auc_delta_tuned_ewma_four_setting95": [
+        -0.0005533105411439618,
+        0.0004575651629699337
+      ],
+      "position_auc_delta_tuned_ewma_six_setting95": [
+        -0.0005674742819168809,
+        0.00047172890374285283
+      ],
+      "position_auc_delta_tuned_ewma_two_setting95": [
+        -0.0005230348327981026,
+        0.0004272894546240746
+      ],
+      "position_auc_delta_tuned_ewma_position": 0.00021282547006207242,
+      "position_auc_delta_tuned_ewma_position_ci95": [
+        -0.0010201847960551707,
+        0.0014830004075291469
+      ],
+      "position_auc_delta_tuned_ewma_position_simultaneous95": [
+        -0.0017973424428455007,
+        0.0022229933829696455
+      ],
+      "position_auc_delta_tuned_ewma_position_four_setting95": [
+        -0.0021053687632136093,
+        0.002531019703337754
+      ],
+      "position_auc_delta_tuned_ewma_position_six_setting95": [
+        -0.00217033085904353,
+        0.002595981799167675
+      ],
+      "position_auc_delta_tuned_ewma_position_two_setting95": [
+        -0.0019665090157489507,
+        0.0023921599558730956
+      ]
+    },
+    "ewma_position_logistic": {
+      "auc": 0.9237405323484473,
+      "auc_ci95": [
+        0.9114568099745687,
+        0.9360911908745194
+      ],
+      "auc_delta_per_step": 0.04973205050744589,
+      "auc_delta_per_step_ci95": [
+        0.041298753006035735,
+        0.05896515171996948
+      ],
+      "auc_delta_per_step_simultaneous95": [
+        0.03558338355968312,
+        0.06388071745520865
+      ],
+      "auc_delta_per_step_four_setting95": [
+        0.0334153249661453,
+        0.06604877604874648
+      ],
+      "auc_delta_per_step_six_setting95": [
+        0.03295808601997352,
+        0.06650601499491826
+      ],
+      "auc_delta_per_step_two_setting95": [
+        0.03439269621295131,
+        0.06507140480194047
+      ],
+      "auc_delta_tuned_ewma": 0.029522541222196996,
+      "auc_delta_tuned_ewma_ci95": [
+        0.022584229843410124,
+        0.037088871877206636
+      ],
+      "auc_delta_tuned_ewma_simultaneous95": [
+        0.017770875444308602,
+        0.04127420700008539
+      ],
+      "auc_delta_tuned_ewma_four_setting95": [
+        0.015970119226623804,
+        0.043074963217770185
+      ],
+      "auc_delta_tuned_ewma_six_setting95": [
+        0.015590343570310517,
+        0.04345473887408348
+      ],
+      "auc_delta_tuned_ewma_two_setting95": [
+        0.016781908794912315,
+        0.04226317364948168
+      ],
+      "auc_delta_tuned_ewma_position": 0.03135569810997829,
+      "auc_delta_tuned_ewma_position_ci95": [
+        0.024245867805542727,
+        0.03897587393100351
+      ],
+      "auc_delta_tuned_ewma_position_simultaneous95": [
+        0.019434853924799184,
+        0.0432765422951574
+      ],
+      "auc_delta_tuned_ewma_position_four_setting95": [
+        0.01760817380197746,
+        0.04510322241797912
+      ],
+      "auc_delta_tuned_ewma_position_six_setting95": [
+        0.017222930849207896,
+        0.04548846537074869
+      ],
+      "auc_delta_tuned_ewma_position_two_setting95": [
+        0.018431649991449216,
+        0.04427974622850737
+      ],
+      "position_auc": 0.9062895618066695,
+      "position_auc_ci95": [
+        0.8915539467191367,
+        0.9205952422448067
+      ],
+      "position_auc_delta_per_step": 0.01774811138199439,
+      "position_auc_delta_per_step_ci95": [
+        0.0119758294259282,
+        0.02368652297788003
+      ],
+      "position_auc_delta_per_step_simultaneous95": [
+        0.008303951162304993,
+        0.02719227160168379
+      ],
+      "position_auc_delta_per_step_four_setting95": [
+        0.006856783538765499,
+        0.028639439225223284
+      ],
+      "position_auc_delta_per_step_six_setting95": [
+        0.006551578964916153,
+        0.02894464379907263
+      ],
+      "position_auc_delta_per_step_two_setting95": [
+        0.007509173667321961,
+        0.02798704909666682
+      ],
+      "position_auc_delta_tuned_ewma": 3.414524153799725e-05,
+      "position_auc_delta_tuned_ewma_ci95": [
+        -0.0010823770568765185,
+        0.0011343630322620253
+      ],
+      "position_auc_delta_tuned_ewma_simultaneous95": [
+        -0.0017440979700488438,
+        0.0018123884531248383
+      ],
+      "position_auc_delta_tuned_ewma_four_setting95": [
+        -0.002016585511844487,
+        0.0020848759949204814
+      ],
+      "position_auc_delta_tuned_ewma_six_setting95": [
+        -0.002074052554860272,
+        0.0021423430379362667
+      ],
+      "position_auc_delta_tuned_ewma_two_setting95": [
+        -0.0018937468167752132,
+        0.001962037299851208
+      ],
+      "position_auc_delta_tuned_ewma_position": 0.0002948434006870837,
+      "position_auc_delta_tuned_ewma_position_ci95": [
+        -0.00011944151780989842,
+        0.0007364388151771871
+      ],
+      "position_auc_delta_tuned_ewma_position_simultaneous95": [
+        -0.000380353983781956,
+        0.0009700407851561234
+      ],
+      "position_auc_delta_tuned_ewma_position_four_setting95": [
+        -0.0004838172639013478,
+        0.0010735040652755153
+      ],
+      "position_auc_delta_tuned_ewma_position_six_setting95": [
+        -0.0005056374496243136,
+        0.001095324250998481
+      ],
+      "position_auc_delta_tuned_ewma_position_two_setting95": [
+        -0.00043717551935148363,
+        0.001026862320725651
+      ]
+    },
+    "colored_kernel_balanced": {
+      "auc": 0.8893670363575545,
+      "auc_ci95": [
+        0.8753049380721384,
+        0.9028818454166389
+      ],
+      "auc_delta_per_step": 0.015358554516553102,
+      "auc_delta_per_step_ci95": [
+        0.012079109288765103,
+        0.018928335503861415
+      ],
+      "auc_delta_per_step_simultaneous95": [
+        0.009854776057231961,
+        0.020862332975874243
+      ],
+      "auc_delta_per_step_four_setting95": [
+        0.009011409383204317,
+        0.021705699649901888
+      ],
+      "auc_delta_per_step_six_setting95": [
+        0.008833545145393498,
+        0.021883563887712707
+      ],
+      "auc_delta_per_step_two_setting95": [
+        0.009391603138191342,
+        0.021325505894914863
+      ],
+      "auc_delta_tuned_ewma": -0.004850954768695792,
+      "auc_delta_tuned_ewma_ci95": [
+        -0.007457455958399198,
+        -0.002411334511263706
+      ],
+      "auc_delta_tuned_ewma_simultaneous95": [
+        -0.008914575859850633,
+        -0.0007873336775409525
+      ],
+      "auc_delta_tuned_ewma_four_setting95": [
+        -0.00953726128032785,
+        -0.00016464825706373476
+      ],
+      "auc_delta_tuned_ewma_six_setting95": [
+        -0.009668584311127926,
+        -3.332522626365783e-05
+      ],
+      "auc_delta_tuned_ewma_two_setting95": [
+        -0.009256551696373922,
+        -0.000445357841017663
+      ],
+      "auc_delta_tuned_ewma_position": -0.0030177978809144967,
+      "auc_delta_tuned_ewma_position_ci95": [
+        -0.007216141362812803,
+        0.0009753704178962808
+      ],
+      "auc_delta_tuned_ewma_position_simultaneous95": [
+        -0.0095579460537625,
+        0.0035223502919335074
+      ],
+      "auc_delta_tuned_ewma_position_four_setting95": [
+        -0.010560119933570724,
+        0.0045245241717417305
+      ],
+      "auc_delta_tuned_ewma_position_six_setting95": [
+        -0.010771476273316441,
+        0.0047358805114874475
+      ],
+      "auc_delta_tuned_ewma_position_two_setting95": [
+        -0.010108335126027197,
+        0.004072739364198203
+      ],
+      "position_auc": 0.9015909893716536,
+      "position_auc_ci95": [
+        0.8868119869632254,
+        0.9156752670695127
+      ],
+      "position_auc_delta_per_step": 0.013049538946978467,
+      "position_auc_delta_per_step_ci95": [
+        0.009771245762050958,
+        0.016404690306579945
+      ],
+      "position_auc_delta_per_step_simultaneous95": [
+        0.0076675935769924255,
+        0.018431484316964508
+      ],
+      "position_auc_delta_per_step_four_setting95": [
+        0.006842895889752402,
+        0.019256182004204533
+      ],
+      "position_auc_delta_per_step_six_setting95": [
+        0.006668968901548354,
+        0.01943010899240858
+      ],
+      "position_auc_delta_per_step_two_setting95": [
+        0.007214673575659187,
+        0.018884404318297746
+      ],
+      "position_auc_delta_tuned_ewma": -0.004664427193477927,
+      "position_auc_delta_tuned_ewma_ci95": [
+        -0.006974536211199528,
+        -0.002397761390283384
+      ],
+      "position_auc_delta_tuned_ewma_simultaneous95": [
+        -0.008331570638847622,
+        -0.0009972837481082315
+      ],
+      "position_auc_delta_tuned_ewma_four_setting95": [
+        -0.008893502154362364,
+        -0.00043535223259349044
+      ],
+      "position_auc_delta_tuned_ewma_six_setting95": [
+        -0.009012012315822257,
+        -0.0003168420711335976
+      ],
+      "position_auc_delta_tuned_ewma_two_setting95": [
+        -0.008640180723117268,
+        -0.0006886736638385864
+      ],
+      "position_auc_delta_tuned_ewma_position": -0.0044037290343288404,
+      "position_auc_delta_tuned_ewma_position_ci95": [
+        -0.00745421634326959,
+        -0.001361740459329864
+      ],
+      "position_auc_delta_tuned_ewma_position_simultaneous95": [
+        -0.00927346145547766,
+        0.00046600338681997925
+      ],
+      "position_auc_delta_tuned_ewma_position_four_setting95": [
+        -0.010019670639910465,
+        0.0012122125712527836
+      ],
+      "position_auc_delta_tuned_ewma_position_six_setting95": [
+        -0.010177044569808273,
+        0.0013695865011505923
+      ],
+      "position_auc_delta_tuned_ewma_position_two_setting95": [
+        -0.00968327594876096,
+        0.0008758178801032803
+      ]
+    },
+    "colored_kernel_stationary": {
+      "auc": 0.8916159772562183,
+      "auc_ci95": [
+        0.8776645019931073,
+        0.9052245637936882
+      ],
+      "auc_delta_per_step": 0.01760749541521689,
+      "auc_delta_per_step_ci95": [
+        0.013566294530846013,
+        0.02203259144376656
+      ],
+      "auc_delta_per_step_simultaneous95": [
+        0.010793965288030182,
+        0.024421025542403597
+      ],
+      "auc_delta_per_step_four_setting95": [
+        0.009749899963776312,
+        0.025465090866657467
+      ],
+      "auc_delta_per_step_six_setting95": [
+        0.009529708807495176,
+        0.025685282022938603
+      ],
+      "auc_delta_per_step_two_setting95": [
+        0.010220569636060297,
+        0.024994421194373482
+      ],
+      "auc_delta_tuned_ewma": -0.002602013870032005,
+      "auc_delta_tuned_ewma_ci95": [
+        -0.0043766402137212805,
+        -0.0009588610777614192
+      ],
+      "auc_delta_tuned_ewma_simultaneous95": [
+        -0.0053467031174229945,
+        0.00014267537735898487
+      ],
+      "auc_delta_tuned_ewma_four_setting95": [
+        -0.005767283171456836,
+        0.0005632554313928259
+      ],
+      "auc_delta_tuned_ewma_six_setting95": [
+        -0.005855982610328321,
+        0.0006519548702643109
+      ],
+      "auc_delta_tuned_ewma_two_setting95": [
+        -0.005577683659239769,
+        0.00037365591917575816
+      ],
+      "auc_delta_tuned_ewma_position": -0.0007688569822507096,
+      "auc_delta_tuned_ewma_position_ci95": [
+        -0.004122681498497519,
+        0.0024128582353718717
+      ],
+      "auc_delta_tuned_ewma_position_simultaneous95": [
+        -0.0059834560015753525,
+        0.004445742037073933
+      ],
+      "auc_delta_tuned_ewma_position_four_setting95": [
+        -0.006782510517272208,
+        0.005244796552770789
+      ],
+      "auc_delta_tuned_ewma_position_six_setting95": [
+        -0.006951029415137808,
+        0.005413315450636389
+      ],
+      "auc_delta_tuned_ewma_position_two_setting95": [
+        -0.006422292896493695,
+        0.0048845789319922756
+      ],
+      "position_auc": 0.9036696624344369,
+      "position_auc_ci95": [
+        0.888920862561774,
+        0.9178020811583446
+      ],
+      "position_auc_delta_per_step": 0.015128212009761777,
+      "position_auc_delta_per_step_ci95": [
+        0.011301403513220318,
+        0.019107022718553683
+      ],
+      "position_auc_delta_per_step_simultaneous95": [
+        0.008812319360829945,
+        0.02144410465869361
+      ],
+      "position_auc_delta_per_step_four_setting95": [
+        0.007844509079908447,
+        0.022411914939615106
+      ],
+      "position_auc_delta_per_step_six_setting95": [
+        0.007640399950080611,
+        0.022616024069442943
+      ],
+      "position_auc_delta_per_step_two_setting95": [
+        0.008280802611713961,
+        0.021975621407809592
+      ],
+      "position_auc_delta_tuned_ewma": -0.0025857541306946175,
+      "position_auc_delta_tuned_ewma_ci95": [
+        -0.004310591150430959,
+        -0.00089423775962386
+      ],
+      "position_auc_delta_tuned_ewma_simultaneous95": [
+        -0.005310779885743315,
+        0.00013927162435408
+      ],
+      "position_auc_delta_tuned_ewma_four_setting95": [
+        -0.005728346821742145,
+        0.0005568385603529099
+      ],
+      "position_auc_delta_tuned_ewma_six_setting95": [
+        -0.005816410800428593,
+        0.0006449025390393584
+      ],
+      "position_auc_delta_tuned_ewma_two_setting95": [
+        -0.005540105637634581,
+        0.00036859737624534566
+      ],
+      "position_auc_delta_tuned_ewma_position": -0.002325055971545531,
+      "position_auc_delta_tuned_ewma_position_ci95": [
+        -0.0047857404154857865,
+        0.000126038889528662
+      ],
+      "position_auc_delta_tuned_ewma_position_simultaneous95": [
+        -0.006264877060324012,
+        0.0016147651172329497
+      ],
+      "position_auc_delta_tuned_ewma_position_four_setting95": [
+        -0.006868592095815632,
+        0.00221848015272457
+      ],
+      "position_auc_delta_tuned_ewma_position_six_setting95": [
+        -0.0069959143127700215,
+        0.0023458023696789594
+      ],
+      "position_auc_delta_tuned_ewma_position_two_setting95": [
+        -0.006596434452699939,
+        0.0019463225096088771
+      ]
+    }
+  }
+}

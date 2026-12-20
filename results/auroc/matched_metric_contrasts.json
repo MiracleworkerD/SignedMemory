@@ -1,0 +1,167 @@
+{
+  "family": "Exploratory expanded reference family: 24 methods x 2 metrics x 3 references (per_step, tuned_ewma, tuned_ewma_position), max-t within each setting and Bonferroni across six settings. Models fixed; 2000 paired problem bootstrap replicates.",
+  "settings": {
+    "general7b": {
+      "critical": 3.7252915580250887,
+      "auc": {
+        "reference": "tuned_ewma",
+        "difference": -0.012114507052344736,
+        "paired_ci95": [
+          -0.019321251924649244,
+          -0.004759836115320617
+        ],
+        "simultaneous_six_setting95": [
+          -0.02620505648348128,
+          0.001976042378791806
+        ]
+      },
+      "position_auc": {
+        "reference": "tuned_ewma_position",
+        "difference": -0.002847820317830596,
+        "paired_ci95": [
+          -0.005098248821424206,
+          -0.0005150644817986473
+        ],
+        "simultaneous_six_setting95": [
+          -0.0072715253583293445,
+          0.0015758847226681524
+        ]
+      }
+    },
+    "math1p5b": {
+      "critical": 3.700449471502514,
+      "auc": {
+        "reference": "tuned_ewma",
+        "difference": -0.014761419299230694,
+        "paired_ci95": [
+          -0.022119902843538222,
+          -0.0076525602667190315
+        ],
+        "simultaneous_six_setting95": [
+          -0.028473742233189242,
+          -0.0010490963652721452
+        ]
+      },
+      "position_auc": {
+        "reference": "tuned_ewma_position",
+        "difference": -0.0025449886221369233,
+        "paired_ci95": [
+          -0.005507378171275609,
+          0.0004561474687779378
+        ],
+        "simultaneous_six_setting95": [
+          -0.008093041203174871,
+          0.003003063958901025
+        ]
+      }
+    },
+    "gsm_general7b": {
+      "critical": 3.6478813167649666,
+      "auc": {
+        "reference": "tuned_ewma",
+        "difference": -0.0013054930503102469,
+        "paired_ci95": [
+          -0.003267654076319196,
+          0.0006435274564903974
+        ],
+        "simultaneous_six_setting95": [
+          -0.004972172415003256,
+          0.002361186314382762
+        ]
+      },
+      "position_auc": {
+        "reference": "tuned_ewma_position",
+        "difference": -0.0031837315958833656,
+        "paired_ci95": [
+          -0.007471527281470383,
+          0.0008835414955220614
+        ],
+        "simultaneous_six_setting95": [
+          -0.01102976649450399,
+          0.0046623033027372585
+        ]
+      }
+    },
+    "gsm_math1p5b": {
+      "critical": 3.6350318486256565,
+      "auc": {
+        "reference": "tuned_ewma",
+        "difference": -0.0011419730280579632,
+        "paired_ci95": [
+          -0.003211025013180863,
+          0.0009621316079395916
+        ],
+        "simultaneous_six_setting95": [
+          -0.005065483789931176,
+          0.0027815377338152496
+        ]
+      },
+      "position_auc": {
+        "reference": "tuned_ewma_position",
+        "difference": -0.0071721475309241,
+        "paired_ci95": [
+          -0.013011385574582032,
+          -0.001073050568658205
+        ],
+        "simultaneous_six_setting95": [
+          -0.01813650376594826,
+          0.0037922087041000613
+        ]
+      }
+    },
+    "prefix_prm_math": {
+      "critical": 3.7035555001741574,
+      "auc": {
+        "reference": "tuned_ewma",
+        "difference": -0.00306322568659545,
+        "paired_ci95": [
+          -0.006643225324454352,
+          0.00028236079809856656
+        ],
+        "simultaneous_six_setting95": [
+          -0.009433881967981055,
+          0.0033074305947901556
+        ]
+      },
+      "position_auc": {
+        "reference": "tuned_ewma_position",
+        "difference": 0.0006832812399245602,
+        "paired_ci95": [
+          -0.0009221471349096094,
+          0.0023618711266335016
+        ],
+        "simultaneous_six_setting95": [
+          -0.0024264375429342367,
+          0.003793000022783357
+        ]
+      }
+    },
+    "prefix_prm_gsm": {
+      "critical": 3.68506725291492,
+      "auc": {
+        "reference": "tuned_ewma",
+        "difference": -0.004850954768695792,
+        "paired_ci95": [
+          -0.007471307452406556,
+          -0.0024928071665495264
+        ],
+        "simultaneous_six_setting95": [
+          -0.009543629027964485,
+          -0.0001582805094270997
+        ]
+      },
+      "position_auc": {
+        "reference": "tuned_ewma_position",
+        "difference": -0.0044037290343288404,
+        "paired_ci95": [
+          -0.00748008633020234,
+          -0.0013772115457262519
+        ],
+        "simultaneous_six_setting95": [
+          -0.009960763849370087,
+          0.0011533057807124065
+        ]
+      }
+    }
+  }
+}

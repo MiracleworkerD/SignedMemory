@@ -1,0 +1,8 @@
+{
+ "mode": "problem plus current step only",
+ "seconds": {
+  "math": 93.4606032371521,
+  "olympiadbench": 146.4667365550995,
+  "omnimath": 131.08923268318176
+ }
+}

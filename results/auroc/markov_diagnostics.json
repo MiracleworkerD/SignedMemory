@@ -1,0 +1,3197 @@
+{
+  "seed": 20260912,
+  "bootstrap": 2000,
+  "protocol": {
+    "split": "Same sample-order group IDs and five outer problem folds as evaluate_probes.py",
+    "targets": "Next observed binary label conditional on gold preceding labels; no feature/classifier evaluation changes",
+    "models": "Jeffreys-smoothed categorical transition probabilities; unseen refined contexts back off to first order. No tuning.",
+    "contexts": {
+      "first_order": "current label",
+      "second_order": "current and preceding label; separate start sentinel",
+      "position_dependent": "current label and absolute source-step bins 1-3,4-6,7-10,11+",
+      "run_age_dependent": "current label, observed run-age bins 1-3,4-6,7-10,11+, initial-run indicator"
+    },
+    "censoring": "Final runs are right censored. Only observed next-step transitions contribute exposures. Initial-run age means time since observation began, not true pre-trajectory dwell age.",
+    "estimand": "Transition-weighted next-label loss on observed trajectories; conditional on a next label being observed. Censoring/termination need not be independent of labels.",
+    "uncertainty": "Paired problem bootstrap within fixed outer folds, conditional on fitted models; overlapping training folds and refit uncertainty not modeled.",
+    "limitations": "Rare recovery events and short/truncated trajectories limit power; failure to outperform first order does not establish geometric dwell times. Refined categorical models incur extra sparse-cell estimation error."
+  },
+  "datasets": {
+    "MATH": {
+      "n_problems": 1000,
+      "n_steps": 7538,
+      "n_transitions": 6538,
+      "trajectory_lengths": {
+        "2": 68,
+        "3": 92,
+        "4": 112,
+        "5": 110,
+        "6": 117,
+        "7": 84,
+        "8": 74,
+        "9": 67,
+        "10": 60,
+        "11": 39,
+        "12": 38,
+        "13": 25,
+        "14": 34,
+        "15": 24,
+        "16": 16,
+        "17": 16,
+        "18": 6,
+        "19": 12,
+        "20": 2,
+        "21": 1,
+        "22": 1,
+        "24": 1,
+        "26": 1
+      },
+      "initial_error_fraction": 0.206,
+      "descriptive": {
+        "transition_counts": [
+          [
+            3378,
+            411
+          ],
+          [
+            0,
+            2749
+          ]
+        ],
+        "transition_rates": [
+          [
+            0.8915281076801267,
+            0.10847189231987332
+          ],
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "runs": [
+          {
+            "state": 0,
+            "initial": false,
+            "n_runs": 0,
+            "completed": 0,
+            "right_censored": 0,
+            "observed_steps": 0
+          },
+          {
+            "state": 0,
+            "initial": true,
+            "n_runs": 794,
+            "completed": 411,
+            "right_censored": 383,
+            "observed_steps": 4172
+          },
+          {
+            "state": 1,
+            "initial": false,
+            "n_runs": 411,
+            "completed": 0,
+            "right_censored": 411,
+            "observed_steps": 1715
+          },
+          {
+            "state": 1,
+            "initial": true,
+            "n_runs": 206,
+            "completed": 0,
+            "right_censored": 206,
+            "observed_steps": 1651
+          }
+        ],
+        "dwell_observation_counts": [
+          {
+            "state": 0,
+            "initial_run": true,
+            "observed_length": 1,
+            "right_censored": false,
+            "n_runs": 115
+          },
+          {
+            "state": 0,
+            "initial_run": true,
+            "observed_length": 2,
+            "right_censored": false,
+            "n_runs": 73
+          },
+          {
+            "state": 0,
+            "initial_run": true,
+            "observed_length": 2,
+            "right_censored": true,
+            "n_runs": 35
+          },
+          {
+            "state": 0,
+            "initial_run": true,
+            "observed_length": 3,
+            "right_censored": false,
+            "n_runs": 61
+          },
+          {
+            "state": 0,
+            "initial_run": true,
+            "observed_length": 3,
+            "right_censored": true,
+            "n_runs": 32
+          },
+          {
+            "state": 0,
+            "initial_run": true,
+            "observed_length": 4,
+            "right_censored": false,
+            "n_runs": 56
+          },
+          {
+            "state": 0,
+            "initial_run": true,
+            "observed_length": 4,
+            "right_censored": true,
+            "n_runs": 52
+          },
+          {
+            "state": 0,
+            "initial_run": true,
+            "observed_length": 5,
+            "right_censored": false,
+            "n_runs": 27
+          },
+          {
+            "state": 0,
+            "initial_run": true,
+            "observed_length": 5,
+            "right_censored": true,
+            "n_runs": 44
+          },
+          {
+            "state": 0,
+            "initial_run": true,
+            "observed_length": 6,
+            "right_censored": false,
+            "n_runs": 26
+          },
+          {
+            "state": 0,
+            "initial_run": true,
+            "observed_length": 6,
+            "right_censored": true,
+            "n_runs": 45
+          },
+          {
+            "state": 0,
+            "initial_run": true,
+            "observed_length": 7,
+            "right_censored": false,
+            "n_runs": 12
+          },
+          {
+            "state": 0,
+            "initial_run": true,
+            "observed_length": 7,
+            "right_censored": true,
+            "n_runs": 32
+          },
+          {
+            "state": 0,
+            "initial_run": true,
+            "observed_length": 8,
+            "right_censored": false,
+            "n_runs": 17
+          },
+          {
+            "state": 0,
+            "initial_run": true,
+            "observed_length": 8,
+            "right_censored": true,
+            "n_runs": 30
+          },
+          {
+            "state": 0,
+            "initial_run": true,
+            "observed_length": 9,
+            "right_censored": false,
+            "n_runs": 5
+          },
+          {
+            "state": 0,
+            "initial_run": true,
+            "observed_length": 9,
+            "right_censored": true,
+            "n_runs": 22
+          },
+          {
+            "state": 0,
+            "initial_run": true,
+            "observed_length": 10,
+            "right_censored": false,
+            "n_runs": 6
+          },
+          {
+            "state": 0,
+            "initial_run": true,
+            "observed_length": 10,
+            "right_censored": true,
+            "n_runs": 23
+          },
+          {
+            "state": 0,
+            "initial_run": true,
+            "observed_length": 11,
+            "right_censored": false,
+            "n_runs": 4
+          },
+          {
+            "state": 0,
+            "initial_run": true,
+            "observed_length": 11,
+            "right_censored": true,
+            "n_runs": 8
+          },
+          {
+            "state": 0,
+            "initial_run": true,
+            "observed_length": 12,
+            "right_censored": false,
+            "n_runs": 3
+          },
+          {
+            "state": 0,
+            "initial_run": true,
+            "observed_length": 12,
+            "right_censored": true,
+            "n_runs": 14
+          },
+          {
+            "state": 0,
+            "initial_run": true,
+            "observed_length": 13,
+            "right_censored": false,
+            "n_runs": 3
+          },
+          {
+            "state": 0,
+            "initial_run": true,
+            "observed_length": 13,
+            "right_censored": true,
+            "n_runs": 8
+          },
+          {
+            "state": 0,
+            "initial_run": true,
+            "observed_length": 14,
+            "right_censored": true,
+            "n_runs": 10
+          },
+          {
+            "state": 0,
+            "initial_run": true,
+            "observed_length": 15,
+            "right_censored": false,
+            "n_runs": 3
+          },
+          {
+            "state": 0,
+            "initial_run": true,
+            "observed_length": 15,
+            "right_censored": true,
+            "n_runs": 8
+          },
+          {
+            "state": 0,
+            "initial_run": true,
+            "observed_length": 16,
+            "right_censored": true,
+            "n_runs": 6
+          },
+          {
+            "state": 0,
+            "initial_run": true,
+            "observed_length": 17,
+            "right_censored": true,
+            "n_runs": 6
+          },
+          {
+            "state": 0,
+            "initial_run": true,
+            "observed_length": 18,
+            "right_censored": true,
+            "n_runs": 2
+          },
+          {
+            "state": 0,
+            "initial_run": true,
+            "observed_length": 19,
+            "right_censored": true,
+            "n_runs": 6
+          },
+          {
+            "state": 1,
+            "initial_run": false,
+            "observed_length": 1,
+            "right_censored": true,
+            "n_runs": 90
+          },
+          {
+            "state": 1,
+            "initial_run": false,
+            "observed_length": 2,
+            "right_censored": true,
+            "n_runs": 82
+          },
+          {
+            "state": 1,
+            "initial_run": false,
+            "observed_length": 3,
+            "right_censored": true,
+            "n_runs": 62
+          },
+          {
+            "state": 1,
+            "initial_run": false,
+            "observed_length": 4,
+            "right_censored": true,
+            "n_runs": 38
+          },
+          {
+            "state": 1,
+            "initial_run": false,
+            "observed_length": 5,
+            "right_censored": true,
+            "n_runs": 34
+          },
+          {
+            "state": 1,
+            "initial_run": false,
+            "observed_length": 6,
+            "right_censored": true,
+            "n_runs": 17
+          },
+          {
+            "state": 1,
+            "initial_run": false,
+            "observed_length": 7,
+            "right_censored": true,
+            "n_runs": 19
+          },
+          {
+            "state": 1,
+            "initial_run": false,
+            "observed_length": 8,
+            "right_censored": true,
+            "n_runs": 24
+          },
+          {
+            "state": 1,
+            "initial_run": false,
+            "observed_length": 9,
+            "right_censored": true,
+            "n_runs": 8
+          },
+          {
+            "state": 1,
+            "initial_run": false,
+            "observed_length": 10,
+            "right_censored": true,
+            "n_runs": 9
+          },
+          {
+            "state": 1,
+            "initial_run": false,
+            "observed_length": 11,
+            "right_censored": true,
+            "n_runs": 8
+          },
+          {
+            "state": 1,
+            "initial_run": false,
+            "observed_length": 12,
+            "right_censored": true,
+            "n_runs": 5
+          },
+          {
+            "state": 1,
+            "initial_run": false,
+            "observed_length": 13,
+            "right_censored": true,
+            "n_runs": 5
+          },
+          {
+            "state": 1,
+            "initial_run": false,
+            "observed_length": 14,
+            "right_censored": true,
+            "n_runs": 5
+          },
+          {
+            "state": 1,
+            "initial_run": false,
+            "observed_length": 15,
+            "right_censored": true,
+            "n_runs": 2
+          },
+          {
+            "state": 1,
+            "initial_run": false,
+            "observed_length": 16,
+            "right_censored": true,
+            "n_runs": 1
+          },
+          {
+            "state": 1,
+            "initial_run": false,
+            "observed_length": 17,
+            "right_censored": true,
+            "n_runs": 1
+          },
+          {
+            "state": 1,
+            "initial_run": false,
+            "observed_length": 18,
+            "right_censored": true,
+            "n_runs": 1
+          },
+          {
+            "state": 1,
+            "initial_run": true,
+            "observed_length": 2,
+            "right_censored": true,
+            "n_runs": 8
+          },
+          {
+            "state": 1,
+            "initial_run": true,
+            "observed_length": 3,
+            "right_censored": true,
+            "n_runs": 27
+          },
+          {
+            "state": 1,
+            "initial_run": true,
+            "observed_length": 4,
+            "right_censored": true,
+            "n_runs": 19
+          },
+          {
+            "state": 1,
+            "initial_run": true,
+            "observed_length": 5,
+            "right_censored": true,
+            "n_runs": 22
+          },
+          {
+            "state": 1,
+            "initial_run": true,
+            "observed_length": 6,
+            "right_censored": true,
+            "n_runs": 17
+          },
+          {
+            "state": 1,
+            "initial_run": true,
+            "observed_length": 7,
+            "right_censored": true,
+            "n_runs": 20
+          },
+          {
+            "state": 1,
+            "initial_run": true,
+            "observed_length": 8,
+            "right_censored": true,
+            "n_runs": 16
+          },
+          {
+            "state": 1,
+            "initial_run": true,
+            "observed_length": 9,
+            "right_censored": true,
+            "n_runs": 14
+          },
+          {
+            "state": 1,
+            "initial_run": true,
+            "observed_length": 10,
+            "right_censored": true,
+            "n_runs": 9
+          },
+          {
+            "state": 1,
+            "initial_run": true,
+            "observed_length": 11,
+            "right_censored": true,
+            "n_runs": 13
+          },
+          {
+            "state": 1,
+            "initial_run": true,
+            "observed_length": 12,
+            "right_censored": true,
+            "n_runs": 6
+          },
+          {
+            "state": 1,
+            "initial_run": true,
+            "observed_length": 13,
+            "right_censored": true,
+            "n_runs": 5
+          },
+          {
+            "state": 1,
+            "initial_run": true,
+            "observed_length": 14,
+            "right_censored": true,
+            "n_runs": 9
+          },
+          {
+            "state": 1,
+            "initial_run": true,
+            "observed_length": 15,
+            "right_censored": true,
+            "n_runs": 7
+          },
+          {
+            "state": 1,
+            "initial_run": true,
+            "observed_length": 16,
+            "right_censored": true,
+            "n_runs": 2
+          },
+          {
+            "state": 1,
+            "initial_run": true,
+            "observed_length": 17,
+            "right_censored": true,
+            "n_runs": 3
+          },
+          {
+            "state": 1,
+            "initial_run": true,
+            "observed_length": 18,
+            "right_censored": true,
+            "n_runs": 1
+          },
+          {
+            "state": 1,
+            "initial_run": true,
+            "observed_length": 19,
+            "right_censored": true,
+            "n_runs": 3
+          },
+          {
+            "state": 1,
+            "initial_run": true,
+            "observed_length": 20,
+            "right_censored": true,
+            "n_runs": 1
+          },
+          {
+            "state": 1,
+            "initial_run": true,
+            "observed_length": 21,
+            "right_censored": true,
+            "n_runs": 1
+          },
+          {
+            "state": 1,
+            "initial_run": true,
+            "observed_length": 22,
+            "right_censored": true,
+            "n_runs": 1
+          },
+          {
+            "state": 1,
+            "initial_run": true,
+            "observed_length": 24,
+            "right_censored": true,
+            "n_runs": 1
+          },
+          {
+            "state": 1,
+            "initial_run": true,
+            "observed_length": 26,
+            "right_censored": true,
+            "n_runs": 1
+          }
+        ],
+        "second_order_counts": [
+          {
+            "previous_label": -1,
+            "current_label": 0,
+            "next_label": 0,
+            "count": 679
+          },
+          {
+            "previous_label": -1,
+            "current_label": 0,
+            "next_label": 1,
+            "count": 115
+          },
+          {
+            "previous_label": -1,
+            "current_label": 1,
+            "next_label": 1,
+            "count": 206
+          },
+          {
+            "previous_label": 0,
+            "current_label": 0,
+            "next_label": 0,
+            "count": 2699
+          },
+          {
+            "previous_label": 0,
+            "current_label": 0,
+            "next_label": 1,
+            "count": 296
+          },
+          {
+            "previous_label": 0,
+            "current_label": 1,
+            "next_label": 1,
+            "count": 321
+          },
+          {
+            "previous_label": 1,
+            "current_label": 1,
+            "next_label": 1,
+            "count": 2222
+          }
+        ],
+        "exposure_cells": [
+          {
+            "axis": "source_position",
+            "state": 0,
+            "initial_run": true,
+            "value": 1,
+            "exposure": 794,
+            "exits": 115,
+            "exit_rate": 0.14483627204030228
+          },
+          {
+            "axis": "source_position",
+            "state": 0,
+            "initial_run": true,
+            "value": 2,
+            "exposure": 644,
+            "exits": 73,
+            "exit_rate": 0.11335403726708075
+          },
+          {
+            "axis": "source_position",
+            "state": 0,
+            "initial_run": true,
+            "value": 3,
+            "exposure": 539,
+            "exits": 61,
+            "exit_rate": 0.11317254174397032
+          },
+          {
+            "axis": "source_position",
+            "state": 0,
+            "initial_run": true,
+            "value": 4,
+            "exposure": 426,
+            "exits": 56,
+            "exit_rate": 0.13145539906103287
+          },
+          {
+            "axis": "source_position",
+            "state": 0,
+            "initial_run": true,
+            "value": 5,
+            "exposure": 326,
+            "exits": 27,
+            "exit_rate": 0.08282208588957055
+          },
+          {
+            "axis": "source_position",
+            "state": 0,
+            "initial_run": true,
+            "value": 6,
+            "exposure": 254,
+            "exits": 26,
+            "exit_rate": 0.10236220472440945
+          },
+          {
+            "axis": "source_position",
+            "state": 0,
+            "initial_run": true,
+            "value": 7,
+            "exposure": 196,
+            "exits": 12,
+            "exit_rate": 0.061224489795918366
+          },
+          {
+            "axis": "source_position",
+            "state": 0,
+            "initial_run": true,
+            "value": 8,
+            "exposure": 154,
+            "exits": 17,
+            "exit_rate": 0.11038961038961038
+          },
+          {
+            "axis": "source_position",
+            "state": 0,
+            "initial_run": true,
+            "value": 9,
+            "exposure": 115,
+            "exits": 5,
+            "exit_rate": 0.043478260869565216
+          },
+          {
+            "axis": "source_position",
+            "state": 0,
+            "initial_run": true,
+            "value": 10,
+            "exposure": 87,
+            "exits": 6,
+            "exit_rate": 0.06896551724137931
+          },
+          {
+            "axis": "source_position",
+            "state": 0,
+            "initial_run": true,
+            "value": 11,
+            "exposure": 73,
+            "exits": 4,
+            "exit_rate": 0.0547945205479452
+          },
+          {
+            "axis": "source_position",
+            "state": 0,
+            "initial_run": true,
+            "value": 12,
+            "exposure": 55,
+            "exits": 3,
+            "exit_rate": 0.05454545454545454
+          },
+          {
+            "axis": "source_position",
+            "state": 0,
+            "initial_run": true,
+            "value": 13,
+            "exposure": 44,
+            "exits": 3,
+            "exit_rate": 0.06818181818181818
+          },
+          {
+            "axis": "source_position",
+            "state": 0,
+            "initial_run": true,
+            "value": 14,
+            "exposure": 31,
+            "exits": 0,
+            "exit_rate": 0.0
+          },
+          {
+            "axis": "source_position",
+            "state": 0,
+            "initial_run": true,
+            "value": 15,
+            "exposure": 23,
+            "exits": 3,
+            "exit_rate": 0.13043478260869565
+          },
+          {
+            "axis": "source_position",
+            "state": 0,
+            "initial_run": true,
+            "value": 16,
+            "exposure": 14,
+            "exits": 0,
+            "exit_rate": 0.0
+          },
+          {
+            "axis": "source_position",
+            "state": 0,
+            "initial_run": true,
+            "value": 17,
+            "exposure": 8,
+            "exits": 0,
+            "exit_rate": 0.0
+          },
+          {
+            "axis": "source_position",
+            "state": 0,
+            "initial_run": true,
+            "value": 18,
+            "exposure": 6,
+            "exits": 0,
+            "exit_rate": 0.0
+          },
+          {
+            "axis": "source_position",
+            "state": 1,
+            "initial_run": false,
+            "value": 2,
+            "exposure": 90,
+            "exits": 0,
+            "exit_rate": 0.0
+          },
+          {
+            "axis": "source_position",
+            "state": 1,
+            "initial_run": false,
+            "value": 3,
+            "exposure": 130,
+            "exits": 0,
+            "exit_rate": 0.0
+          },
+          {
+            "axis": "source_position",
+            "state": 1,
+            "initial_run": false,
+            "value": 4,
+            "exposure": 150,
+            "exits": 0,
+            "exit_rate": 0.0
+          },
+          {
+            "axis": "source_position",
+            "state": 1,
+            "initial_run": false,
+            "value": 5,
+            "exposure": 162,
+            "exits": 0,
+            "exit_rate": 0.0
+          },
+          {
+            "axis": "source_position",
+            "state": 1,
+            "initial_run": false,
+            "value": 6,
+            "exposure": 134,
+            "exits": 0,
+            "exit_rate": 0.0
+          },
+          {
+            "axis": "source_position",
+            "state": 1,
+            "initial_run": false,
+            "value": 7,
+            "exposure": 128,
+            "exits": 0,
+            "exit_rate": 0.0
+          },
+          {
+            "axis": "source_position",
+            "state": 1,
+            "initial_run": false,
+            "value": 8,
+            "exposure": 112,
+            "exits": 0,
+            "exit_rate": 0.0
+          },
+          {
+            "axis": "source_position",
+            "state": 1,
+            "initial_run": false,
+            "value": 9,
+            "exposure": 98,
+            "exits": 0,
+            "exit_rate": 0.0
+          },
+          {
+            "axis": "source_position",
+            "state": 1,
+            "initial_run": false,
+            "value": 10,
+            "exposure": 75,
+            "exits": 0,
+            "exit_rate": 0.0
+          },
+          {
+            "axis": "source_position",
+            "state": 1,
+            "initial_run": false,
+            "value": 11,
+            "exposure": 63,
+            "exits": 0,
+            "exit_rate": 0.0
+          },
+          {
+            "axis": "source_position",
+            "state": 1,
+            "initial_run": false,
+            "value": 12,
+            "exposure": 49,
+            "exits": 0,
+            "exit_rate": 0.0
+          },
+          {
+            "axis": "source_position",
+            "state": 1,
+            "initial_run": false,
+            "value": 13,
+            "exposure": 40,
+            "exits": 0,
+            "exit_rate": 0.0
+          },
+          {
+            "axis": "source_position",
+            "state": 1,
+            "initial_run": false,
+            "value": 14,
+            "exposure": 28,
+            "exits": 0,
+            "exit_rate": 0.0
+          },
+          {
+            "axis": "source_position",
+            "state": 1,
+            "initial_run": false,
+            "value": 15,
+            "exposure": 19,
+            "exits": 0,
+            "exit_rate": 0.0
+          },
+          {
+            "axis": "source_position",
+            "state": 1,
+            "initial_run": false,
+            "value": 16,
+            "exposure": 14,
+            "exits": 0,
+            "exit_rate": 0.0
+          },
+          {
+            "axis": "source_position",
+            "state": 1,
+            "initial_run": false,
+            "value": 17,
+            "exposure": 7,
+            "exits": 0,
+            "exit_rate": 0.0
+          },
+          {
+            "axis": "source_position",
+            "state": 1,
+            "initial_run": false,
+            "value": 18,
+            "exposure": 4,
+            "exits": 0,
+            "exit_rate": 0.0
+          },
+          {
+            "axis": "source_position",
+            "state": 1,
+            "initial_run": false,
+            "value": 19,
+            "exposure": 1,
+            "exits": 0,
+            "exit_rate": 0.0
+          },
+          {
+            "axis": "source_position",
+            "state": 1,
+            "initial_run": true,
+            "value": 1,
+            "exposure": 206,
+            "exits": 0,
+            "exit_rate": 0.0
+          },
+          {
+            "axis": "source_position",
+            "state": 1,
+            "initial_run": true,
+            "value": 2,
+            "exposure": 198,
+            "exits": 0,
+            "exit_rate": 0.0
+          },
+          {
+            "axis": "source_position",
+            "state": 1,
+            "initial_run": true,
+            "value": 3,
+            "exposure": 171,
+            "exits": 0,
+            "exit_rate": 0.0
+          },
+          {
+            "axis": "source_position",
+            "state": 1,
+            "initial_run": true,
+            "value": 4,
+            "exposure": 152,
+            "exits": 0,
+            "exit_rate": 0.0
+          },
+          {
+            "axis": "source_position",
+            "state": 1,
+            "initial_run": true,
+            "value": 5,
+            "exposure": 130,
+            "exits": 0,
+            "exit_rate": 0.0
+          },
+          {
+            "axis": "source_position",
+            "state": 1,
+            "initial_run": true,
+            "value": 6,
+            "exposure": 113,
+            "exits": 0,
+            "exit_rate": 0.0
+          },
+          {
+            "axis": "source_position",
+            "state": 1,
+            "initial_run": true,
+            "value": 7,
+            "exposure": 93,
+            "exits": 0,
+            "exit_rate": 0.0
+          },
+          {
+            "axis": "source_position",
+            "state": 1,
+            "initial_run": true,
+            "value": 8,
+            "exposure": 77,
+            "exits": 0,
+            "exit_rate": 0.0
+          },
+          {
+            "axis": "source_position",
+            "state": 1,
+            "initial_run": true,
+            "value": 9,
+            "exposure": 63,
+            "exits": 0,
+            "exit_rate": 0.0
+          },
+          {
+            "axis": "source_position",
+            "state": 1,
+            "initial_run": true,
+            "value": 10,
+            "exposure": 54,
+            "exits": 0,
+            "exit_rate": 0.0
+          },
+          {
+            "axis": "source_position",
+            "state": 1,
+            "initial_run": true,
+            "value": 11,
+            "exposure": 41,
+            "exits": 0,
+            "exit_rate": 0.0
+          },
+          {
+            "axis": "source_position",
+            "state": 1,
+            "initial_run": true,
+            "value": 12,
+            "exposure": 35,
+            "exits": 0,
+            "exit_rate": 0.0
+          },
+          {
+            "axis": "source_position",
+            "state": 1,
+            "initial_run": true,
+            "value": 13,
+            "exposure": 30,
+            "exits": 0,
+            "exit_rate": 0.0
+          },
+          {
+            "axis": "source_position",
+            "state": 1,
+            "initial_run": true,
+            "value": 14,
+            "exposure": 21,
+            "exits": 0,
+            "exit_rate": 0.0
+          },
+          {
+            "axis": "source_position",
+            "state": 1,
+            "initial_run": true,
+            "value": 15,
+            "exposure": 14,
+            "exits": 0,
+            "exit_rate": 0.0
+          },
+          {
+            "axis": "source_position",
+            "state": 1,
+            "initial_run": true,
+            "value": 16,
+            "exposure": 12,
+            "exits": 0,
+            "exit_rate": 0.0
+          },
+          {
+            "axis": "source_position",
+            "state": 1,
+            "initial_run": true,
+            "value": 17,
+            "exposure": 9,
+            "exits": 0,
+            "exit_rate": 0.0
+          },
+          {
+            "axis": "source_position",
+            "state": 1,
+            "initial_run": true,
+            "value": 18,
+            "exposure": 8,
+            "exits": 0,
+            "exit_rate": 0.0
+          },
+          {
+            "axis": "source_position",
+            "state": 1,
+            "initial_run": true,
+            "value": 19,
+            "exposure": 5,
+            "exits": 0,
+            "exit_rate": 0.0
+          },
+          {
+            "axis": "source_position",
+            "state": 1,
+            "initial_run": true,
+            "value": 20,
+            "exposure": 4,
+            "exits": 0,
+            "exit_rate": 0.0
+          },
+          {
+            "axis": "source_position",
+            "state": 1,
+            "initial_run": true,
+            "value": 21,
+            "exposure": 3,
+            "exits": 0,
+            "exit_rate": 0.0
+          },
+          {
+            "axis": "source_position",
+            "state": 1,
+            "initial_run": true,
+            "value": 22,
+            "exposure": 2,
+            "exits": 0,
+            "exit_rate": 0.0
+          },
+          {
+            "axis": "source_position",
+            "state": 1,
+            "initial_run": true,
+            "value": 23,
+            "exposure": 2,
+            "exits": 0,
+            "exit_rate": 0.0
+          },
+          {
+            "axis": "source_position",
+            "state": 1,
+            "initial_run": true,
+            "value": 24,
+            "exposure": 1,
+            "exits": 0,
+            "exit_rate": 0.0
+          },
+          {
+            "axis": "source_position",
+            "state": 1,
+            "initial_run": true,
+            "value": 25,
+            "exposure": 1,
+            "exits": 0,
+            "exit_rate": 0.0
+          },
+          {
+            "axis": "observed_run_age",
+            "state": 0,
+            "initial_run": true,
+            "value": 1,
+            "exposure": 794,
+            "exits": 115,
+            "exit_rate": 0.14483627204030228
+          },
+          {
+            "axis": "observed_run_age",
+            "state": 0,
+            "initial_run": true,
+            "value": 2,
+            "exposure": 644,
+            "exits": 73,
+            "exit_rate": 0.11335403726708075
+          },
+          {
+            "axis": "observed_run_age",
+            "state": 0,
+            "initial_run": true,
+            "value": 3,
+            "exposure": 539,
+            "exits": 61,
+            "exit_rate": 0.11317254174397032
+          },
+          {
+            "axis": "observed_run_age",
+            "state": 0,
+            "initial_run": true,
+            "value": 4,
+            "exposure": 426,
+            "exits": 56,
+            "exit_rate": 0.13145539906103287
+          },
+          {
+            "axis": "observed_run_age",
+            "state": 0,
+            "initial_run": true,
+            "value": 5,
+            "exposure": 326,
+            "exits": 27,
+            "exit_rate": 0.08282208588957055
+          },
+          {
+            "axis": "observed_run_age",
+            "state": 0,
+            "initial_run": true,
+            "value": 6,
+            "exposure": 254,
+            "exits": 26,
+            "exit_rate": 0.10236220472440945
+          },
+          {
+            "axis": "observed_run_age",
+            "state": 0,
+            "initial_run": true,
+            "value": 7,
+            "exposure": 196,
+            "exits": 12,
+            "exit_rate": 0.061224489795918366
+          },
+          {
+            "axis": "observed_run_age",
+            "state": 0,
+            "initial_run": true,
+            "value": 8,
+            "exposure": 154,
+            "exits": 17,
+            "exit_rate": 0.11038961038961038
+          },
+          {
+            "axis": "observed_run_age",
+            "state": 0,
+            "initial_run": true,
+            "value": 9,
+            "exposure": 115,
+            "exits": 5,
+            "exit_rate": 0.043478260869565216
+          },
+          {
+            "axis": "observed_run_age",
+            "state": 0,
+            "initial_run": true,
+            "value": 10,
+            "exposure": 87,
+            "exits": 6,
+            "exit_rate": 0.06896551724137931
+          },
+          {
+            "axis": "observed_run_age",
+            "state": 0,
+            "initial_run": true,
+            "value": 11,
+            "exposure": 73,
+            "exits": 4,
+            "exit_rate": 0.0547945205479452
+          },
+          {
+            "axis": "observed_run_age",
+            "state": 0,
+            "initial_run": true,
+            "value": 12,
+            "exposure": 55,
+            "exits": 3,
+            "exit_rate": 0.05454545454545454
+          },
+          {
+            "axis": "observed_run_age",
+            "state": 0,
+            "initial_run": true,
+            "value": 13,
+            "exposure": 44,
+            "exits": 3,
+            "exit_rate": 0.06818181818181818
+          },
+          {
+            "axis": "observed_run_age",
+            "state": 0,
+            "initial_run": true,
+            "value": 14,
+            "exposure": 31,
+            "exits": 0,
+            "exit_rate": 0.0
+          },
+          {
+            "axis": "observed_run_age",
+            "state": 0,
+            "initial_run": true,
+            "value": 15,
+            "exposure": 23,
+            "exits": 3,
+            "exit_rate": 0.13043478260869565
+          },
+          {
+            "axis": "observed_run_age",
+            "state": 0,
+            "initial_run": true,
+            "value": 16,
+            "exposure": 14,
+            "exits": 0,
+            "exit_rate": 0.0
+          },
+          {
+            "axis": "observed_run_age",
+            "state": 0,
+            "initial_run": true,
+            "value": 17,
+            "exposure": 8,
+            "exits": 0,
+            "exit_rate": 0.0
+          },
+          {
+            "axis": "observed_run_age",
+            "state": 0,
+            "initial_run": true,
+            "value": 18,
+            "exposure": 6,
+            "exits": 0,
+            "exit_rate": 0.0
+          },
+          {
+            "axis": "observed_run_age",
+            "state": 1,
+            "initial_run": false,
+            "value": 1,
+            "exposure": 321,
+            "exits": 0,
+            "exit_rate": 0.0
+          },
+          {
+            "axis": "observed_run_age",
+            "state": 1,
+            "initial_run": false,
+            "value": 2,
+            "exposure": 239,
+            "exits": 0,
+            "exit_rate": 0.0
+          },
+          {
+            "axis": "observed_run_age",
+            "state": 1,
+            "initial_run": false,
+            "value": 3,
+            "exposure": 177,
+            "exits": 0,
+            "exit_rate": 0.0
+          },
+          {
+            "axis": "observed_run_age",
+            "state": 1,
+            "initial_run": false,
+            "value": 4,
+            "exposure": 139,
+            "exits": 0,
+            "exit_rate": 0.0
+          },
+          {
+            "axis": "observed_run_age",
+            "state": 1,
+            "initial_run": false,
+            "value": 5,
+            "exposure": 105,
+            "exits": 0,
+            "exit_rate": 0.0
+          },
+          {
+            "axis": "observed_run_age",
+            "state": 1,
+            "initial_run": false,
+            "value": 6,
+            "exposure": 88,
+            "exits": 0,
+            "exit_rate": 0.0
+          },
+          {
+            "axis": "observed_run_age",
+            "state": 1,
+            "initial_run": false,
+            "value": 7,
+            "exposure": 69,
+            "exits": 0,
+            "exit_rate": 0.0
+          },
+          {
+            "axis": "observed_run_age",
+            "state": 1,
+            "initial_run": false,
+            "value": 8,
+            "exposure": 45,
+            "exits": 0,
+            "exit_rate": 0.0
+          },
+          {
+            "axis": "observed_run_age",
+            "state": 1,
+            "initial_run": false,
+            "value": 9,
+            "exposure": 37,
+            "exits": 0,
+            "exit_rate": 0.0
+          },
+          {
+            "axis": "observed_run_age",
+            "state": 1,
+            "initial_run": false,
+            "value": 10,
+            "exposure": 28,
+            "exits": 0,
+            "exit_rate": 0.0
+          },
+          {
+            "axis": "observed_run_age",
+            "state": 1,
+            "initial_run": false,
+            "value": 11,
+            "exposure": 20,
+            "exits": 0,
+            "exit_rate": 0.0
+          },
+          {
+            "axis": "observed_run_age",
+            "state": 1,
+            "initial_run": false,
+            "value": 12,
+            "exposure": 15,
+            "exits": 0,
+            "exit_rate": 0.0
+          },
+          {
+            "axis": "observed_run_age",
+            "state": 1,
+            "initial_run": false,
+            "value": 13,
+            "exposure": 10,
+            "exits": 0,
+            "exit_rate": 0.0
+          },
+          {
+            "axis": "observed_run_age",
+            "state": 1,
+            "initial_run": false,
+            "value": 14,
+            "exposure": 5,
+            "exits": 0,
+            "exit_rate": 0.0
+          },
+          {
+            "axis": "observed_run_age",
+            "state": 1,
+            "initial_run": false,
+            "value": 15,
+            "exposure": 3,
+            "exits": 0,
+            "exit_rate": 0.0
+          },
+          {
+            "axis": "observed_run_age",
+            "state": 1,
+            "initial_run": false,
+            "value": 16,
+            "exposure": 2,
+            "exits": 0,
+            "exit_rate": 0.0
+          },
+          {
+            "axis": "observed_run_age",
+            "state": 1,
+            "initial_run": false,
+            "value": 17,
+            "exposure": 1,
+            "exits": 0,
+            "exit_rate": 0.0
+          },
+          {
+            "axis": "observed_run_age",
+            "state": 1,
+            "initial_run": true,
+            "value": 1,
+            "exposure": 206,
+            "exits": 0,
+            "exit_rate": 0.0
+          },
+          {
+            "axis": "observed_run_age",
+            "state": 1,
+            "initial_run": true,
+            "value": 2,
+            "exposure": 198,
+            "exits": 0,
+            "exit_rate": 0.0
+          },
+          {
+            "axis": "observed_run_age",
+            "state": 1,
+            "initial_run": true,
+            "value": 3,
+            "exposure": 171,
+            "exits": 0,
+            "exit_rate": 0.0
+          },
+          {
+            "axis": "observed_run_age",
+            "state": 1,
+            "initial_run": true,
+            "value": 4,
+            "exposure": 152,
+            "exits": 0,
+            "exit_rate": 0.0
+          },
+          {
+            "axis": "observed_run_age",
+            "state": 1,
+            "initial_run": true,
+            "value": 5,
+            "exposure": 130,
+            "exits": 0,
+            "exit_rate": 0.0
+          },
+          {
+            "axis": "observed_run_age",
+            "state": 1,
+            "initial_run": true,
+            "value": 6,
+            "exposure": 113,
+            "exits": 0,
+            "exit_rate": 0.0
+          },
+          {
+            "axis": "observed_run_age",
+            "state": 1,
+            "initial_run": true,
+            "value": 7,
+            "exposure": 93,
+            "exits": 0,
+            "exit_rate": 0.0
+          },
+          {
+            "axis": "observed_run_age",
+            "state": 1,
+            "initial_run": true,
+            "value": 8,
+            "exposure": 77,
+            "exits": 0,
+            "exit_rate": 0.0
+          },
+          {
+            "axis": "observed_run_age",
+            "state": 1,
+            "initial_run": true,
+            "value": 9,
+            "exposure": 63,
+            "exits": 0,
+            "exit_rate": 0.0
+          },
+          {
+            "axis": "observed_run_age",
+            "state": 1,
+            "initial_run": true,
+            "value": 10,
+            "exposure": 54,
+            "exits": 0,
+            "exit_rate": 0.0
+          },
+          {
+            "axis": "observed_run_age",
+            "state": 1,
+            "initial_run": true,
+            "value": 11,
+            "exposure": 41,
+            "exits": 0,
+            "exit_rate": 0.0
+          },
+          {
+            "axis": "observed_run_age",
+            "state": 1,
+            "initial_run": true,
+            "value": 12,
+            "exposure": 35,
+            "exits": 0,
+            "exit_rate": 0.0
+          },
+          {
+            "axis": "observed_run_age",
+            "state": 1,
+            "initial_run": true,
+            "value": 13,
+            "exposure": 30,
+            "exits": 0,
+            "exit_rate": 0.0
+          },
+          {
+            "axis": "observed_run_age",
+            "state": 1,
+            "initial_run": true,
+            "value": 14,
+            "exposure": 21,
+            "exits": 0,
+            "exit_rate": 0.0
+          },
+          {
+            "axis": "observed_run_age",
+            "state": 1,
+            "initial_run": true,
+            "value": 15,
+            "exposure": 14,
+            "exits": 0,
+            "exit_rate": 0.0
+          },
+          {
+            "axis": "observed_run_age",
+            "state": 1,
+            "initial_run": true,
+            "value": 16,
+            "exposure": 12,
+            "exits": 0,
+            "exit_rate": 0.0
+          },
+          {
+            "axis": "observed_run_age",
+            "state": 1,
+            "initial_run": true,
+            "value": 17,
+            "exposure": 9,
+            "exits": 0,
+            "exit_rate": 0.0
+          },
+          {
+            "axis": "observed_run_age",
+            "state": 1,
+            "initial_run": true,
+            "value": 18,
+            "exposure": 8,
+            "exits": 0,
+            "exit_rate": 0.0
+          },
+          {
+            "axis": "observed_run_age",
+            "state": 1,
+            "initial_run": true,
+            "value": 19,
+            "exposure": 5,
+            "exits": 0,
+            "exit_rate": 0.0
+          },
+          {
+            "axis": "observed_run_age",
+            "state": 1,
+            "initial_run": true,
+            "value": 20,
+            "exposure": 4,
+            "exits": 0,
+            "exit_rate": 0.0
+          },
+          {
+            "axis": "observed_run_age",
+            "state": 1,
+            "initial_run": true,
+            "value": 21,
+            "exposure": 3,
+            "exits": 0,
+            "exit_rate": 0.0
+          },
+          {
+            "axis": "observed_run_age",
+            "state": 1,
+            "initial_run": true,
+            "value": 22,
+            "exposure": 2,
+            "exits": 0,
+            "exit_rate": 0.0
+          },
+          {
+            "axis": "observed_run_age",
+            "state": 1,
+            "initial_run": true,
+            "value": 23,
+            "exposure": 2,
+            "exits": 0,
+            "exit_rate": 0.0
+          },
+          {
+            "axis": "observed_run_age",
+            "state": 1,
+            "initial_run": true,
+            "value": 24,
+            "exposure": 1,
+            "exits": 0,
+            "exit_rate": 0.0
+          },
+          {
+            "axis": "observed_run_age",
+            "state": 1,
+            "initial_run": true,
+            "value": 25,
+            "exposure": 1,
+            "exits": 0,
+            "exit_rate": 0.0
+          }
+        ],
+        "n_recovery_problems": 0
+      },
+      "heldout_summary": {
+        "first_order": {
+          "log_loss": 0.19949718778369552,
+          "brier": 0.05613152931451464
+        },
+        "second_order": {
+          "log_loss": 0.19888259527394908,
+          "brier": 0.05597505891297207
+        },
+        "position_dependent": {
+          "log_loss": 0.19822961190683377,
+          "brier": 0.0558580795408986
+        },
+        "run_age_dependent": {
+          "log_loss": 0.1986190597196726,
+          "brier": 0.055860219086838254
+        }
+      },
+      "heldout_by_source_state": {
+        "0": {
+          "first_order": {
+            "log_loss": 0.34407130335866554,
+            "brier": 0.09685610870118863
+          },
+          "second_order": {
+            "log_loss": 0.342681564740942,
+            "brier": 0.09658529109581415
+          },
+          "position_dependent": {
+            "log_loss": 0.3413868803516511,
+            "brier": 0.09638364713680067
+          },
+          "run_age_dependent": {
+            "log_loss": 0.3413868803516511,
+            "brier": 0.09638364713680067
+          }
+        },
+        "1": {
+          "first_order": {
+            "log_loss": 0.00022788115817297383,
+            "brier": 5.194234012699365e-08
+          },
+          "second_order": {
+            "log_loss": 0.0006816875582575168,
+            "brier": 1.1885089019928807e-06
+          },
+          "position_dependent": {
+            "log_loss": 0.0009131731518635544,
+            "brier": 9.039785585285432e-07
+          },
+          "run_age_dependent": {
+            "log_loss": 0.0018394044360906978,
+            "brier": 5.992502150156288e-06
+          }
+        }
+      },
+      "paired_comparisons_to_first_order": {
+        "second_order": {
+          "log_loss": {
+            "delta": -0.0006145925097464366,
+            "conditional_problem_bootstrap_95_percentile": [
+              -0.0017461350509265796,
+              0.0004731181353253221
+            ]
+          },
+          "brier": {
+            "delta": -0.0001564704015425758,
+            "conditional_problem_bootstrap_95_percentile": [
+              -0.00039670419350429245,
+              7.395463414725062e-05
+            ]
+          }
+        },
+        "position_dependent": {
+          "log_loss": {
+            "delta": -0.0012675758768617429,
+            "conditional_problem_bootstrap_95_percentile": [
+              -0.0028389761481824576,
+              0.0001719926757678414
+            ]
+          },
+          "brier": {
+            "delta": -0.0002734497736160413,
+            "conditional_problem_bootstrap_95_percentile": [
+              -0.0005429553301284915,
+              -2.7391081740269134e-05
+            ]
+          }
+        },
+        "run_age_dependent": {
+          "log_loss": {
+            "delta": -0.0008781280640229039,
+            "conditional_problem_bootstrap_95_percentile": [
+              -0.0024780295848014166,
+              0.0005835295854515646
+            ]
+          },
+          "brier": {
+            "delta": -0.00027131022767638846,
+            "conditional_problem_bootstrap_95_percentile": [
+              -0.0005409466477289503,
+              -2.545143430190902e-05
+            ]
+          }
+        }
+      },
+      "folds": [
+        {
+          "fold": 0,
+          "n_test_problems": 200,
+          "n_test_transitions": 1337,
+          "test_recoveries": 0,
+          "metrics": {
+            "first_order": {
+              "log_loss": 0.18829721400058222,
+              "brier": 0.05280035154736564
+            },
+            "second_order": {
+              "log_loss": 0.1863219617148409,
+              "brier": 0.052351941929953814
+            },
+            "position_dependent": {
+              "log_loss": 0.18748826778173852,
+              "brier": 0.05260528532816245
+            },
+            "run_age_dependent": {
+              "log_loss": 0.18792438740948664,
+              "brier": 0.052607727506433936
+            }
+          }
+        },
+        {
+          "fold": 1,
+          "n_test_problems": 200,
+          "n_test_transitions": 1258,
+          "test_recoveries": 0,
+          "metrics": {
+            "first_order": {
+              "log_loss": 0.19825590866930087,
+              "brier": 0.05637924710174455
+            },
+            "second_order": {
+              "log_loss": 0.19959120446401293,
+              "brier": 0.05662190368342723
+            },
+            "position_dependent": {
+              "log_loss": 0.19946680565063604,
+              "brier": 0.05653126787269161
+            },
+            "run_age_dependent": {
+              "log_loss": 0.19984096687021702,
+              "brier": 0.05653311705794224
+            }
+          }
+        },
+        {
+          "fold": 2,
+          "n_test_problems": 200,
+          "n_test_transitions": 1354,
+          "test_recoveries": 0,
+          "metrics": {
+            "first_order": {
+              "log_loss": 0.19441487554118717,
+              "brier": 0.05148032454863749
+            },
+            "second_order": {
+              "log_loss": 0.19404681034861984,
+              "brier": 0.05142987417722307
+            },
+            "position_dependent": {
+              "log_loss": 0.1925234427373294,
+              "brier": 0.05117286061204193
+            },
+            "run_age_dependent": {
+              "log_loss": 0.19272846857034384,
+              "brier": 0.05117364072395305
+            }
+          }
+        },
+        {
+          "fold": 3,
+          "n_test_problems": 200,
+          "n_test_transitions": 1312,
+          "test_recoveries": 0,
+          "metrics": {
+            "first_order": {
+              "log_loss": 0.20761001665873866,
+              "brier": 0.06021066899464444
+            },
+            "second_order": {
+              "log_loss": 0.20557727738521114,
+              "brier": 0.059740476721329615
+            },
+            "position_dependent": {
+              "log_loss": 0.20526272849490956,
+              "brier": 0.059705851153251326
+            },
+            "run_age_dependent": {
+              "log_loss": 0.20576545062092622,
+              "brier": 0.05970893902170847
+            }
+          }
+        },
+        {
+          "fold": 4,
+          "n_test_problems": 200,
+          "n_test_transitions": 1277,
+          "test_recoveries": 0,
+          "metrics": {
+            "first_order": {
+              "log_loss": 0.2094997824322708,
+              "brier": 0.06011591121820322
+            },
+            "second_order": {
+              "log_loss": 0.20958452680593606,
+              "brier": 0.060081815884547515
+            },
+            "position_dependent": {
+              "log_loss": 0.20708121054230946,
+              "brier": 0.05961502943541532
+            },
+            "run_age_dependent": {
+              "log_loss": 0.20751601605254666,
+              "brier": 0.059617605260799525
+            }
+          }
+        }
+      ]
+    },
+    "GSM8K": {
+      "n_problems": 1000,
+      "n_steps": 3558,
+      "n_transitions": 2558,
+      "trajectory_lengths": {
+        "2": 275,
+        "3": 307,
+        "4": 222,
+        "5": 84,
+        "6": 51,
+        "7": 32,
+        "8": 17,
+        "9": 7,
+        "10": 5
+      },
+      "initial_error_fraction": 0.306,
+      "descriptive": {
+        "transition_counts": [
+          [
+            939,
+            421
+          ],
+          [
+            43,
+            1155
+          ]
+        ],
+        "transition_rates": [
+          [
+            0.6904411764705882,
+            0.3095588235294118
+          ],
+          [
+            0.03589315525876461,
+            0.9641068447412354
+          ]
+        ],
+        "runs": [
+          {
+            "state": 0,
+            "initial": false,
+            "n_runs": 43,
+            "completed": 43,
+            "right_censored": 0,
+            "observed_steps": 55
+          },
+          {
+            "state": 0,
+            "initial": true,
+            "n_runs": 694,
+            "completed": 378,
+            "right_censored": 316,
+            "observed_steps": 1621
+          },
+          {
+            "state": 1,
+            "initial": false,
+            "n_runs": 421,
+            "completed": 15,
+            "right_censored": 406,
+            "observed_steps": 898
+          },
+          {
+            "state": 1,
+            "initial": true,
+            "n_runs": 306,
+            "completed": 28,
+            "right_censored": 278,
+            "observed_steps": 984
+          }
+        ],
+        "dwell_observation_counts": [
+          {
+            "state": 0,
+            "initial_run": false,
+            "observed_length": 1,
+            "right_censored": false,
+            "n_runs": 33
+          },
+          {
+            "state": 0,
+            "initial_run": false,
+            "observed_length": 2,
+            "right_censored": false,
+            "n_runs": 9
+          },
+          {
+            "state": 0,
+            "initial_run": false,
+            "observed_length": 4,
+            "right_censored": false,
+            "n_runs": 1
+          },
+          {
+            "state": 0,
+            "initial_run": true,
+            "observed_length": 1,
+            "right_censored": false,
+            "n_runs": 217
+          },
+          {
+            "state": 0,
+            "initial_run": true,
+            "observed_length": 2,
+            "right_censored": false,
+            "n_runs": 85
+          },
+          {
+            "state": 0,
+            "initial_run": true,
+            "observed_length": 2,
+            "right_censored": true,
+            "n_runs": 133
+          },
+          {
+            "state": 0,
+            "initial_run": true,
+            "observed_length": 3,
+            "right_censored": false,
+            "n_runs": 47
+          },
+          {
+            "state": 0,
+            "initial_run": true,
+            "observed_length": 3,
+            "right_censored": true,
+            "n_runs": 94
+          },
+          {
+            "state": 0,
+            "initial_run": true,
+            "observed_length": 4,
+            "right_censored": false,
+            "n_runs": 16
+          },
+          {
+            "state": 0,
+            "initial_run": true,
+            "observed_length": 4,
+            "right_censored": true,
+            "n_runs": 56
+          },
+          {
+            "state": 0,
+            "initial_run": true,
+            "observed_length": 5,
+            "right_censored": false,
+            "n_runs": 12
+          },
+          {
+            "state": 0,
+            "initial_run": true,
+            "observed_length": 5,
+            "right_censored": true,
+            "n_runs": 21
+          },
+          {
+            "state": 0,
+            "initial_run": true,
+            "observed_length": 6,
+            "right_censored": false,
+            "n_runs": 1
+          },
+          {
+            "state": 0,
+            "initial_run": true,
+            "observed_length": 6,
+            "right_censored": true,
+            "n_runs": 4
+          },
+          {
+            "state": 0,
+            "initial_run": true,
+            "observed_length": 7,
+            "right_censored": true,
+            "n_runs": 4
+          },
+          {
+            "state": 0,
+            "initial_run": true,
+            "observed_length": 8,
+            "right_censored": true,
+            "n_runs": 2
+          },
+          {
+            "state": 0,
+            "initial_run": true,
+            "observed_length": 9,
+            "right_censored": true,
+            "n_runs": 2
+          },
+          {
+            "state": 1,
+            "initial_run": false,
+            "observed_length": 1,
+            "right_censored": false,
+            "n_runs": 12
+          },
+          {
+            "state": 1,
+            "initial_run": false,
+            "observed_length": 1,
+            "right_censored": true,
+            "n_runs": 158
+          },
+          {
+            "state": 1,
+            "initial_run": false,
+            "observed_length": 2,
+            "right_censored": false,
+            "n_runs": 1
+          },
+          {
+            "state": 1,
+            "initial_run": false,
+            "observed_length": 2,
+            "right_censored": true,
+            "n_runs": 136
+          },
+          {
+            "state": 1,
+            "initial_run": false,
+            "observed_length": 3,
+            "right_censored": false,
+            "n_runs": 1
+          },
+          {
+            "state": 1,
+            "initial_run": false,
+            "observed_length": 3,
+            "right_censored": true,
+            "n_runs": 58
+          },
+          {
+            "state": 1,
+            "initial_run": false,
+            "observed_length": 4,
+            "right_censored": false,
+            "n_runs": 1
+          },
+          {
+            "state": 1,
+            "initial_run": false,
+            "observed_length": 4,
+            "right_censored": true,
+            "n_runs": 17
+          },
+          {
+            "state": 1,
+            "initial_run": false,
+            "observed_length": 5,
+            "right_censored": true,
+            "n_runs": 24
+          },
+          {
+            "state": 1,
+            "initial_run": false,
+            "observed_length": 6,
+            "right_censored": true,
+            "n_runs": 7
+          },
+          {
+            "state": 1,
+            "initial_run": false,
+            "observed_length": 7,
+            "right_censored": true,
+            "n_runs": 5
+          },
+          {
+            "state": 1,
+            "initial_run": false,
+            "observed_length": 8,
+            "right_censored": true,
+            "n_runs": 1
+          },
+          {
+            "state": 1,
+            "initial_run": true,
+            "observed_length": 1,
+            "right_censored": false,
+            "n_runs": 21
+          },
+          {
+            "state": 1,
+            "initial_run": true,
+            "observed_length": 2,
+            "right_censored": false,
+            "n_runs": 4
+          },
+          {
+            "state": 1,
+            "initial_run": true,
+            "observed_length": 2,
+            "right_censored": true,
+            "n_runs": 83
+          },
+          {
+            "state": 1,
+            "initial_run": true,
+            "observed_length": 3,
+            "right_censored": false,
+            "n_runs": 1
+          },
+          {
+            "state": 1,
+            "initial_run": true,
+            "observed_length": 3,
+            "right_censored": true,
+            "n_runs": 88
+          },
+          {
+            "state": 1,
+            "initial_run": true,
+            "observed_length": 4,
+            "right_censored": false,
+            "n_runs": 1
+          },
+          {
+            "state": 1,
+            "initial_run": true,
+            "observed_length": 4,
+            "right_censored": true,
+            "n_runs": 63
+          },
+          {
+            "state": 1,
+            "initial_run": true,
+            "observed_length": 5,
+            "right_censored": false,
+            "n_runs": 1
+          },
+          {
+            "state": 1,
+            "initial_run": true,
+            "observed_length": 5,
+            "right_censored": true,
+            "n_runs": 23
+          },
+          {
+            "state": 1,
+            "initial_run": true,
+            "observed_length": 6,
+            "right_censored": true,
+            "n_runs": 9
+          },
+          {
+            "state": 1,
+            "initial_run": true,
+            "observed_length": 7,
+            "right_censored": true,
+            "n_runs": 7
+          },
+          {
+            "state": 1,
+            "initial_run": true,
+            "observed_length": 8,
+            "right_censored": true,
+            "n_runs": 3
+          },
+          {
+            "state": 1,
+            "initial_run": true,
+            "observed_length": 9,
+            "right_censored": true,
+            "n_runs": 1
+          },
+          {
+            "state": 1,
+            "initial_run": true,
+            "observed_length": 10,
+            "right_censored": true,
+            "n_runs": 1
+          }
+        ],
+        "second_order_counts": [
+          {
+            "previous_label": -1,
+            "current_label": 0,
+            "next_label": 0,
+            "count": 477
+          },
+          {
+            "previous_label": -1,
+            "current_label": 0,
+            "next_label": 1,
+            "count": 217
+          },
+          {
+            "previous_label": -1,
+            "current_label": 1,
+            "next_label": 0,
+            "count": 21
+          },
+          {
+            "previous_label": -1,
+            "current_label": 1,
+            "next_label": 1,
+            "count": 285
+          },
+          {
+            "previous_label": 0,
+            "current_label": 0,
+            "next_label": 0,
+            "count": 452
+          },
+          {
+            "previous_label": 0,
+            "current_label": 0,
+            "next_label": 1,
+            "count": 171
+          },
+          {
+            "previous_label": 0,
+            "current_label": 1,
+            "next_label": 0,
+            "count": 12
+          },
+          {
+            "previous_label": 0,
+            "current_label": 1,
+            "next_label": 1,
+            "count": 251
+          },
+          {
+            "previous_label": 1,
+            "current_label": 0,
+            "next_label": 0,
+            "count": 10
+          },
+          {
+            "previous_label": 1,
+            "current_label": 0,
+            "next_label": 1,
+            "count": 33
+          },
+          {
+            "previous_label": 1,
+            "current_label": 1,
+            "next_label": 0,
+            "count": 10
+          },
+          {
+            "previous_label": 1,
+            "current_label": 1,
+            "next_label": 1,
+            "count": 619
+          }
+        ],
+        "exposure_cells": [
+          {
+            "axis": "source_position",
+            "state": 0,
+            "initial_run": false,
+            "value": 2,
+            "exposure": 21,
+            "exits": 14,
+            "exit_rate": 0.6666666666666666
+          },
+          {
+            "axis": "source_position",
+            "state": 0,
+            "initial_run": false,
+            "value": 3,
+            "exposure": 18,
+            "exits": 15,
+            "exit_rate": 0.8333333333333334
+          },
+          {
+            "axis": "source_position",
+            "state": 0,
+            "initial_run": false,
+            "value": 4,
+            "exposure": 7,
+            "exits": 5,
+            "exit_rate": 0.7142857142857143
+          },
+          {
+            "axis": "source_position",
+            "state": 0,
+            "initial_run": false,
+            "value": 5,
+            "exposure": 5,
+            "exits": 5,
+            "exit_rate": 1.0
+          },
+          {
+            "axis": "source_position",
+            "state": 0,
+            "initial_run": false,
+            "value": 6,
+            "exposure": 2,
+            "exits": 2,
+            "exit_rate": 1.0
+          },
+          {
+            "axis": "source_position",
+            "state": 0,
+            "initial_run": false,
+            "value": 8,
+            "exposure": 2,
+            "exits": 2,
+            "exit_rate": 1.0
+          },
+          {
+            "axis": "source_position",
+            "state": 0,
+            "initial_run": true,
+            "value": 1,
+            "exposure": 694,
+            "exits": 217,
+            "exit_rate": 0.3126801152737752
+          },
+          {
+            "axis": "source_position",
+            "state": 0,
+            "initial_run": true,
+            "value": 2,
+            "exposure": 344,
+            "exits": 85,
+            "exit_rate": 0.24709302325581395
+          },
+          {
+            "axis": "source_position",
+            "state": 0,
+            "initial_run": true,
+            "value": 3,
+            "exposure": 165,
+            "exits": 47,
+            "exit_rate": 0.28484848484848485
+          },
+          {
+            "axis": "source_position",
+            "state": 0,
+            "initial_run": true,
+            "value": 4,
+            "exposure": 62,
+            "exits": 16,
+            "exit_rate": 0.25806451612903225
+          },
+          {
+            "axis": "source_position",
+            "state": 0,
+            "initial_run": true,
+            "value": 5,
+            "exposure": 25,
+            "exits": 12,
+            "exit_rate": 0.48
+          },
+          {
+            "axis": "source_position",
+            "state": 0,
+            "initial_run": true,
+            "value": 6,
+            "exposure": 9,
+            "exits": 1,
+            "exit_rate": 0.1111111111111111
+          },
+          {
+            "axis": "source_position",
+            "state": 0,
+            "initial_run": true,
+            "value": 7,
+            "exposure": 4,
+            "exits": 0,
+            "exit_rate": 0.0
+          },
+          {
+            "axis": "source_position",
+            "state": 0,
+            "initial_run": true,
+            "value": 8,
+            "exposure": 2,
+            "exits": 0,
+            "exit_rate": 0.0
+          },
+          {
+            "axis": "source_position",
+            "state": 1,
+            "initial_run": false,
+            "value": 2,
+            "exposure": 158,
+            "exits": 7,
+            "exit_rate": 0.04430379746835443
+          },
+          {
+            "axis": "source_position",
+            "state": 1,
+            "initial_run": false,
+            "value": 3,
+            "exposure": 125,
+            "exits": 3,
+            "exit_rate": 0.024
+          },
+          {
+            "axis": "source_position",
+            "state": 1,
+            "initial_run": false,
+            "value": 4,
+            "exposure": 81,
+            "exits": 2,
+            "exit_rate": 0.024691358024691357
+          },
+          {
+            "axis": "source_position",
+            "state": 1,
+            "initial_run": false,
+            "value": 5,
+            "exposure": 60,
+            "exits": 1,
+            "exit_rate": 0.016666666666666666
+          },
+          {
+            "axis": "source_position",
+            "state": 1,
+            "initial_run": false,
+            "value": 6,
+            "exposure": 38,
+            "exits": 0,
+            "exit_rate": 0.0
+          },
+          {
+            "axis": "source_position",
+            "state": 1,
+            "initial_run": false,
+            "value": 7,
+            "exposure": 20,
+            "exits": 2,
+            "exit_rate": 0.1
+          },
+          {
+            "axis": "source_position",
+            "state": 1,
+            "initial_run": false,
+            "value": 8,
+            "exposure": 6,
+            "exits": 0,
+            "exit_rate": 0.0
+          },
+          {
+            "axis": "source_position",
+            "state": 1,
+            "initial_run": false,
+            "value": 9,
+            "exposure": 4,
+            "exits": 0,
+            "exit_rate": 0.0
+          },
+          {
+            "axis": "source_position",
+            "state": 1,
+            "initial_run": true,
+            "value": 1,
+            "exposure": 306,
+            "exits": 21,
+            "exit_rate": 0.06862745098039216
+          },
+          {
+            "axis": "source_position",
+            "state": 1,
+            "initial_run": true,
+            "value": 2,
+            "exposure": 202,
+            "exits": 4,
+            "exit_rate": 0.019801980198019802
+          },
+          {
+            "axis": "source_position",
+            "state": 1,
+            "initial_run": true,
+            "value": 3,
+            "exposure": 110,
+            "exits": 1,
+            "exit_rate": 0.00909090909090909
+          },
+          {
+            "axis": "source_position",
+            "state": 1,
+            "initial_run": true,
+            "value": 4,
+            "exposure": 46,
+            "exits": 1,
+            "exit_rate": 0.021739130434782608
+          },
+          {
+            "axis": "source_position",
+            "state": 1,
+            "initial_run": true,
+            "value": 5,
+            "exposure": 22,
+            "exits": 1,
+            "exit_rate": 0.045454545454545456
+          },
+          {
+            "axis": "source_position",
+            "state": 1,
+            "initial_run": true,
+            "value": 6,
+            "exposure": 12,
+            "exits": 0,
+            "exit_rate": 0.0
+          },
+          {
+            "axis": "source_position",
+            "state": 1,
+            "initial_run": true,
+            "value": 7,
+            "exposure": 5,
+            "exits": 0,
+            "exit_rate": 0.0
+          },
+          {
+            "axis": "source_position",
+            "state": 1,
+            "initial_run": true,
+            "value": 8,
+            "exposure": 2,
+            "exits": 0,
+            "exit_rate": 0.0
+          },
+          {
+            "axis": "source_position",
+            "state": 1,
+            "initial_run": true,
+            "value": 9,
+            "exposure": 1,
+            "exits": 0,
+            "exit_rate": 0.0
+          },
+          {
+            "axis": "observed_run_age",
+            "state": 0,
+            "initial_run": false,
+            "value": 1,
+            "exposure": 43,
+            "exits": 33,
+            "exit_rate": 0.7674418604651163
+          },
+          {
+            "axis": "observed_run_age",
+            "state": 0,
+            "initial_run": false,
+            "value": 2,
+            "exposure": 10,
+            "exits": 9,
+            "exit_rate": 0.9
+          },
+          {
+            "axis": "observed_run_age",
+            "state": 0,
+            "initial_run": false,
+            "value": 3,
+            "exposure": 1,
+            "exits": 0,
+            "exit_rate": 0.0
+          },
+          {
+            "axis": "observed_run_age",
+            "state": 0,
+            "initial_run": false,
+            "value": 4,
+            "exposure": 1,
+            "exits": 1,
+            "exit_rate": 1.0
+          },
+          {
+            "axis": "observed_run_age",
+            "state": 0,
+            "initial_run": true,
+            "value": 1,
+            "exposure": 694,
+            "exits": 217,
+            "exit_rate": 0.3126801152737752
+          },
+          {
+            "axis": "observed_run_age",
+            "state": 0,
+            "initial_run": true,
+            "value": 2,
+            "exposure": 344,
+            "exits": 85,
+            "exit_rate": 0.24709302325581395
+          },
+          {
+            "axis": "observed_run_age",
+            "state": 0,
+            "initial_run": true,
+            "value": 3,
+            "exposure": 165,
+            "exits": 47,
+            "exit_rate": 0.28484848484848485
+          },
+          {
+            "axis": "observed_run_age",
+            "state": 0,
+            "initial_run": true,
+            "value": 4,
+            "exposure": 62,
+            "exits": 16,
+            "exit_rate": 0.25806451612903225
+          },
+          {
+            "axis": "observed_run_age",
+            "state": 0,
+            "initial_run": true,
+            "value": 5,
+            "exposure": 25,
+            "exits": 12,
+            "exit_rate": 0.48
+          },
+          {
+            "axis": "observed_run_age",
+            "state": 0,
+            "initial_run": true,
+            "value": 6,
+            "exposure": 9,
+            "exits": 1,
+            "exit_rate": 0.1111111111111111
+          },
+          {
+            "axis": "observed_run_age",
+            "state": 0,
+            "initial_run": true,
+            "value": 7,
+            "exposure": 4,
+            "exits": 0,
+            "exit_rate": 0.0
+          },
+          {
+            "axis": "observed_run_age",
+            "state": 0,
+            "initial_run": true,
+            "value": 8,
+            "exposure": 2,
+            "exits": 0,
+            "exit_rate": 0.0
+          },
+          {
+            "axis": "observed_run_age",
+            "state": 1,
+            "initial_run": false,
+            "value": 1,
+            "exposure": 263,
+            "exits": 12,
+            "exit_rate": 0.045627376425855515
+          },
+          {
+            "axis": "observed_run_age",
+            "state": 1,
+            "initial_run": false,
+            "value": 2,
+            "exposure": 115,
+            "exits": 1,
+            "exit_rate": 0.008695652173913044
+          },
+          {
+            "axis": "observed_run_age",
+            "state": 1,
+            "initial_run": false,
+            "value": 3,
+            "exposure": 56,
+            "exits": 1,
+            "exit_rate": 0.017857142857142856
+          },
+          {
+            "axis": "observed_run_age",
+            "state": 1,
+            "initial_run": false,
+            "value": 4,
+            "exposure": 38,
+            "exits": 1,
+            "exit_rate": 0.02631578947368421
+          },
+          {
+            "axis": "observed_run_age",
+            "state": 1,
+            "initial_run": false,
+            "value": 5,
+            "exposure": 13,
+            "exits": 0,
+            "exit_rate": 0.0
+          },
+          {
+            "axis": "observed_run_age",
+            "state": 1,
+            "initial_run": false,
+            "value": 6,
+            "exposure": 6,
+            "exits": 0,
+            "exit_rate": 0.0
+          },
+          {
+            "axis": "observed_run_age",
+            "state": 1,
+            "initial_run": false,
+            "value": 7,
+            "exposure": 1,
+            "exits": 0,
+            "exit_rate": 0.0
+          },
+          {
+            "axis": "observed_run_age",
+            "state": 1,
+            "initial_run": true,
+            "value": 1,
+            "exposure": 306,
+            "exits": 21,
+            "exit_rate": 0.06862745098039216
+          },
+          {
+            "axis": "observed_run_age",
+            "state": 1,
+            "initial_run": true,
+            "value": 2,
+            "exposure": 202,
+            "exits": 4,
+            "exit_rate": 0.019801980198019802
+          },
+          {
+            "axis": "observed_run_age",
+            "state": 1,
+            "initial_run": true,
+            "value": 3,
+            "exposure": 110,
+            "exits": 1,
+            "exit_rate": 0.00909090909090909
+          },
+          {
+            "axis": "observed_run_age",
+            "state": 1,
+            "initial_run": true,
+            "value": 4,
+            "exposure": 46,
+            "exits": 1,
+            "exit_rate": 0.021739130434782608
+          },
+          {
+            "axis": "observed_run_age",
+            "state": 1,
+            "initial_run": true,
+            "value": 5,
+            "exposure": 22,
+            "exits": 1,
+            "exit_rate": 0.045454545454545456
+          },
+          {
+            "axis": "observed_run_age",
+            "state": 1,
+            "initial_run": true,
+            "value": 6,
+            "exposure": 12,
+            "exits": 0,
+            "exit_rate": 0.0
+          },
+          {
+            "axis": "observed_run_age",
+            "state": 1,
+            "initial_run": true,
+            "value": 7,
+            "exposure": 5,
+            "exits": 0,
+            "exit_rate": 0.0
+          },
+          {
+            "axis": "observed_run_age",
+            "state": 1,
+            "initial_run": true,
+            "value": 8,
+            "exposure": 2,
+            "exits": 0,
+            "exit_rate": 0.0
+          },
+          {
+            "axis": "observed_run_age",
+            "state": 1,
+            "initial_run": true,
+            "value": 9,
+            "exposure": 1,
+            "exits": 0,
+            "exit_rate": 0.0
+          }
+        ],
+        "n_recovery_problems": 42
+      },
+      "heldout_summary": {
+        "first_order": {
+          "log_loss": 0.40202877051916197,
+          "brier": 0.13002321991647267
+        },
+        "second_order": {
+          "log_loss": 0.3910523472274622,
+          "brier": 0.12604650951708488
+        },
+        "position_dependent": {
+          "log_loss": 0.4020024720525216,
+          "brier": 0.13008844490946406
+        },
+        "run_age_dependent": {
+          "log_loss": 0.3928081469360009,
+          "brier": 0.12533017112436434
+        }
+      },
+      "heldout_by_source_state": {
+        "0": {
+          "first_order": {
+            "log_loss": 0.6194783933234667,
+            "brier": 0.21404486486232263
+          },
+          "second_order": {
+            "log_loss": 0.6044536760471484,
+            "brier": 0.20696303180811024
+          },
+          "position_dependent": {
+            "log_loss": 0.6198021764746194,
+            "brier": 0.21418680802868087
+          },
+          "run_age_dependent": {
+            "log_loss": 0.6002732783337502,
+            "brier": 0.20509794793835717
+          }
+        },
+        "1": {
+          "first_order": {
+            "log_loss": 0.15517444079140383,
+            "brier": 0.03463971647210209
+          },
+          "second_order": {
+            "log_loss": 0.14879374355903704,
+            "brier": 0.034188020104902524
+          },
+          "position_dependent": {
+            "log_loss": 0.15475072078870436,
+            "brier": 0.03461784904791576
+          },
+          "run_age_dependent": {
+            "log_loss": 0.15728846521568457,
+            "brier": 0.0347757667278449
+          }
+        }
+      },
+      "paired_comparisons_to_first_order": {
+        "second_order": {
+          "log_loss": {
+            "delta": -0.010976423291699788,
+            "conditional_problem_bootstrap_95_percentile": [
+              -0.01663460957947985,
+              -0.005564584299585835
+            ]
+          },
+          "brier": {
+            "delta": -0.003976710399387795,
+            "conditional_problem_bootstrap_95_percentile": [
+              -0.00622110858183142,
+              -0.0018010828003765748
+            ]
+          }
+        },
+        "position_dependent": {
+          "log_loss": {
+            "delta": -2.6298466640373164e-05,
+            "conditional_problem_bootstrap_95_percentile": [
+              -0.0017850012330759561,
+              0.0017653692344851953
+            ]
+          },
+          "brier": {
+            "delta": 6.522499299138618e-05,
+            "conditional_problem_bootstrap_95_percentile": [
+              -0.0005142538326539197,
+              0.0006964039646012802
+            ]
+          }
+        },
+        "run_age_dependent": {
+          "log_loss": {
+            "delta": -0.009220623583161058,
+            "conditional_problem_bootstrap_95_percentile": [
+              -0.01410325621879046,
+              -0.004201172316230908
+            ]
+          },
+          "brier": {
+            "delta": -0.004693048792108329,
+            "conditional_problem_bootstrap_95_percentile": [
+              -0.006918336849073081,
+              -0.0024233323273788955
+            ]
+          }
+        }
+      },
+      "folds": [
+        {
+          "fold": 0,
+          "n_test_problems": 200,
+          "n_test_transitions": 510,
+          "test_recoveries": 10,
+          "metrics": {
+            "first_order": {
+              "log_loss": 0.39296785091539266,
+              "brier": 0.1275592823923531
+            },
+            "second_order": {
+              "log_loss": 0.3835260662706495,
+              "brier": 0.1227657831749836
+            },
+            "position_dependent": {
+              "log_loss": 0.3931531445965604,
+              "brier": 0.12712769740937171
+            },
+            "run_age_dependent": {
+              "log_loss": 0.38701093497425076,
+              "brier": 0.12445628756301039
+            }
+          }
+        },
+        {
+          "fold": 1,
+          "n_test_problems": 200,
+          "n_test_transitions": 522,
+          "test_recoveries": 7,
+          "metrics": {
+            "first_order": {
+              "log_loss": 0.39716771390672606,
+              "brier": 0.12838559575646344
+            },
+            "second_order": {
+              "log_loss": 0.39135149874508335,
+              "brier": 0.1273966949215271
+            },
+            "position_dependent": {
+              "log_loss": 0.3969608207845505,
+              "brier": 0.12858498936777715
+            },
+            "run_age_dependent": {
+              "log_loss": 0.3900210088709556,
+              "brier": 0.1251182022672295
+            }
+          }
+        },
+        {
+          "fold": 2,
+          "n_test_problems": 200,
+          "n_test_transitions": 509,
+          "test_recoveries": 6,
+          "metrics": {
+            "first_order": {
+              "log_loss": 0.3872510622439352,
+              "brier": 0.12445387398107194
+            },
+            "second_order": {
+              "log_loss": 0.3745818373445565,
+              "brier": 0.12011286740904725
+            },
+            "position_dependent": {
+              "log_loss": 0.3863336304628706,
+              "brier": 0.12443568851335474
+            },
+            "run_age_dependent": {
+              "log_loss": 0.37669466988120115,
+              "brier": 0.1193954334223891
+            }
+          }
+        },
+        {
+          "fold": 3,
+          "n_test_problems": 200,
+          "n_test_transitions": 532,
+          "test_recoveries": 12,
+          "metrics": {
+            "first_order": {
+              "log_loss": 0.430389548146619,
+              "brier": 0.13859384689796664
+            },
+            "second_order": {
+              "log_loss": 0.41237639924143266,
+              "brier": 0.13180157590922956
+            },
+            "position_dependent": {
+              "log_loss": 0.4317289325614448,
+              "brier": 0.13928624034487216
+            },
+            "run_age_dependent": {
+              "log_loss": 0.41498478098962926,
+              "brier": 0.13113414811964128
+            }
+          }
+        },
+        {
+          "fold": 4,
+          "n_test_problems": 200,
+          "n_test_transitions": 485,
+          "test_recoveries": 8,
+          "metrics": {
+            "first_order": {
+              "log_loss": 0.40118848260967177,
+              "brier": 0.13082048069129748
+            },
+            "second_order": {
+              "log_loss": 0.3925396463094065,
+              "brier": 0.1279576480031117
+            },
+            "position_dependent": {
+              "log_loss": 0.40057126038820473,
+              "brier": 0.13066331264511385
+            },
+            "run_age_dependent": {
+              "log_loss": 0.39448908440983393,
+              "brier": 0.12633923110072093
+            }
+          }
+        }
+      ]
+    }
+  }
+}

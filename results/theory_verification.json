@@ -1,0 +1,30 @@
+{
+  "proof_status": "analytic_derivation_with_numerical_checks",
+  "machine_checked": false,
+  "random_seed": 20260912,
+  "symbolic_identities": {
+    "a_minus_b": "0",
+    "stationary_B": "0",
+    "A_second_derivative": "0",
+    "closed_first_order": "0"
+  },
+  "stationary_closed_form": {
+    "parameter_sets": 300,
+    "max_optimizer_abs_difference": 1.10192710511825e-08,
+    "max_wiener_hopf_residual": 3.414046823024819e-12
+  },
+  "finite_path_enumeration": {
+    "parameter_cases": 144,
+    "max_conditional_moment_error": 1.1368683772161603e-13,
+    "max_stationary_signal_error": 1.7763568394002505e-15,
+    "max_finite_lmmse_coefficient_error": 3.0531133177191805e-16,
+    "max_finite_lmmse_error_variance_error": 1.249000902703301e-16,
+    "max_process_noise_identity_error": 9.020562075079397e-17
+  },
+  "stability_checks": {
+    "parameter_sets": 80,
+    "max_finite_error_to_bound_ratio": 0.0022400380091089603,
+    "max_perturbation_regret_to_bound_ratio": 0.2734156854844501
+  },
+  "all_checks_passed": true
+}

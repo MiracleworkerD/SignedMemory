@@ -1,0 +1,2716 @@
+{
+ "results": [
+  {
+   "setting": "general7b",
+   "folds": [
+    {
+     "fold": 0,
+     "rho": 0.8500000000000001,
+     "L": 4,
+     "gamma": 0.0,
+     "kernels": {
+      "1": [
+       1.0,
+       0.8354637994630394
+      ],
+      "2": [
+       1.0,
+       0.6091994226327764,
+       0.6768777118693851
+      ],
+      "3": [
+       1.0,
+       0.487849166603828,
+       0.3783966445034663,
+       0.5255352301456219
+      ],
+      "4": [
+       1.0,
+       0.5513364234269147,
+       0.2826946879631521,
+       0.27076898089182905,
+       0.596093050716193
+      ]
+     },
+     "metrics": {
+      "per_step": {
+       "pooled_snr": 1.082085554013691,
+       "position_snr": 0.9879355139125868,
+       "pooled_auc": 0.7731233483322619,
+       "supported_position_auc": 0.7532803940719351,
+       "all_position_auc": 0.7522255807212952
+      },
+      "kernel_balanced": {
+       "pooled_snr": 1.151411962399456,
+       "position_snr": 1.1191020193254244,
+       "pooled_auc": 0.7809221110056765,
+       "supported_position_auc": 0.7689498492504989,
+       "all_position_auc": 0.7699888203387023
+      },
+      "colored_kernel_balanced": {
+       "pooled_snr": 1.1949011619844239,
+       "position_snr": 1.1183864294585908,
+       "pooled_auc": 0.7927103846323902,
+       "supported_position_auc": 0.7716251220858635,
+       "all_position_auc": 0.7724524864394849
+      },
+      "ewma_tuned_position_snr": {
+       "pooled_snr": 1.1266479643243679,
+       "position_snr": 1.1157180577314394,
+       "pooled_auc": 0.775594260273926,
+       "supported_position_auc": 0.7679094653700794,
+       "all_position_auc": 0.7689536665148441
+      },
+      "empirical_fisher": {
+       "pooled_snr": 1.193753043424337,
+       "position_snr": 1.115453361858719,
+       "pooled_auc": 0.7901170324568654,
+       "supported_position_auc": 0.771455263493142,
+       "all_position_auc": 0.7716864726098298
+      }
+     }
+    },
+    {
+     "fold": 1,
+     "rho": 0.9,
+     "L": 4,
+     "gamma": 0.0,
+     "kernels": {
+      "1": [
+       1.0,
+       0.7818191602277396
+      ],
+      "2": [
+       1.0,
+       0.7173843281369222,
+       0.7732035116429881
+      ],
+      "3": [
+       1.0,
+       0.5376779836110672,
+       0.6811016825122197,
+       0.6684543697982906
+      ],
+      "4": [
+       1.0,
+       0.43531799359309653,
+       0.4242894615704977,
+       0.49673656820377204,
+       0.6337920802893379
+      ]
+     },
+     "metrics": {
+      "per_step": {
+       "pooled_snr": 0.917258594923552,
+       "position_snr": 0.8318268960978312,
+       "pooled_auc": 0.7416032065645248,
+       "supported_position_auc": 0.7179442087445869,
+       "all_position_auc": 0.7180701945017929
+      },
+      "kernel_balanced": {
+       "pooled_snr": 0.9370383107476622,
+       "position_snr": 0.997848157960417,
+       "pooled_auc": 0.7433688608974747,
+       "supported_position_auc": 0.7529401420061111,
+       "all_position_auc": 0.7533630337933283
+      },
+      "colored_kernel_balanced": {
+       "pooled_snr": 0.9741904669117105,
+       "position_snr": 0.9832385870478112,
+       "pooled_auc": 0.751597226427663,
+       "supported_position_auc": 0.7496427864852389,
+       "all_position_auc": 0.7502118874280126
+      },
+      "ewma_tuned_position_snr": {
+       "pooled_snr": 0.8494700464231179,
+       "position_snr": 1.0015413242390632,
+       "pooled_auc": 0.7208089838309211,
+       "supported_position_auc": 0.7528302301554154,
+       "all_position_auc": 0.753297837661632
+      },
+      "empirical_fisher": {
+       "pooled_snr": 0.9898068994312655,
+       "position_snr": 0.9911358287966568,
+       "pooled_auc": 0.7567976745594379,
+       "supported_position_auc": 0.7504341518102482,
+       "all_position_auc": 0.750581332174291
+      }
+     }
+    },
+    {
+     "fold": 2,
+     "rho": 0.8500000000000001,
+     "L": 4,
+     "gamma": 0.0,
+     "kernels": {
+      "1": [
+       1.0,
+       0.7496608188071957
+      ],
+      "2": [
+       1.0,
+       0.6698613481917218,
+       0.6584638760574424
+      ],
+      "3": [
+       1.0,
+       0.625235331664544,
+       0.4953174410883347,
+       0.5880578633010933
+      ],
+      "4": [
+       1.0,
+       0.701825579475645,
+       0.397049537556241,
+       0.4261664278094182,
+       0.7441813803927516
+      ]
+     },
+     "metrics": {
+      "per_step": {
+       "pooled_snr": 0.8100080624331755,
+       "position_snr": 0.8244415905169523,
+       "pooled_auc": 0.7126591984174,
+       "supported_position_auc": 0.715596944928313,
+       "all_position_auc": 0.7112230154682985
+      },
+      "kernel_balanced": {
+       "pooled_snr": 0.8464926585545778,
+       "position_snr": 1.0437160410305772,
+       "pooled_auc": 0.7189710965588769,
+       "supported_position_auc": 0.7603957300460047,
+       "all_position_auc": 0.7552481727010029
+      },
+      "colored_kernel_balanced": {
+       "pooled_snr": 0.8746775861195568,
+       "position_snr": 1.0075104691938719,
+       "pooled_auc": 0.7274444818034808,
+       "supported_position_auc": 0.7549912903658046,
+       "all_position_auc": 0.7501912289648138
+      },
+      "ewma_tuned_position_snr": {
+       "pooled_snr": 0.8175490262397093,
+       "position_snr": 1.0492443005408667,
+       "pooled_auc": 0.7124741822373793,
+       "supported_position_auc": 0.7602617356737683,
+       "all_position_auc": 0.7550144484106748
+      },
+      "empirical_fisher": {
+       "pooled_snr": 0.889600279862878,
+       "position_snr": 1.0402278946838586,
+       "pooled_auc": 0.7285954959234175,
+       "supported_position_auc": 0.7603064004645138,
+       "all_position_auc": 0.7546532381438041
+      }
+     }
+    },
+    {
+     "fold": 3,
+     "rho": 0.9,
+     "L": 4,
+     "gamma": 0.0,
+     "kernels": {
+      "1": [
+       1.0,
+       0.9703315727493952
+      ],
+      "2": [
+       1.0,
+       0.6846846993196134,
+       0.827746372969418
+      ],
+      "3": [
+       1.0,
+       0.5928226812923874,
+       0.5478900304350149,
+       0.6175195983133672
+      ],
+      "4": [
+       1.0,
+       0.6576423088239545,
+       0.4721779084514207,
+       0.44965164641482425,
+       0.5828185072666595
+      ]
+     },
+     "metrics": {
+      "per_step": {
+       "pooled_snr": 0.7541011460248459,
+       "position_snr": 0.7112790341511767,
+       "pooled_auc": 0.7026516743729859,
+       "supported_position_auc": 0.6882552584361962,
+       "all_position_auc": 0.684282671502984
+      },
+      "kernel_balanced": {
+       "pooled_snr": 0.702447070170933,
+       "position_snr": 0.8241011090474286,
+       "pooled_auc": 0.6891691186773155,
+       "supported_position_auc": 0.7154715839079963,
+       "all_position_auc": 0.7119087285687172
+      },
+      "colored_kernel_balanced": {
+       "pooled_snr": 0.7409503478557167,
+       "position_snr": 0.8153508538015558,
+       "pooled_auc": 0.6997495446265938,
+       "supported_position_auc": 0.7113426576449988,
+       "all_position_auc": 0.7077964528986271
+      },
+      "ewma_tuned_position_snr": {
+       "pooled_snr": 0.6265453745281705,
+       "position_snr": 0.8270573572132437,
+       "pooled_auc": 0.6713394983886787,
+       "supported_position_auc": 0.716465984997514,
+       "all_position_auc": 0.7130686011936144
+      },
+      "empirical_fisher": {
+       "pooled_snr": 0.7585414909923266,
+       "position_snr": 0.8145864126649428,
+       "pooled_auc": 0.7018827938909906,
+       "supported_position_auc": 0.7144123305735101,
+       "all_position_auc": 0.7109597418756195
+      }
+     }
+    },
+    {
+     "fold": 4,
+     "rho": 0.8,
+     "L": 4,
+     "gamma": 0.0,
+     "kernels": {
+      "1": [
+       1.0,
+       0.8321787549186243
+      ],
+      "2": [
+       1.0,
+       0.7474979500900358,
+       0.7156484582133043
+      ],
+      "3": [
+       1.0,
+       0.7063432616579588,
+       0.7205338704282748,
+       0.5656780459269672
+      ],
+      "4": [
+       1.0,
+       0.47761243842609674,
+       0.6385288594192533,
+       0.45754519018420337,
+       0.40264118630014345
+      ]
+     },
+     "metrics": {
+      "per_step": {
+       "pooled_snr": 0.9916794869331952,
+       "position_snr": 0.9105624062511174,
+       "pooled_auc": 0.7552455637940476,
+       "supported_position_auc": 0.7331670230458541,
+       "all_position_auc": 0.7339843479465337
+      },
+      "kernel_balanced": {
+       "pooled_snr": 0.9423953128142016,
+       "position_snr": 1.0684023387907566,
+       "pooled_auc": 0.7474692536518226,
+       "supported_position_auc": 0.7709907341411262,
+       "all_position_auc": 0.7715215735161715
+      },
+      "colored_kernel_balanced": {
+       "pooled_snr": 0.9949741436097889,
+       "position_snr": 1.0498471253110522,
+       "pooled_auc": 0.757462741789874,
+       "supported_position_auc": 0.7661914944167261,
+       "all_position_auc": 0.766627421104878
+      },
+      "ewma_tuned_position_snr": {
+       "pooled_snr": 0.9570822878734102,
+       "position_snr": 1.068675219590457,
+       "pooled_auc": 0.7501442969409049,
+       "supported_position_auc": 0.7713471133285816,
+       "all_position_auc": 0.7720063716323845
+      },
+      "empirical_fisher": {
+       "pooled_snr": 1.0359394867158638,
+       "position_snr": 1.0669400151214687,
+       "pooled_auc": 0.7649624827953648,
+       "supported_position_auc": 0.770135424091233,
+       "all_position_auc": 0.7707597479049796
+      }
+     }
+    }
+   ],
+   "point": {
+    "per_step": {
+     "pooled_snr": 0.911026568865692,
+     "position_snr": 0.8532090881859329,
+     "pooled_auc": 0.7370565982962441,
+     "supported_position_auc": 0.7216487658453771
+    },
+    "kernel_balanced": {
+     "pooled_snr": 0.9159570629373661,
+     "position_snr": 1.0106339332309209,
+     "pooled_auc": 0.7359800881582332,
+     "supported_position_auc": 0.7537496078703475
+    },
+    "colored_kernel_balanced": {
+     "pooled_snr": 0.9559387412962392,
+     "position_snr": 0.9948666929625765,
+     "pooled_auc": 0.7457928758560003,
+     "supported_position_auc": 0.7507586701997264
+    },
+    "ewma_tuned_position_snr": {
+     "pooled_snr": 0.875458939877755,
+     "position_snr": 1.012447251863014,
+     "pooled_auc": 0.726072244334362,
+     "supported_position_auc": 0.7537629059050718
+    },
+    "empirical_fisher": {
+     "pooled_snr": 0.9735282400853341,
+     "position_snr": 1.0056687026251292,
+     "pooled_auc": 0.7484710959252152,
+     "supported_position_auc": 0.7533487140865295
+    }
+   },
+   "boot_names": [
+    "per_step",
+    "kernel_balanced",
+    "colored_kernel_balanced",
+    "ewma_tuned_position_snr",
+    "empirical_fisher"
+   ]
+  },
+  {
+   "setting": "math1p5b",
+   "folds": [
+    {
+     "fold": 0,
+     "rho": 0.9,
+     "L": 4,
+     "gamma": 0.0,
+     "kernels": {
+      "1": [
+       1.0,
+       0.9153742403643998
+      ],
+      "2": [
+       1.0,
+       0.9060524923903931,
+       0.8996433135374663
+      ],
+      "3": [
+       1.0,
+       0.7149096122438204,
+       0.7464158944135373,
+       0.7927593171585242
+      ],
+      "4": [
+       1.0,
+       1.0780655769606549,
+       0.7003425063970627,
+       0.8127712946129585,
+       1.108880452814951
+      ]
+     },
+     "metrics": {
+      "per_step": {
+       "pooled_snr": 0.9595074816950135,
+       "position_snr": 0.9278730172110664,
+       "pooled_auc": 0.7476047629250971,
+       "supported_position_auc": 0.7349993630302772,
+       "all_position_auc": 0.731439691938222
+      },
+      "kernel_balanced": {
+       "pooled_snr": 0.9325693718284497,
+       "position_snr": 1.049521708029955,
+       "pooled_auc": 0.7321245761357181,
+       "supported_position_auc": 0.7583124548813113,
+       "all_position_auc": 0.7561798683284336
+      },
+      "colored_kernel_balanced": {
+       "pooled_snr": 0.9782871222125669,
+       "position_snr": 1.042325958908749,
+       "pooled_auc": 0.7453940364803875,
+       "supported_position_auc": 0.7570597477599899,
+       "all_position_auc": 0.7547720591279864
+      },
+      "ewma_tuned_position_snr": {
+       "pooled_snr": 0.8548115851893343,
+       "position_snr": 1.044222176385494,
+       "pooled_auc": 0.7176171089820115,
+       "supported_position_auc": 0.7567412628986369,
+       "all_position_auc": 0.7548755745103722
+      },
+      "empirical_fisher": {
+       "pooled_snr": 0.9313191962032876,
+       "position_snr": 1.0452602475710717,
+       "pooled_auc": 0.7320004353430538,
+       "supported_position_auc": 0.7581850609367702,
+       "all_position_auc": 0.7556415883400274
+      }
+     }
+    },
+    {
+     "fold": 1,
+     "rho": 0.9,
+     "L": 4,
+     "gamma": 0.0,
+     "kernels": {
+      "1": [
+       1.0,
+       0.8453668644570507
+      ],
+      "2": [
+       1.0,
+       0.8044850147301308,
+       0.741350306301369
+      ],
+      "3": [
+       1.0,
+       0.8325215035318771,
+       0.5477627644470229,
+       0.8128226698311912
+      ],
+      "4": [
+       1.0,
+       0.6976389063282884,
+       0.35166839345512857,
+       0.4553751329333549,
+       0.8419907552706596
+      ]
+     },
+     "metrics": {
+      "per_step": {
+       "pooled_snr": 0.8944950885990477,
+       "position_snr": 0.7908343740219473,
+       "pooled_auc": 0.7402273965966208,
+       "supported_position_auc": 0.7085577366951705,
+       "all_position_auc": 0.7092035205911116
+      },
+      "kernel_balanced": {
+       "pooled_snr": 0.868374273730214,
+       "position_snr": 0.9557050792009313,
+       "pooled_auc": 0.7230799218797311,
+       "supported_position_auc": 0.7379261832010727,
+       "all_position_auc": 0.7384113875910029
+      },
+      "colored_kernel_balanced": {
+       "pooled_snr": 0.9115827718950891,
+       "position_snr": 0.9287306030900562,
+       "pooled_auc": 0.7366449918246231,
+       "supported_position_auc": 0.735442175375349,
+       "all_position_auc": 0.7360643268499403
+      },
+      "ewma_tuned_position_snr": {
+       "pooled_snr": 0.780549414987516,
+       "position_snr": 0.9611888248972124,
+       "pooled_auc": 0.7027077151335311,
+       "supported_position_auc": 0.7379042008309336,
+       "all_position_auc": 0.7383027273715093
+      },
+      "empirical_fisher": {
+       "pooled_snr": 0.9307382215255443,
+       "position_snr": 0.9528550680318583,
+       "pooled_auc": 0.73639329619088,
+       "supported_position_auc": 0.7360796641093843,
+       "all_position_auc": 0.7366076279474084
+      }
+     }
+    },
+    {
+     "fold": 2,
+     "rho": 0.98,
+     "L": 4,
+     "gamma": 0.0,
+     "kernels": {
+      "1": [
+       1.0,
+       0.9566723114473464
+      ],
+      "2": [
+       1.0,
+       0.7845728250115112,
+       0.9921840707396095
+      ],
+      "3": [
+       1.0,
+       0.662775734287194,
+       0.5271767114465747,
+       0.9219634654071158
+      ],
+      "4": [
+       1.0,
+       1.1522069464697797,
+       0.7292291596643227,
+       0.7121623930448469,
+       1.1081094393941855
+      ]
+     },
+     "metrics": {
+      "per_step": {
+       "pooled_snr": 0.7982143602489218,
+       "position_snr": 0.8656003740537508,
+       "pooled_auc": 0.7146890393924354,
+       "supported_position_auc": 0.7286167314306132,
+       "all_position_auc": 0.7218468468468469
+      },
+      "kernel_balanced": {
+       "pooled_snr": 0.8349221183766157,
+       "position_snr": 1.0687833533494073,
+       "pooled_auc": 0.7297304990277755,
+       "supported_position_auc": 0.7661798204475412,
+       "all_position_auc": 0.7586902940676525
+      },
+      "colored_kernel_balanced": {
+       "pooled_snr": 0.8670260652255061,
+       "position_snr": 1.0353951057101611,
+       "pooled_auc": 0.7346618918260208,
+       "supported_position_auc": 0.7615346822100139,
+       "all_position_auc": 0.7542707802141765
+      },
+      "ewma_tuned_position_snr": {
+       "pooled_snr": 0.6714460524336403,
+       "position_snr": 1.0769377083141007,
+       "pooled_auc": 0.6977262578876489,
+       "supported_position_auc": 0.765621510563223,
+       "all_position_auc": 0.7582228454869965
+      },
+      "empirical_fisher": {
+       "pooled_snr": 0.8202119356200467,
+       "position_snr": 1.0706394531294725,
+       "pooled_auc": 0.7255943200032734,
+       "supported_position_auc": 0.7670731162624503,
+       "all_position_auc": 0.7598589155192929
+      }
+     }
+    },
+    {
+     "fold": 3,
+     "rho": 0.98,
+     "L": 4,
+     "gamma": 0.0,
+     "kernels": {
+      "1": [
+       1.0,
+       1.0517624792987017
+      ],
+      "2": [
+       1.0,
+       0.8725587297118935,
+       1.0502560568374084
+      ],
+      "3": [
+       1.0,
+       0.693059938826215,
+       0.660687188754451,
+       0.8072543678700966
+      ],
+      "4": [
+       1.0,
+       1.0467297192474572,
+       0.6141615215926343,
+       0.5994154824414079,
+       1.0430164205759573
+      ]
+     },
+     "metrics": {
+      "per_step": {
+       "pooled_snr": 0.7532088869428724,
+       "position_snr": 0.67932690679282,
+       "pooled_auc": 0.7006602914389799,
+       "supported_position_auc": 0.681121511489656,
+       "all_position_auc": 0.6774921444990405
+      },
+      "kernel_balanced": {
+       "pooled_snr": 0.7120421096024049,
+       "position_snr": 0.7869166758977686,
+       "pooled_auc": 0.6806588902900378,
+       "supported_position_auc": 0.7024795174992974,
+       "all_position_auc": 0.6976739281722516
+      },
+      "colored_kernel_balanced": {
+       "pooled_snr": 0.7538350237782774,
+       "position_snr": 0.7792302988491835,
+       "pooled_auc": 0.6942115034328149,
+       "supported_position_auc": 0.7011392377699475,
+       "all_position_auc": 0.6960922836837554
+      },
+      "ewma_tuned_position_snr": {
+       "pooled_snr": 0.5377920863410879,
+       "position_snr": 0.7900249182898472,
+       "pooled_auc": 0.6208455933865771,
+       "supported_position_auc": 0.7022201085194233,
+       "all_position_auc": 0.6967671186655138
+      },
+      "empirical_fisher": {
+       "pooled_snr": 0.7263173729675205,
+       "position_snr": 0.7743817887553088,
+       "pooled_auc": 0.685090023819532,
+       "supported_position_auc": 0.6985019131412266,
+       "all_position_auc": 0.6944262848225395
+      }
+     }
+    },
+    {
+     "fold": 4,
+     "rho": 0.8500000000000001,
+     "L": 4,
+     "gamma": 0.0,
+     "kernels": {
+      "1": [
+       1.0,
+       0.9920444225033515
+      ],
+      "2": [
+       1.0,
+       1.1122605294714283,
+       0.9964166650622537
+      ],
+      "3": [
+       1.0,
+       0.8499890277899957,
+       0.891957512352402,
+       0.8309780706837296
+      ],
+      "4": [
+       1.0,
+       0.8285707297284746,
+       0.5251319552770236,
+       0.851179424061971,
+       0.5496589442987282
+      ]
+     },
+     "metrics": {
+      "per_step": {
+       "pooled_snr": 0.832789176692507,
+       "position_snr": 0.7422368754467379,
+       "pooled_auc": 0.7216650757003953,
+       "supported_position_auc": 0.6982181040627228,
+       "all_position_auc": 0.6980169448484429
+      },
+      "kernel_balanced": {
+       "pooled_snr": 0.7949997020172123,
+       "position_snr": 0.9044269251864009,
+       "pooled_auc": 0.7050607527120425,
+       "supported_position_auc": 0.7314326443335709,
+       "all_position_auc": 0.7304060761363899
+      },
+      "colored_kernel_balanced": {
+       "pooled_snr": 0.8399441846619635,
+       "position_snr": 0.8806734239801796,
+       "pooled_auc": 0.718707913392236,
+       "supported_position_auc": 0.7276787835590401,
+       "all_position_auc": 0.7270586605720618
+      },
+      "ewma_tuned_position_snr": {
+       "pooled_snr": 0.7687334518026684,
+       "position_snr": 0.9065166135149396,
+       "pooled_auc": 0.6980068522547322,
+       "supported_position_auc": 0.7320978854834878,
+       "all_position_auc": 0.7310755592492555
+      },
+      "empirical_fisher": {
+       "pooled_snr": 0.8601110749886841,
+       "position_snr": 0.9026278570719086,
+       "pooled_auc": 0.71976239103731,
+       "supported_position_auc": 0.7313851271085768,
+       "all_position_auc": 0.7304291617609714
+      }
+     }
+    }
+   ],
+   "point": {
+    "per_step": {
+     "pooled_snr": 0.8476429988356726,
+     "position_snr": 0.8011743095052644,
+     "pooled_auc": 0.7249693132107057,
+     "supported_position_auc": 0.7103026893416879
+    },
+    "kernel_balanced": {
+     "pooled_snr": 0.8285815151109792,
+     "position_snr": 0.9530707483328926,
+     "pooled_auc": 0.7141309280090611,
+     "supported_position_auc": 0.7392661240725588
+    },
+    "colored_kernel_balanced": {
+     "pooled_snr": 0.8701350335546806,
+     "position_snr": 0.933271078107666,
+     "pooled_auc": 0.7259240673912164,
+     "supported_position_auc": 0.736570925334868
+    },
+    "ewma_tuned_position_snr": {
+     "pooled_snr": 0.7226665181508493,
+     "position_snr": 0.9557780482803189,
+     "pooled_auc": 0.6873807055289001,
+     "supported_position_auc": 0.738916993659141
+    },
+    "empirical_fisher": {
+     "pooled_snr": 0.8537395602610168,
+     "position_snr": 0.949152882911924,
+     "pooled_auc": 0.7197680932788098,
+     "supported_position_auc": 0.7382449763116816
+    }
+   },
+   "boot_names": [
+    "per_step",
+    "kernel_balanced",
+    "colored_kernel_balanced",
+    "ewma_tuned_position_snr",
+    "empirical_fisher"
+   ]
+  },
+  {
+   "setting": "gsm_general7b",
+   "folds": [
+    {
+     "fold": 0,
+     "rho": 0.7000000000000001,
+     "L": 3,
+     "gamma": 0.1,
+     "kernels": {
+      "1": [
+       1.0,
+       0.6469331894090213
+      ],
+      "2": [
+       1.0,
+       0.27542027486427895,
+       0.6211110694048777
+      ],
+      "3": [
+       1.0,
+       0.24184188881147953,
+       0.22743939620468026,
+       0.4382989438979871
+      ]
+     },
+     "metrics": {
+      "per_step": {
+       "pooled_snr": 0.8984753736030374,
+       "position_snr": 0.7446474983763686,
+       "pooled_auc": 0.7385445401948101,
+       "supported_position_auc": 0.7034496431403648,
+       "all_position_auc": 0.7034358047016275
+      },
+      "kernel_balanced": {
+       "pooled_snr": 0.9375449509826045,
+       "position_snr": 0.802518096888932,
+       "pooled_auc": 0.7476259063056905,
+       "supported_position_auc": 0.7175257731958763,
+       "all_position_auc": 0.7174699268810442
+      },
+      "colored_kernel_balanced": {
+       "pooled_snr": 0.9490799339107286,
+       "position_snr": 0.8006894139984169,
+       "pooled_auc": 0.7507018528916338,
+       "supported_position_auc": 0.7181601903251388,
+       "all_position_auc": 0.7181382184133973
+      },
+      "ewma_tuned_position_snr": {
+       "pooled_snr": 0.906714664183653,
+       "position_snr": 0.7962593925452649,
+       "pooled_auc": 0.7405382092782918,
+       "supported_position_auc": 0.7149484536082474,
+       "all_position_auc": 0.7146395156851953
+      },
+      "empirical_fisher": {
+       "pooled_snr": 0.9142006992640982,
+       "position_snr": 0.784294850674025,
+       "pooled_auc": 0.7427515888321983,
+       "supported_position_auc": 0.7127676447264076,
+       "all_position_auc": 0.7125953298215268
+      }
+     }
+    },
+    {
+     "fold": 1,
+     "rho": 0.6000000000000001,
+     "L": 3,
+     "gamma": 0.0,
+     "kernels": {
+      "1": [
+       1.0,
+       0.579775847574573
+      ],
+      "2": [
+       1.0,
+       0.4822686382186956,
+       0.4313522224954929
+      ],
+      "3": [
+       1.0,
+       0.31554509327807967,
+       0.5863283967674877,
+       0.40222614163517145
+      ]
+     },
+     "metrics": {
+      "per_step": {
+       "pooled_snr": 0.7705400977790638,
+       "position_snr": 0.6116377376006816,
+       "pooled_auc": 0.7099115967831051,
+       "supported_position_auc": 0.6664788052010788,
+       "all_position_auc": 0.6618158810503005
+      },
+      "kernel_balanced": {
+       "pooled_snr": 0.750390507230926,
+       "position_snr": 0.6879703335200346,
+       "pooled_auc": 0.7096123150592425,
+       "supported_position_auc": 0.6857614427760557,
+       "all_position_auc": 0.6816671939259727
+      },
+      "colored_kernel_balanced": {
+       "pooled_snr": 0.7793530731514895,
+       "position_snr": 0.6699406025341406,
+       "pooled_auc": 0.7152219289090798,
+       "supported_position_auc": 0.6809307193752264,
+       "all_position_auc": 0.676921860170832
+      },
+      "ewma_tuned_position_snr": {
+       "pooled_snr": 0.7379668264261494,
+       "position_snr": 0.69096143400171,
+       "pooled_auc": 0.7070876051322978,
+       "supported_position_auc": 0.6864860512861801,
+       "all_position_auc": 0.682458082885163
+      },
+      "empirical_fisher": {
+       "pooled_snr": 0.7366633991804796,
+       "position_snr": 0.6978973115227751,
+       "pooled_auc": 0.7055758487322732,
+       "supported_position_auc": 0.6879352683064289,
+       "all_position_auc": 0.6839212274596647
+      }
+     }
+    },
+    {
+     "fold": 2,
+     "rho": 0.65,
+     "L": 3,
+     "gamma": 0.3,
+     "kernels": {
+      "1": [
+       1.0,
+       0.7489471830349046
+      ],
+      "2": [
+       1.0,
+       0.4313229132132074,
+       0.43630442915956447
+      ],
+      "3": [
+       1.0,
+       0.28919071662594475,
+       0.21793398842239398,
+       0.13764563410642383
+      ]
+     },
+     "metrics": {
+      "per_step": {
+       "pooled_snr": 0.9302267203959326,
+       "position_snr": 0.8716527048447628,
+       "pooled_auc": 0.7489451812696036,
+       "supported_position_auc": 0.7334532936942576,
+       "all_position_auc": 0.7305906282380934
+      },
+      "kernel_balanced": {
+       "pooled_snr": 0.9320870856296787,
+       "position_snr": 0.9129507998806473,
+       "pooled_auc": 0.7473928065343035,
+       "supported_position_auc": 0.7433891409795024,
+       "all_position_auc": 0.7406838853283186
+      },
+      "colored_kernel_balanced": {
+       "pooled_snr": 0.9594218108007909,
+       "position_snr": 0.9171315412935508,
+       "pooled_auc": 0.7536102663715827,
+       "supported_position_auc": 0.7437803160694727,
+       "all_position_auc": 0.740914149748628
+      },
+      "ewma_tuned_position_snr": {
+       "pooled_snr": 0.9075163437580891,
+       "position_snr": 0.9083070964410015,
+       "pooled_auc": 0.7416689222538888,
+       "supported_position_auc": 0.742724143326553,
+       "all_position_auc": 0.7400314694707756
+      },
+      "empirical_fisher": {
+       "pooled_snr": 0.9288605738684227,
+       "position_snr": 0.9031366405108795,
+       "pooled_auc": 0.7468833091852819,
+       "supported_position_auc": 0.7422938507275857,
+       "all_position_auc": 0.7393790536132325
+      }
+     }
+    },
+    {
+     "fold": 3,
+     "rho": 0.5,
+     "L": 3,
+     "gamma": 0.1,
+     "kernels": {
+      "1": [
+       1.0,
+       0.5071191150280837
+      ],
+      "2": [
+       1.0,
+       0.4049174790474641,
+       0.3079659824848914
+      ],
+      "3": [
+       1.0,
+       0.13652852230889187,
+       0.21744698563824177,
+       0.21468252676336427
+      ]
+     },
+     "metrics": {
+      "per_step": {
+       "pooled_snr": 0.9421216049775922,
+       "position_snr": 0.7763291456538192,
+       "pooled_auc": 0.749923413157993,
+       "supported_position_auc": 0.7101713452424353,
+       "all_position_auc": 0.7096838101275854
+      },
+      "kernel_balanced": {
+       "pooled_snr": 0.9844660329475853,
+       "position_snr": 0.8863952217766639,
+       "pooled_auc": 0.7574401315052117,
+       "supported_position_auc": 0.7348807064446875,
+       "all_position_auc": 0.7345273001030193
+      },
+      "colored_kernel_balanced": {
+       "pooled_snr": 0.9954372195553292,
+       "position_snr": 0.8629363506893896,
+       "pooled_auc": 0.7598087196921582,
+       "supported_position_auc": 0.728521083971321,
+       "all_position_auc": 0.7282272763293446
+      },
+      "ewma_tuned_position_snr": {
+       "pooled_snr": 1.0035054235497156,
+       "position_snr": 0.8819331822732146,
+       "pooled_auc": 0.7612582657750215,
+       "supported_position_auc": 0.7336654919593308,
+       "all_position_auc": 0.7332989935811078
+      },
+      "empirical_fisher": {
+       "pooled_snr": 0.997003661109471,
+       "position_snr": 0.875826635638003,
+       "pooled_auc": 0.7589270370232004,
+       "supported_position_auc": 0.7308704986430105,
+       "all_position_auc": 0.730644266582138
+      }
+     }
+    },
+    {
+     "fold": 4,
+     "rho": 0.75,
+     "L": 3,
+     "gamma": 0.1,
+     "kernels": {
+      "1": [
+       1.0,
+       0.7049060908915977
+      ],
+      "2": [
+       1.0,
+       0.39338649541522497,
+       0.5718389444362357
+      ],
+      "3": [
+       1.0,
+       0.09770763645829478,
+       0.5766513972585681,
+       0.5071412591835271
+      ]
+     },
+     "metrics": {
+      "per_step": {
+       "pooled_snr": 0.9571733016115628,
+       "position_snr": 0.73245266132129,
+       "pooled_auc": 0.7514658483061308,
+       "supported_position_auc": 0.6979868598382749,
+       "all_position_auc": 0.6980359381529461
+      },
+      "kernel_balanced": {
+       "pooled_snr": 1.0212274739797758,
+       "position_snr": 0.8600142525888401,
+       "pooled_auc": 0.7650870936771361,
+       "supported_position_auc": 0.7295316711590296,
+       "all_position_auc": 0.7292101964061847
+      },
+      "colored_kernel_balanced": {
+       "pooled_snr": 1.024722924107626,
+       "position_snr": 0.8299483146129024,
+       "pooled_auc": 0.7655157042929639,
+       "supported_position_auc": 0.7216981132075472,
+       "all_position_auc": 0.7216464688675303
+      },
+      "ewma_tuned_position_snr": {
+       "pooled_snr": 0.9637006404500152,
+       "position_snr": 0.8719880513209506,
+       "pooled_auc": 0.7538746399670828,
+       "supported_position_auc": 0.7307951482479784,
+       "all_position_auc": 0.730045967404931
+      },
+      "empirical_fisher": {
+       "pooled_snr": 0.987940650933876,
+       "position_snr": 0.8750935941189308,
+       "pooled_auc": 0.7589065285969003,
+       "supported_position_auc": 0.7319322776280324,
+       "all_position_auc": 0.7315085666527371
+      }
+     }
+    }
+   ],
+   "point": {
+    "per_step": {
+     "pooled_snr": 0.8997074196734378,
+     "position_snr": 0.7473439495593844,
+     "pooled_auc": 0.7397581159423285,
+     "supported_position_auc": 0.7023079894232824
+    },
+    "kernel_balanced": {
+     "pooled_snr": 0.9251432101541142,
+     "position_snr": 0.8299697409310237,
+     "pooled_auc": 0.7454316506163168,
+     "supported_position_auc": 0.7222177469110302
+    },
+    "colored_kernel_balanced": {
+     "pooled_snr": 0.941602992305193,
+     "position_snr": 0.81612924462568,
+     "pooled_auc": 0.7489716944314837,
+     "supported_position_auc": 0.7186180845897413
+    },
+    "ewma_tuned_position_snr": {
+     "pooled_snr": 0.9038807796735245,
+     "position_snr": 0.8298898313164284,
+     "pooled_auc": 0.7408855284813164,
+     "supported_position_auc": 0.721723857685658
+    },
+    "empirical_fisher": {
+     "pooled_snr": 0.9129337968712695,
+     "position_snr": 0.8272498064929227,
+     "pooled_auc": 0.7426088624739708,
+     "supported_position_auc": 0.721159908006293
+    }
+   },
+   "boot_names": [
+    "per_step",
+    "kernel_balanced",
+    "colored_kernel_balanced",
+    "ewma_tuned_position_snr",
+    "empirical_fisher"
+   ]
+  },
+  {
+   "setting": "gsm_math1p5b",
+   "folds": [
+    {
+     "fold": 0,
+     "rho": 0.98,
+     "L": 3,
+     "gamma": 0.1,
+     "kernels": {
+      "1": [
+       1.0,
+       0.9091345560340296
+      ],
+      "2": [
+       1.0,
+       0.48238358936215014,
+       0.8872163490456045
+      ],
+      "3": [
+       1.0,
+       0.19243902717831238,
+       0.2559869635927797,
+       0.8679437738627575
+      ]
+     },
+     "metrics": {
+      "per_step": {
+       "pooled_snr": 0.7686069808272982,
+       "position_snr": 0.5595143539446361,
+       "pooled_auc": 0.7125129181619184,
+       "supported_position_auc": 0.6585249801744647,
+       "all_position_auc": 0.6581492255680478
+      },
+      "kernel_balanced": {
+       "pooled_snr": 0.7498168644443003,
+       "position_snr": 0.5576023345184813,
+       "pooled_auc": 0.7080373345051225,
+       "supported_position_auc": 0.6649484536082473,
+       "all_position_auc": 0.6652645648242785
+      },
+      "colored_kernel_balanced": {
+       "pooled_snr": 0.778549577920643,
+       "position_snr": 0.5695072629555835,
+       "pooled_auc": 0.7148809087876051,
+       "supported_position_auc": 0.6651467089611419,
+       "all_position_auc": 0.6652252535576696
+      },
+      "ewma_tuned_position_snr": {
+       "pooled_snr": 0.6112846440887749,
+       "position_snr": 0.5282591225831184,
+       "pooled_auc": 0.6797923329183246,
+       "supported_position_auc": 0.658406026962728,
+       "all_position_auc": 0.6594071860995361
+      },
+      "empirical_fisher": {
+       "pooled_snr": 0.6768727828541355,
+       "position_snr": 0.5328520071836694,
+       "pooled_auc": 0.6930237856927797,
+       "supported_position_auc": 0.6590007930214116,
+       "all_position_auc": 0.6597216762324082
+      }
+     }
+    },
+    {
+     "fold": 1,
+     "rho": 0.7000000000000001,
+     "L": 3,
+     "gamma": 0.1,
+     "kernels": {
+      "1": [
+       1.0,
+       0.6871379803034879
+      ],
+      "2": [
+       1.0,
+       0.4442247283209121,
+       0.5282414645546695
+      ],
+      "3": [
+       1.0,
+       -0.14716029731980462,
+       0.7898778810243489,
+       0.38454157906552383
+      ]
+     },
+     "metrics": {
+      "per_step": {
+       "pooled_snr": 0.8070422710044959,
+       "position_snr": 0.6563607524095607,
+       "pooled_auc": 0.7219135612990362,
+       "supported_position_auc": 0.6858419548327362,
+       "all_position_auc": 0.6809949383106612
+      },
+      "kernel_balanced": {
+       "pooled_snr": 0.8026081686226417,
+       "position_snr": 0.7680667724335991,
+       "pooled_auc": 0.7309150346859844,
+       "supported_position_auc": 0.7163560243146411,
+       "all_position_auc": 0.7120373299588738
+      },
+      "colored_kernel_balanced": {
+       "pooled_snr": 0.8257095335235753,
+       "position_snr": 0.7312690788467447,
+       "pooled_auc": 0.7311605991773591,
+       "supported_position_auc": 0.7064127853146008,
+       "all_position_auc": 0.7019139512812401
+      },
+      "ewma_tuned_position_snr": {
+       "pooled_snr": 0.7667364207392396,
+       "position_snr": 0.7796823400078814,
+       "pooled_auc": 0.723801338326478,
+       "supported_position_auc": 0.7194959945251801,
+       "all_position_auc": 0.7153195191395129
+      },
+      "empirical_fisher": {
+       "pooled_snr": 0.7722089275597555,
+       "position_snr": 0.7781371910394796,
+       "pooled_auc": 0.721928909079747,
+       "supported_position_auc": 0.7201400909786241,
+       "all_position_auc": 0.713856374565011
+      }
+     }
+    },
+    {
+     "fold": 2,
+     "rho": 0.7000000000000001,
+     "L": 3,
+     "gamma": 0.3,
+     "kernels": {
+      "1": [
+       1.0,
+       0.711637743700698
+      ],
+      "2": [
+       1.0,
+       0.3865573798979394,
+       0.5133046192584253
+      ],
+      "3": [
+       1.0,
+       -0.03300409660817348,
+       0.04544857795223918,
+       0.2997160044767464
+      ]
+     },
+     "metrics": {
+      "per_step": {
+       "pooled_snr": 0.914859329210935,
+       "position_snr": 0.8329746207822707,
+       "pooled_auc": 0.7382218542519147,
+       "supported_position_auc": 0.7212095133781881,
+       "all_position_auc": 0.7195763134666309
+      },
+      "kernel_balanced": {
+       "pooled_snr": 0.9110340291969852,
+       "position_snr": 0.9494582102823296,
+       "pooled_auc": 0.7482923877911698,
+       "supported_position_auc": 0.7520341104678454,
+       "all_position_auc": 0.7490501592662241
+      },
+      "colored_kernel_balanced": {
+       "pooled_snr": 0.9401831227398234,
+       "position_snr": 0.9176128627692234,
+       "pooled_auc": 0.7491203209833298,
+       "supported_position_auc": 0.7420200281646064,
+       "all_position_auc": 0.7394941858233872
+      },
+      "ewma_tuned_position_snr": {
+       "pooled_snr": 0.8600320586569373,
+       "position_snr": 0.9586955351369355,
+       "pooled_auc": 0.7406738102440811,
+       "supported_position_auc": 0.7569629166014709,
+       "all_position_auc": 0.7537705798825651
+      },
+      "empirical_fisher": {
+       "pooled_snr": 0.9510766670989291,
+       "position_snr": 0.9622622256152351,
+       "pooled_auc": 0.7540401547598197,
+       "supported_position_auc": 0.7563761539665154,
+       "all_position_auc": 0.7539240894961047
+      }
+     }
+    },
+    {
+     "fold": 3,
+     "rho": 0.7000000000000001,
+     "L": 3,
+     "gamma": 0.1,
+     "kernels": {
+      "1": [
+       1.0,
+       0.6703957077788184
+      ],
+      "2": [
+       1.0,
+       0.508363425880211,
+       0.46482150130164623
+      ],
+      "3": [
+       1.0,
+       0.0885123748005988,
+       0.3544288563524186,
+       0.8375498983287502
+      ]
+     },
+     "metrics": {
+      "per_step": {
+       "pooled_snr": 0.9053584953118793,
+       "position_snr": 0.7607460891290329,
+       "pooled_auc": 0.7420032129114208,
+       "supported_position_auc": 0.7047433872078421,
+       "all_position_auc": 0.70409699659244
+      },
+      "kernel_balanced": {
+       "pooled_snr": 0.9464212284597284,
+       "position_snr": 0.854744617719993,
+       "pooled_auc": 0.756498673740053,
+       "supported_position_auc": 0.7343136063515211,
+       "all_position_auc": 0.7344876773119898
+      },
+      "colored_kernel_balanced": {
+       "pooled_snr": 0.9550344963904663,
+       "position_snr": 0.8263724117451474,
+       "pooled_auc": 0.7559083946650728,
+       "supported_position_auc": 0.724875440515251,
+       "all_position_auc": 0.7245423567636105
+      },
+      "ewma_tuned_position_snr": {
+       "pooled_snr": 0.9090797560464696,
+       "position_snr": 0.8615937928886672,
+       "pooled_auc": 0.7501625135427954,
+       "supported_position_auc": 0.7365009924251631,
+       "all_position_auc": 0.7367857991916951
+      },
+      "empirical_fisher": {
+       "pooled_snr": 0.8997010738008576,
+       "position_snr": 0.8620622163047396,
+       "pooled_auc": 0.7500205476893189,
+       "supported_position_auc": 0.7371896139668651,
+       "all_position_auc": 0.7369046675647832
+      }
+     }
+    },
+    {
+     "fold": 4,
+     "rho": 0.7000000000000001,
+     "L": 3,
+     "gamma": 0.3,
+     "kernels": {
+      "1": [
+       1.0,
+       0.7623971826816421
+      ],
+      "2": [
+       1.0,
+       0.6938280713398084,
+       0.635784612595328
+      ],
+      "3": [
+       1.0,
+       -0.023902508405465105,
+       0.3441450911489537,
+       0.32662714200916493
+      ]
+     },
+     "metrics": {
+      "per_step": {
+       "pooled_snr": 0.984333641532437,
+       "position_snr": 0.7301374905712986,
+       "pooled_auc": 0.7604838156631462,
+       "supported_position_auc": 0.7033776954177897,
+       "all_position_auc": 0.7031759297952361
+      },
+      "kernel_balanced": {
+       "pooled_snr": 0.9746752641331929,
+       "position_snr": 0.7873668865371473,
+       "pooled_auc": 0.7536003291729529,
+       "supported_position_auc": 0.7163072776280324,
+       "all_position_auc": 0.7155035520267446
+      },
+      "colored_kernel_balanced": {
+       "pooled_snr": 1.005844011992405,
+       "position_snr": 0.7792219253578254,
+       "pooled_auc": 0.76224111918804,
+       "supported_position_auc": 0.7146647574123989,
+       "all_position_auc": 0.713832010029252
+      },
+      "ewma_tuned_position_snr": {
+       "pooled_snr": 0.9296699987692658,
+       "position_snr": 0.7864973164493205,
+       "pooled_auc": 0.7411277602523659,
+       "supported_position_auc": 0.7168969002695418,
+       "all_position_auc": 0.7160050146259925
+      },
+      "empirical_fisher": {
+       "pooled_snr": 0.938202848370009,
+       "position_snr": 0.7818965237655797,
+       "pooled_auc": 0.7455767384446578,
+       "supported_position_auc": 0.7158018867924528,
+       "all_position_auc": 0.7147513581278729
+      }
+     }
+    }
+   ],
+   "point": {
+    "per_step": {
+     "pooled_snr": 0.876040143577409,
+     "position_snr": 0.7079466613673598,
+     "pooled_auc": 0.7350270724574873,
+     "supported_position_auc": 0.6947395062022041
+    },
+    "kernel_balanced": {
+     "pooled_snr": 0.8769111109713696,
+     "position_snr": 0.7834477642983101,
+     "pooled_auc": 0.7394687519790565,
+     "supported_position_auc": 0.7167918944740574
+    },
+    "colored_kernel_balanced": {
+     "pooled_snr": 0.9010641485133828,
+     "position_snr": 0.7647967083349048,
+     "pooled_auc": 0.7426622685602814,
+     "supported_position_auc": 0.7106239440735999
+    },
+    "ewma_tuned_position_snr": {
+     "pooled_snr": 0.8153605756601374,
+     "position_snr": 0.7829456214131845,
+     "pooled_auc": 0.727111551056809,
+     "supported_position_auc": 0.7176525661568167
+    },
+    "empirical_fisher": {
+     "pooled_snr": 0.8476124599367374,
+     "position_snr": 0.7834420327817406,
+     "pooled_auc": 0.7329180271332645,
+     "supported_position_auc": 0.7177017077451737
+    }
+   },
+   "boot_names": [
+    "per_step",
+    "kernel_balanced",
+    "colored_kernel_balanced",
+    "ewma_tuned_position_snr",
+    "empirical_fisher"
+   ]
+  },
+  {
+   "setting": "prefix_prm_math",
+   "folds": [
+    {
+     "fold": 0,
+     "rho": 0.65,
+     "L": 4,
+     "gamma": 0.0,
+     "kernels": {
+      "1": [
+       1.0,
+       0.5810633362478425
+      ],
+      "2": [
+       1.0,
+       0.43874847055728966,
+       0.43656127778877035
+      ],
+      "3": [
+       1.0,
+       0.424936867400417,
+       0.3232085049929341,
+       0.371250639832668
+      ],
+      "4": [
+       1.0,
+       0.4382052461034148,
+       0.30706795307536844,
+       0.2895904605626172,
+       0.2986787821108877
+      ]
+     },
+     "metrics": {
+      "per_step": {
+       "pooled_snr": 1.1058659527286367,
+       "position_snr": 1.0056633304494227,
+       "pooled_auc": 0.7863077807367501,
+       "supported_position_auc": 0.7582912225572211,
+       "all_position_auc": 0.7594716574883028
+      },
+      "kernel_balanced": {
+       "pooled_snr": 1.187662177862462,
+       "position_snr": 1.1019097789385228,
+       "pooled_auc": 0.7966811894388497,
+       "supported_position_auc": 0.771349101872691,
+       "all_position_auc": 0.7728044387395967
+      },
+      "colored_kernel_balanced": {
+       "pooled_snr": 1.2255209219975847,
+       "position_snr": 1.1121098119085402,
+       "pooled_auc": 0.8034460123596614,
+       "supported_position_auc": 0.7718799099749458,
+       "all_position_auc": 0.7733634218044801
+      },
+      "ewma_tuned_position_snr": {
+       "pooled_snr": 1.2297661394208645,
+       "position_snr": 1.1111079262622507,
+       "pooled_auc": 0.8042546280707841,
+       "supported_position_auc": 0.7720391524056223,
+       "all_position_auc": 0.7739948656370337
+      },
+      "empirical_fisher": {
+       "pooled_snr": 1.2356298236928798,
+       "position_snr": 1.1089565570092996,
+       "pooled_auc": 0.8054611745419544,
+       "supported_position_auc": 0.7721983948362988,
+       "all_position_auc": 0.7742122479400438
+      }
+     }
+    },
+    {
+     "fold": 1,
+     "rho": 0.6000000000000001,
+     "L": 4,
+     "gamma": 0.0,
+     "kernels": {
+      "1": [
+       1.0,
+       0.5760856410341699
+      ],
+      "2": [
+       1.0,
+       0.4643213985219228,
+       0.40974571003331134
+      ],
+      "3": [
+       1.0,
+       0.4825210975670201,
+       0.3256696422555542,
+       0.359904651528187
+      ],
+      "4": [
+       1.0,
+       0.41749108046007827,
+       0.37695557358246556,
+       0.28434043151506116,
+       0.2262134950728217
+      ]
+     },
+     "metrics": {
+      "per_step": {
+       "pooled_snr": 1.098532091808989,
+       "position_snr": 0.9354447384999757,
+       "pooled_auc": 0.7834386165445406,
+       "supported_position_auc": 0.7424215778945286,
+       "all_position_auc": 0.7442247093339128
+      },
+      "kernel_balanced": {
+       "pooled_snr": 1.1567344932689771,
+       "position_snr": 1.0674445049582497,
+       "pooled_auc": 0.7922347165869315,
+       "supported_position_auc": 0.7613264162141962,
+       "all_position_auc": 0.7631750516136042
+      },
+      "colored_kernel_balanced": {
+       "pooled_snr": 1.1894762068902671,
+       "position_snr": 1.0737210410076783,
+       "pooled_auc": 0.7982905513837584,
+       "supported_position_auc": 0.7633268118968587,
+       "all_position_auc": 0.765196131696186
+      },
+      "ewma_tuned_position_snr": {
+       "pooled_snr": 1.2258692476422925,
+       "position_snr": 1.0662027261969096,
+       "pooled_auc": 0.8046340383334344,
+       "supported_position_auc": 0.7621617462794839,
+       "all_position_auc": 0.7641529935890471
+      },
+      "empirical_fisher": {
+       "pooled_snr": 1.232634689043785,
+       "position_snr": 1.0694378350631704,
+       "pooled_auc": 0.8059871389208503,
+       "supported_position_auc": 0.7618539930975358,
+       "all_position_auc": 0.7637835488427687
+      }
+     }
+    },
+    {
+     "fold": 2,
+     "rho": 0.55,
+     "L": 4,
+     "gamma": 0.0,
+     "kernels": {
+      "1": [
+       1.0,
+       0.5438076192215219
+      ],
+      "2": [
+       1.0,
+       0.4551600561960931,
+       0.36640530155586337
+      ],
+      "3": [
+       1.0,
+       0.44381885916544445,
+       0.2891072624902871,
+       0.2977874032991715
+      ],
+      "4": [
+       1.0,
+       0.47322909982216643,
+       0.2871336204069421,
+       0.27018893149852613,
+       0.18078178618016696
+      ]
+     },
+     "metrics": {
+      "per_step": {
+       "pooled_snr": 1.2892407115867976,
+       "position_snr": 1.2733328800143928,
+       "pooled_auc": 0.8197346441018087,
+       "supported_position_auc": 0.814786278976283,
+       "all_position_auc": 0.8126593574706782
+      },
+      "kernel_balanced": {
+       "pooled_snr": 1.541678410647887,
+       "position_snr": 1.5358617949424898,
+       "pooled_auc": 0.8578960102328179,
+       "supported_position_auc": 0.8531533342266292,
+       "all_position_auc": 0.8529130545639979
+      },
+      "colored_kernel_balanced": {
+       "pooled_snr": 1.5642324227541062,
+       "position_snr": 1.5234950180287194,
+       "pooled_auc": 0.8598244481091879,
+       "supported_position_auc": 0.8509200946893564,
+       "all_position_auc": 0.8506608023117457
+      },
+      "ewma_tuned_position_snr": {
+       "pooled_snr": 1.5360510885348881,
+       "position_snr": 1.4996956207242493,
+       "pooled_auc": 0.8549321933490241,
+       "supported_position_auc": 0.8480168832909017,
+       "all_position_auc": 0.8464750127485976
+      },
+      "empirical_fisher": {
+       "pooled_snr": 1.5483089025201726,
+       "position_snr": 1.5104191353477479,
+       "pooled_auc": 0.8570563214158008,
+       "supported_position_auc": 0.84980347492072,
+       "all_position_auc": 0.8483660547339793
+      }
+     }
+    },
+    {
+     "fold": 3,
+     "rho": 0.65,
+     "L": 4,
+     "gamma": 0.0,
+     "kernels": {
+      "1": [
+       1.0,
+       0.5839759631489969
+      ],
+      "2": [
+       1.0,
+       0.4598040054412774,
+       0.44718639708691327
+      ],
+      "3": [
+       1.0,
+       0.44511237781441915,
+       0.3631776778464687,
+       0.4106936844457386
+      ],
+      "4": [
+       1.0,
+       0.4691414825910583,
+       0.3765018663034274,
+       0.3708176983434595,
+       0.34276339616462437
+      ]
+     },
+     "metrics": {
+      "per_step": {
+       "pooled_snr": 0.9960816381169454,
+       "position_snr": 0.9465748409564491,
+       "pooled_auc": 0.7612792489841669,
+       "supported_position_auc": 0.740342419853434,
+       "all_position_auc": 0.7370041544528565
+      },
+      "kernel_balanced": {
+       "pooled_snr": 1.0153614116111935,
+       "position_snr": 1.004266536548769,
+       "pooled_auc": 0.7657769370884125,
+       "supported_position_auc": 0.7516807540154349,
+       "all_position_auc": 0.7489613867858875
+      },
+      "colored_kernel_balanced": {
+       "pooled_snr": 1.0524552149243889,
+       "position_snr": 1.0184267344682267,
+       "pooled_auc": 0.7716144738685722,
+       "supported_position_auc": 0.7545558702090404,
+       "all_position_auc": 0.7516818153061009
+      },
+      "ewma_tuned_position_snr": {
+       "pooled_snr": 1.0720415491102324,
+       "position_snr": 1.0216054308172975,
+       "pooled_auc": 0.7767978492363738,
+       "supported_position_auc": 0.7553881406861368,
+       "all_position_auc": 0.7530631181593875
+      },
+      "empirical_fisher": {
+       "pooled_snr": 1.0698285186974275,
+       "position_snr": 1.0199824096825048,
+       "pooled_auc": 0.7771542664985288,
+       "supported_position_auc": 0.7552043926587259,
+       "all_position_auc": 0.7532423712014171
+      }
+     }
+    },
+    {
+     "fold": 4,
+     "rho": 0.65,
+     "L": 4,
+     "gamma": 0.0,
+     "kernels": {
+      "1": [
+       1.0,
+       0.6009785295063086
+      ],
+      "2": [
+       1.0,
+       0.5054851620872328,
+       0.467129629947155
+      ],
+      "3": [
+       1.0,
+       0.47466301076445283,
+       0.38048293722353926,
+       0.39002173859369804
+      ],
+      "4": [
+       1.0,
+       0.421964580337277,
+       0.3867707262204664,
+       0.3182160751017521,
+       0.28971982889333137
+      ]
+     },
+     "metrics": {
+      "per_step": {
+       "pooled_snr": 1.1065417294051167,
+       "position_snr": 0.9611481529349648,
+       "pooled_auc": 0.7864479273039411,
+       "supported_position_auc": 0.7543834640057021,
+       "all_position_auc": 0.7563889466029503
+      },
+      "kernel_balanced": {
+       "pooled_snr": 1.103866011526933,
+       "position_snr": 1.0182535378180537,
+       "pooled_auc": 0.7861454587162753,
+       "supported_position_auc": 0.7633048229983369,
+       "all_position_auc": 0.7646536002031535
+      },
+      "colored_kernel_balanced": {
+       "pooled_snr": 1.1545661025971197,
+       "position_snr": 1.0406714308330034,
+       "pooled_auc": 0.7932900072518463,
+       "supported_position_auc": 0.7656094084105488,
+       "all_position_auc": 0.7672391901562897
+      },
+      "ewma_tuned_position_snr": {
+       "pooled_snr": 1.1686859533628837,
+       "position_snr": 1.033685676280677,
+       "pooled_auc": 0.796749433912001,
+       "supported_position_auc": 0.7645640294606795,
+       "all_position_auc": 0.76592330955514
+      },
+      "empirical_fisher": {
+       "pooled_snr": 1.1769962008552513,
+       "position_snr": 1.0365111057030238,
+       "pooled_auc": 0.7979963074782814,
+       "supported_position_auc": 0.7655618911855547,
+       "all_position_auc": 0.7667543920400767
+      }
+     }
+    }
+   ],
+   "point": {
+    "per_step": {
+     "pooled_snr": 1.119252424729297,
+     "position_snr": 1.024432788571041,
+     "pooled_auc": 0.7874416435342415,
+     "supported_position_auc": 0.7620449926574338
+    },
+    "kernel_balanced": {
+     "pooled_snr": 1.2010605009834907,
+     "position_snr": 1.145547230641217,
+     "pooled_auc": 0.7997468624126574,
+     "supported_position_auc": 0.7801628858654576
+    },
+    "colored_kernel_balanced": {
+     "pooled_snr": 1.237250173832693,
+     "position_snr": 1.1536848072492336,
+     "pooled_auc": 0.8052930985946052,
+     "supported_position_auc": 0.78125841903615
+    },
+    "ewma_tuned_position_snr": {
+     "pooled_snr": 1.2464827956142321,
+     "position_snr": 1.1464594760562767,
+     "pooled_auc": 0.8074736285803235,
+     "supported_position_auc": 0.7804339904245647
+    },
+    "empirical_fisher": {
+     "pooled_snr": 1.2526796269619032,
+     "position_snr": 1.1490614085611495,
+     "pooled_auc": 0.8087310417710831,
+     "supported_position_auc": 0.780924429339767
+    }
+   },
+   "boot_names": [
+    "per_step",
+    "kernel_balanced",
+    "colored_kernel_balanced",
+    "ewma_tuned_position_snr",
+    "empirical_fisher"
+   ]
+  },
+  {
+   "setting": "prefix_prm_gsm",
+   "folds": [
+    {
+     "fold": 0,
+     "rho": 0.55,
+     "L": 3,
+     "gamma": 0.0,
+     "kernels": {
+      "1": [
+       1.0,
+       0.5368008685027855
+      ],
+      "2": [
+       1.0,
+       0.7059982212647207,
+       0.445194079856473
+      ],
+      "3": [
+       1.0,
+       0.3487826237226704,
+       0.34649281410046123,
+       0.39030899303695477
+      ]
+     },
+     "metrics": {
+      "per_step": {
+       "pooled_snr": 1.6726485556549162,
+       "position_snr": 1.7762455250286675,
+       "pooled_auc": 0.8669978598572696,
+       "supported_position_auc": 0.8798374306106265,
+       "all_position_auc": 0.8801596037424326
+      },
+      "kernel_balanced": {
+       "pooled_snr": 1.775918089593438,
+       "position_snr": 1.9197618691805596,
+       "pooled_auc": 0.8890258688735363,
+       "supported_position_auc": 0.8963719270420302,
+       "all_position_auc": 0.8961592892522997
+      },
+      "colored_kernel_balanced": {
+       "pooled_snr": 1.7715453897893272,
+       "position_snr": 1.8922862941263778,
+       "pooled_auc": 0.8834191831652954,
+       "supported_position_auc": 0.8919706582077717,
+       "all_position_auc": 0.8919136724585266
+      },
+      "ewma_tuned_position_snr": {
+       "pooled_snr": 1.751370244413859,
+       "position_snr": 1.9247296920692092,
+       "pooled_auc": 0.8894164652654021,
+       "supported_position_auc": 0.8965305313243458,
+       "all_position_auc": 0.8963558455853448
+      },
+      "empirical_fisher": {
+       "pooled_snr": 1.7215233779579255,
+       "position_snr": 1.9212398041170609,
+       "pooled_auc": 0.8856000130198798,
+       "supported_position_auc": 0.8959754163362411,
+       "all_position_auc": 0.8953730639201195
+      }
+     }
+    },
+    {
+     "fold": 1,
+     "rho": 0.55,
+     "L": 3,
+     "gamma": 0.0,
+     "kernels": {
+      "1": [
+       1.0,
+       0.5256573677019428
+      ],
+      "2": [
+       1.0,
+       0.6419491103218136,
+       0.4481167808797414
+      ],
+      "3": [
+       1.0,
+       0.34484938216510985,
+       0.5099667059952337,
+       0.35096062572016834
+      ]
+     },
+     "metrics": {
+      "per_step": {
+       "pooled_snr": 1.5201085453460168,
+       "position_snr": 1.5983468708937218,
+       "pooled_auc": 0.8485711216158144,
+       "supported_position_auc": 0.8550380419467816,
+       "all_position_auc": 0.8558209427396394
+      },
+      "kernel_balanced": {
+       "pooled_snr": 1.670808737038276,
+       "position_snr": 1.762477025466944,
+       "pooled_auc": 0.8715544232304009,
+       "supported_position_auc": 0.8782657702991022,
+       "all_position_auc": 0.8788358114520721
+      },
+      "colored_kernel_balanced": {
+       "pooled_snr": 1.6469360001783024,
+       "position_snr": 1.7282970720064963,
+       "pooled_auc": 0.8666968506353981,
+       "supported_position_auc": 0.8734753029266132,
+       "all_position_auc": 0.8741300221448909
+      },
+      "ewma_tuned_position_snr": {
+       "pooled_snr": 1.663725680698519,
+       "position_snr": 1.7745212505125398,
+       "pooled_auc": 0.8727899195776291,
+       "supported_position_auc": 0.8796344752626706,
+       "all_position_auc": 0.8801803226826953
+      },
+      "empirical_fisher": {
+       "pooled_snr": 1.6310168405905148,
+       "position_snr": 1.778173467340514,
+       "pooled_auc": 0.8703956657867273,
+       "supported_position_auc": 0.8802785717161145,
+       "all_position_auc": 0.88061531161025
+      }
+     }
+    },
+    {
+     "fold": 2,
+     "rho": 0.55,
+     "L": 3,
+     "gamma": 0.0,
+     "kernels": {
+      "1": [
+       1.0,
+       0.5269027244050422
+      ],
+      "2": [
+       1.0,
+       0.6837362028920008,
+       0.374549491673485
+      ],
+      "3": [
+       1.0,
+       0.46378877404479224,
+       0.3741139378082439,
+       0.1996666410726255
+      ]
+     },
+     "metrics": {
+      "per_step": {
+       "pooled_snr": 1.806181550660128,
+       "position_snr": 1.9999672907919217,
+       "pooled_auc": 0.8824454280573821,
+       "supported_position_auc": 0.8987834454701925,
+       "all_position_auc": 0.8971293702268105
+      },
+      "kernel_balanced": {
+       "pooled_snr": 1.9603258891588897,
+       "position_snr": 2.2230925684595584,
+       "pooled_auc": 0.9022521375005972,
+       "supported_position_auc": 0.9152910342669379,
+       "all_position_auc": 0.9138235406992363
+      },
+      "colored_kernel_balanced": {
+       "pooled_snr": 1.947654026144167,
+       "position_snr": 2.170042899067865,
+       "pooled_auc": 0.8976109350868533,
+       "supported_position_auc": 0.9107925207322798,
+       "all_position_auc": 0.9094868941167441
+      },
+      "ewma_tuned_position_snr": {
+       "pooled_snr": 1.9416050654018522,
+       "position_snr": 2.246322905130811,
+       "pooled_auc": 0.9050941774006082,
+       "supported_position_auc": 0.9166210295728368,
+       "all_position_auc": 0.9153970142380167
+      },
+      "empirical_fisher": {
+       "pooled_snr": 1.9291505900391266,
+       "position_snr": 2.2577173534729345,
+       "pooled_auc": 0.9050782556084513,
+       "supported_position_auc": 0.9178727898607417,
+       "all_position_auc": 0.9162413171124841
+      }
+     }
+    },
+    {
+     "fold": 3,
+     "rho": 0.6000000000000001,
+     "L": 3,
+     "gamma": 0.0,
+     "kernels": {
+      "1": [
+       1.0,
+       0.5599365607261108
+      ],
+      "2": [
+       1.0,
+       0.6884339205884158,
+       0.47161333881198214
+      ],
+      "3": [
+       1.0,
+       0.2744353035443315,
+       0.44948969660866395,
+       0.3308051639584373
+      ]
+     },
+     "metrics": {
+      "per_step": {
+       "pooled_snr": 1.8393992237139498,
+       "position_snr": 2.0292916248716217,
+       "pooled_auc": 0.884323981021407,
+       "supported_position_auc": 0.9021954875035444,
+       "all_position_auc": 0.9031618987241461
+      },
+      "kernel_balanced": {
+       "pooled_snr": 1.9208296655191883,
+       "position_snr": 2.148577412362885,
+       "pooled_auc": 0.8996450853663093,
+       "supported_position_auc": 0.9152185360716166,
+       "all_position_auc": 0.9154449639432601
+      },
+      "colored_kernel_balanced": {
+       "pooled_snr": 1.9288548105309329,
+       "position_snr": 2.1341684131259337,
+       "pooled_auc": 0.897097171890761,
+       "supported_position_auc": 0.9122210070077369,
+       "all_position_auc": 0.9129091053173786
+      },
+      "ewma_tuned_position_snr": {
+       "pooled_snr": 1.8558724648454776,
+       "position_snr": 2.1418901368147454,
+       "pooled_auc": 0.897642619643591,
+       "supported_position_auc": 0.9157451290152712,
+       "all_position_auc": 0.9156827006894366
+      },
+      "empirical_fisher": {
+       "pooled_snr": 1.861738358676737,
+       "position_snr": 2.141695068645532,
+       "pooled_auc": 0.8981656517353457,
+       "supported_position_auc": 0.916190707659902,
+       "all_position_auc": 0.9164751565100245
+      }
+     }
+    },
+    {
+     "fold": 4,
+     "rho": 0.55,
+     "L": 3,
+     "gamma": 0.0,
+     "kernels": {
+      "1": [
+       1.0,
+       0.5457188226456602
+      ],
+      "2": [
+       1.0,
+       0.6995126007857766,
+       0.45823153838628805
+      ],
+      "3": [
+       1.0,
+       0.33772212125439344,
+       0.5058911633890192,
+       0.28823391158020883
+      ]
+     },
+     "metrics": {
+      "per_step": {
+       "pooled_snr": 1.833902652296586,
+       "position_snr": 2.1092150297164163,
+       "pooled_auc": 0.8877040186531341,
+       "supported_position_auc": 0.9071765498652291,
+       "all_position_auc": 0.9064354366903469
+      },
+      "kernel_balanced": {
+       "pooled_snr": 1.9364988371564194,
+       "position_snr": 2.3340050006144035,
+       "pooled_auc": 0.9050713208064737,
+       "supported_position_auc": 0.9238965633423181,
+       "all_position_auc": 0.9238612620142082
+      },
+      "colored_kernel_balanced": {
+       "pooled_snr": 1.9407709833174298,
+       "position_snr": 2.283138873252971,
+       "pooled_auc": 0.9020110410094637,
+       "supported_position_auc": 0.9196007412398922,
+       "all_position_auc": 0.9195152528207271
+      },
+      "ewma_tuned_position_snr": {
+       "pooled_snr": 1.900430090787525,
+       "position_snr": 2.343621866471886,
+       "pooled_auc": 0.9038197778082566,
+       "supported_position_auc": 0.9246967654986523,
+       "all_position_auc": 0.9246134559130799
+      },
+      "empirical_fisher": {
+       "pooled_snr": 1.851576572264353,
+       "position_snr": 2.3459116003343876,
+       "pooled_auc": 0.9014624194212043,
+       "supported_position_auc": 0.9255811994609164,
+       "all_position_auc": 0.92569995821145
+      }
+     }
+    }
+   ],
+   "point": {
+    "per_step": {
+     "pooled_snr": 1.7344481055343195,
+     "position_snr": 1.9026132682604697,
+     "pooled_auc": 0.8740084818410014,
+     "supported_position_auc": 0.8886061910792747
+    },
+    "kernel_balanced": {
+     "pooled_snr": 1.8528762436932424,
+     "position_snr": 2.0775827752168703,
+     "pooled_auc": 0.8935097671554633,
+     "supported_position_auc": 0.905808766204401
+    },
+    "colored_kernel_balanced": {
+     "pooled_snr": 1.8471522419920319,
+     "position_snr": 2.041586710315929,
+     "pooled_auc": 0.8893670363575541,
+     "supported_position_auc": 0.9016120460228587
+    },
+    "ewma_tuned_position_snr": {
+     "pooled_snr": 1.8226007092294463,
+     "position_snr": 2.0862171701998378,
+     "pooled_auc": 0.8937525919390973,
+     "supported_position_auc": 0.9066455861347553
+    },
+    "empirical_fisher": {
+     "pooled_snr": 1.7990011479057315,
+     "position_snr": 2.0889474587820858,
+     "pooled_auc": 0.8921404011143217,
+     "supported_position_auc": 0.9071797370067831
+    }
+   },
+   "boot_names": [
+    "per_step",
+    "kernel_balanced",
+    "colored_kernel_balanced",
+    "ewma_tuned_position_snr",
+    "empirical_fisher"
+   ]
+  }
+ ],
+ "contrasts": [
+  {
+   "setting": "general7b",
+   "reference": "per_step",
+   "metric": "pooled_snr",
+   "difference": 0.06250167121964212,
+   "ci95": [
+    0.02357944001729356,
+    0.10562734459240791
+   ],
+   "simultaneous": [
+    -0.004608634525011576,
+    0.12961197696429583
+   ],
+   "draws": 10000
+  },
+  {
+   "setting": "general7b",
+   "reference": "per_step",
+   "metric": "position_snr",
+   "difference": 0.1524596144391963,
+   "ci95": [
+    0.11475454014098799,
+    0.1919552722566407
+   ],
+   "simultaneous": [
+    0.08970144195101436,
+    0.21521778692737825
+   ],
+   "draws": 10000
+  },
+  {
+   "setting": "general7b",
+   "reference": "colored_kernel_balanced",
+   "metric": "pooled_snr",
+   "difference": 0.017589498789094882,
+   "ci95": [
+    -0.002518768223744177,
+    0.03584570455657822
+   ],
+   "simultaneous": [
+    -0.013427445550684536,
+    0.0486064431288743
+   ],
+   "draws": 10000
+  },
+  {
+   "setting": "general7b",
+   "reference": "colored_kernel_balanced",
+   "metric": "position_snr",
+   "difference": 0.010802009662552736,
+   "ci95": [
+    -0.00108815750481509,
+    0.023081749299575433
+   ],
+   "simultaneous": [
+    -0.008983986822640944,
+    0.030588006147746417
+   ],
+   "draws": 10000
+  },
+  {
+   "setting": "general7b",
+   "reference": "ewma_tuned_position_snr",
+   "metric": "pooled_snr",
+   "difference": 0.09806930020757909,
+   "ci95": [
+    0.07209614757982502,
+    0.12367777252744645
+   ],
+   "simultaneous": [
+    0.05594745042096913,
+    0.14019114999418905
+   ],
+   "draws": 10000
+  },
+  {
+   "setting": "general7b",
+   "reference": "ewma_tuned_position_snr",
+   "metric": "position_snr",
+   "difference": -0.006778549237884901,
+   "ci95": [
+    -0.01336724329533181,
+    7.14400830395889e-05
+   ],
+   "simultaneous": [
+    -0.01769190767687344,
+    0.004134809201103635
+   ],
+   "draws": 10000
+  },
+  {
+   "setting": "math1p5b",
+   "reference": "per_step",
+   "metric": "pooled_snr",
+   "difference": 0.006096561425344205,
+   "ci95": [
+    -0.037519941555243276,
+    0.05063594702450367
+   ],
+   "simultaneous": [
+    -0.06576977536958863,
+    0.07796289822027704
+   ],
+   "draws": 10000
+  },
+  {
+   "setting": "math1p5b",
+   "reference": "per_step",
+   "metric": "position_snr",
+   "difference": 0.14797857340665965,
+   "ci95": [
+    0.10972645742343837,
+    0.1881784805153366
+   ],
+   "simultaneous": [
+    0.08368326851522001,
+    0.2122738782980993
+   ],
+   "draws": 10000
+  },
+  {
+   "setting": "math1p5b",
+   "reference": "colored_kernel_balanced",
+   "metric": "pooled_snr",
+   "difference": -0.016395473293663754,
+   "ci95": [
+    -0.03748084847385551,
+    0.0018272162482117894
+   ],
+   "simultaneous": [
+    -0.048540047651402816,
+    0.01574910106407531
+   ],
+   "draws": 10000
+  },
+  {
+   "setting": "math1p5b",
+   "reference": "colored_kernel_balanced",
+   "metric": "position_snr",
+   "difference": 0.01588180480425805,
+   "ci95": [
+    0.0010119773357366636,
+    0.03069884177229166
+   ],
+   "simultaneous": [
+    -0.008267279336895993,
+    0.04003088894541209
+   ],
+   "draws": 10000
+  },
+  {
+   "setting": "math1p5b",
+   "reference": "ewma_tuned_position_snr",
+   "metric": "pooled_snr",
+   "difference": 0.13107304211016757,
+   "ci95": [
+    0.09200748416073565,
+    0.16759625312636325
+   ],
+   "simultaneous": [
+    0.06956354878504908,
+    0.19258253543528606
+   ],
+   "draws": 10000
+  },
+  {
+   "setting": "math1p5b",
+   "reference": "ewma_tuned_position_snr",
+   "metric": "position_snr",
+   "difference": -0.006625165368394859,
+   "ci95": [
+    -0.014054834029126028,
+    0.0008939854183849177
+   ],
+   "simultaneous": [
+    -0.01876884359441378,
+    0.005518512857624062
+   ],
+   "draws": 10000
+  },
+  {
+   "setting": "gsm_general7b",
+   "reference": "per_step",
+   "metric": "pooled_snr",
+   "difference": 0.013226377197831707,
+   "ci95": [
+    -0.027257185281339878,
+    0.05703259968982237
+   ],
+   "simultaneous": [
+    -0.053324158332463886,
+    0.0797769127281273
+   ],
+   "draws": 10000
+  },
+  {
+   "setting": "gsm_general7b",
+   "reference": "per_step",
+   "metric": "position_snr",
+   "difference": 0.07990585693353824,
+   "ci95": [
+    0.041939899990012644,
+    0.11963182859296512
+   ],
+   "simultaneous": [
+    0.019160966183641895,
+    0.1406507476834346
+   ],
+   "draws": 10000
+  },
+  {
+   "setting": "gsm_general7b",
+   "reference": "colored_kernel_balanced",
+   "metric": "pooled_snr",
+   "difference": -0.028669195433923433,
+   "ci95": [
+    -0.047928656295260934,
+    -0.00878953976168426
+   ],
+   "simultaneous": [
+    -0.059493552715111496,
+    0.002155161847264629
+   ],
+   "draws": 10000
+  },
+  {
+   "setting": "gsm_general7b",
+   "reference": "colored_kernel_balanced",
+   "metric": "position_snr",
+   "difference": 0.01112056186724264,
+   "ci95": [
+    -0.006647361606932666,
+    0.0289803331831226
+   ],
+   "simultaneous": [
+    -0.01719912330635802,
+    0.0394402470408433
+   ],
+   "draws": 10000
+  },
+  {
+   "setting": "gsm_general7b",
+   "reference": "ewma_tuned_position_snr",
+   "metric": "pooled_snr",
+   "difference": 0.009053017197744984,
+   "ci95": [
+    -0.005414970243669773,
+    0.023324486232209517
+   ],
+   "simultaneous": [
+    -0.013785494063388342,
+    0.03189152845887831
+   ],
+   "draws": 10000
+  },
+  {
+   "setting": "gsm_general7b",
+   "reference": "ewma_tuned_position_snr",
+   "metric": "position_snr",
+   "difference": -0.002640024823505671,
+   "ci95": [
+    -0.00892092081899162,
+    0.0036998030327040515
+   ],
+   "simultaneous": [
+    -0.012635131663824703,
+    0.00735508201681336
+   ],
+   "draws": 10000
+  },
+  {
+   "setting": "gsm_math1p5b",
+   "reference": "per_step",
+   "metric": "pooled_snr",
+   "difference": -0.028427683640671608,
+   "ci95": [
+    -0.07474914700198548,
+    0.02231526127626617
+   ],
+   "simultaneous": [
+    -0.10562169388697282,
+    0.0487663266056296
+   ],
+   "draws": 10000
+  },
+  {
+   "setting": "gsm_math1p5b",
+   "reference": "per_step",
+   "metric": "position_snr",
+   "difference": 0.07549537141438079,
+   "ci95": [
+    0.033751297811511684,
+    0.11955553135314201
+   ],
+   "simultaneous": [
+    0.00663676194350199,
+    0.14435398088525958
+   ],
+   "draws": 10000
+  },
+  {
+   "setting": "gsm_math1p5b",
+   "reference": "colored_kernel_balanced",
+   "metric": "pooled_snr",
+   "difference": -0.053451688576645395,
+   "ci95": [
+    -0.08096514187056271,
+    -0.024912164796668006
+   ],
+   "simultaneous": [
+    -0.09839485319303297,
+    -0.008508523960257822
+   ],
+   "draws": 10000
+  },
+  {
+   "setting": "gsm_math1p5b",
+   "reference": "colored_kernel_balanced",
+   "metric": "position_snr",
+   "difference": 0.018645324446835865,
+   "ci95": [
+    -0.005085449880262496,
+    0.043282856974664455
+   ],
+   "simultaneous": [
+    -0.02002539546923101,
+    0.05731604436290274
+   ],
+   "draws": 10000
+  },
+  {
+   "setting": "gsm_math1p5b",
+   "reference": "ewma_tuned_position_snr",
+   "metric": "pooled_snr",
+   "difference": 0.032251884276599974,
+   "ci95": [
+    0.005579343938802957,
+    0.05784396338409908
+   ],
+   "simultaneous": [
+    -0.009617946765811132,
+    0.07412171531901107
+   ],
+   "draws": 10000
+  },
+  {
+   "setting": "gsm_math1p5b",
+   "reference": "ewma_tuned_position_snr",
+   "metric": "position_snr",
+   "difference": 0.00049641136855616,
+   "ci95": [
+    -0.006047128607943134,
+    0.006895243189356216
+   ],
+   "simultaneous": [
+    -0.009816132123381397,
+    0.010808954860493717
+   ],
+   "draws": 10000
+  },
+  {
+   "setting": "prefix_prm_math",
+   "reference": "per_step",
+   "metric": "pooled_snr",
+   "difference": 0.13342720223260618,
+   "ci95": [
+    0.0977829935876301,
+    0.17529549261177987
+   ],
+   "simultaneous": [
+    0.06971583257397727,
+    0.19713857189123507
+   ],
+   "draws": 10000
+  },
+  {
+   "setting": "prefix_prm_math",
+   "reference": "per_step",
+   "metric": "position_snr",
+   "difference": 0.12462861999010855,
+   "ci95": [
+    0.08880303525111459,
+    0.1654215976177301
+   ],
+   "simultaneous": [
+    0.061985157532187196,
+    0.1872720824480299
+   ],
+   "draws": 10000
+  },
+  {
+   "setting": "prefix_prm_math",
+   "reference": "colored_kernel_balanced",
+   "metric": "pooled_snr",
+   "difference": 0.015429453129210069,
+   "ci95": [
+    -0.003942657649537545,
+    0.034048271886899406
+   ],
+   "simultaneous": [
+    -0.015895834771734785,
+    0.04675474103015492
+   ],
+   "draws": 10000
+  },
+  {
+   "setting": "prefix_prm_math",
+   "reference": "colored_kernel_balanced",
+   "metric": "position_snr",
+   "difference": -0.004623398688084146,
+   "ci95": [
+    -0.011133047406286211,
+    0.0013453756218688607
+   ],
+   "simultaneous": [
+    -0.014839624716150216,
+    0.005592827339981924
+   ],
+   "draws": 10000
+  },
+  {
+   "setting": "prefix_prm_math",
+   "reference": "ewma_tuned_position_snr",
+   "metric": "pooled_snr",
+   "difference": 0.006196831347671017,
+   "ci95": [
+    0.0003714609770383182,
+    0.0118644747127232
+   ],
+   "simultaneous": [
+    -0.003178724124610916,
+    0.01557238681995295
+   ],
+   "draws": 10000
+  },
+  {
+   "setting": "prefix_prm_math",
+   "reference": "ewma_tuned_position_snr",
+   "metric": "position_snr",
+   "difference": 0.002601932504872728,
+   "ci95": [
+    -0.0013604444754393317,
+    0.006668448102990032
+   ],
+   "simultaneous": [
+    -0.003927421507764859,
+    0.009131286517510315
+   ],
+   "draws": 10000
+  },
+  {
+   "setting": "prefix_prm_gsm",
+   "reference": "per_step",
+   "metric": "pooled_snr",
+   "difference": 0.06455304237141202,
+   "ci95": [
+    0.011458885334924706,
+    0.11901935529998081
+   ],
+   "simultaneous": [
+    -0.020804686121102298,
+    0.14991077086392635
+   ],
+   "draws": 10000
+  },
+  {
+   "setting": "prefix_prm_gsm",
+   "reference": "per_step",
+   "metric": "position_snr",
+   "difference": 0.18633419052161604,
+   "ci95": [
+    0.1323842299458692,
+    0.24589758384830587
+   ],
+   "simultaneous": [
+    0.09544195157130009,
+    0.277226429471932
+   ],
+   "draws": 10000
+  },
+  {
+   "setting": "prefix_prm_gsm",
+   "reference": "colored_kernel_balanced",
+   "metric": "pooled_snr",
+   "difference": -0.04815109408630036,
+   "ci95": [
+    -0.08170446599030942,
+    -0.015717156665543033
+   ],
+   "simultaneous": [
+    -0.1009105592487613,
+    0.004608371076160578
+   ],
+   "draws": 10000
+  },
+  {
+   "setting": "prefix_prm_gsm",
+   "reference": "colored_kernel_balanced",
+   "metric": "position_snr",
+   "difference": 0.0473607484661569,
+   "ci95": [
+    0.01562096289431002,
+    0.07956920316276596
+   ],
+   "simultaneous": [
+    -0.003701661765553879,
+    0.09842315869786768
+   ],
+   "draws": 10000
+  },
+  {
+   "setting": "prefix_prm_gsm",
+   "reference": "ewma_tuned_position_snr",
+   "metric": "pooled_snr",
+   "difference": -0.02359956132371477,
+   "ci95": [
+    -0.03698863848195065,
+    -0.011531631664744283
+   ],
+   "simultaneous": [
+    -0.04389292055913781,
+    -0.0033062020882917327
+   ],
+   "draws": 10000
+  },
+  {
+   "setting": "prefix_prm_gsm",
+   "reference": "ewma_tuned_position_snr",
+   "metric": "position_snr",
+   "difference": 0.002730288582247997,
+   "ci95": [
+    -0.005220266056553302,
+    0.010136500758281717
+   ],
+   "simultaneous": [
+    -0.009492758011390176,
+    0.01495333517588617
+   ],
+   "draws": 10000
+  }
+ ],
+ "bootstrap": 10000
+}

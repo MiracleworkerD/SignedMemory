@@ -1,0 +1,5759 @@
+{
+  "model": "general7b",
+  "fixed_raw_input": null,
+  "n_problems": 1000,
+  "n_steps": 7538,
+  "outer_seed": 20260912,
+  "bootstrap": 2000,
+  "seconds": 73.12997484207153,
+  "probe_score_max_absolute_difference": {
+    "per_step": 0.0,
+    "ewma_0.5": 0.0,
+    "theory_balanced": 0.0,
+    "theory_stationary": 0.0,
+    "tuned_ewma": 0.0,
+    "finite_lmmse": 0.0,
+    "hmm": 0.0,
+    "position_prior": 0.0,
+    "memoryless_prior": 0.0,
+    "fixed_gain": 0.0
+  },
+  "summary": {
+    "per_step": {
+      "auc": 0.7370565982962441,
+      "auc_ci95": [
+        0.7177019439793934,
+        0.7573518491907633
+      ],
+      "auc_delta_per_step": 0.0,
+      "auc_delta_per_step_ci95": [
+        0.0,
+        0.0
+      ],
+      "auc_delta_per_step_simultaneous95": [
+        0.0,
+        0.0
+      ],
+      "auc_delta_per_step_four_setting95": [
+        0.0,
+        0.0
+      ],
+      "auc_delta_per_step_six_setting95": [
+        0.0,
+        0.0
+      ],
+      "auc_delta_per_step_two_setting95": [
+        0.0,
+        0.0
+      ],
+      "auc_delta_tuned_ewma": -0.02085078461210088,
+      "auc_delta_tuned_ewma_ci95": [
+        -0.02599221622279183,
+        -0.015828309964161454
+      ],
+      "auc_delta_tuned_ewma_simultaneous95": [
+        -0.02887260217709956,
+        -0.0128289670471022
+      ],
+      "auc_delta_tuned_ewma_four_setting95": [
+        -0.029937968591430046,
+        -0.011763600632771714
+      ],
+      "auc_delta_tuned_ewma_six_setting95": [
+        -0.030369391146356655,
+        -0.011332178077845107
+      ],
+      "auc_delta_tuned_ewma_two_setting95": [
+        -0.029558884734648704,
+        -0.01214268448955306
+      ],
+      "position_auc": 0.7199571620281808,
+      "position_auc_ci95": [
+        0.6972691582333703,
+        0.7426028403230726
+      ],
+      "position_auc_delta_per_step": 0.0,
+      "position_auc_delta_per_step_ci95": [
+        0.0,
+        0.0
+      ],
+      "position_auc_delta_per_step_simultaneous95": [
+        0.0,
+        0.0
+      ],
+      "position_auc_delta_per_step_four_setting95": [
+        0.0,
+        0.0
+      ],
+      "position_auc_delta_per_step_six_setting95": [
+        0.0,
+        0.0
+      ],
+      "position_auc_delta_per_step_two_setting95": [
+        0.0,
+        0.0
+      ],
+      "position_auc_delta_tuned_ewma": -0.024844061859453204,
+      "position_auc_delta_tuned_ewma_ci95": [
+        -0.030134877250893838,
+        -0.01938941788812819
+      ],
+      "position_auc_delta_tuned_ewma_simultaneous95": [
+        -0.0333485428964919,
+        -0.016339580822414504
+      ],
+      "position_auc_delta_tuned_ewma_four_setting95": [
+        -0.034478011174068346,
+        -0.015210112544838058
+      ],
+      "position_auc_delta_tuned_ewma_six_setting95": [
+        -0.03493539192445253,
+        -0.014752731794453874
+      ],
+      "position_auc_delta_tuned_ewma_two_setting95": [
+        -0.0340761182806783,
+        -0.015612005438228108
+      ],
+      "auc_delta_tuned_ewma_position": -0.007270954032336907,
+      "auc_delta_tuned_ewma_position_ci95": [
+        -0.018365794909938605,
+        0.004155309569517644
+      ],
+      "auc_delta_tuned_ewma_position_simultaneous95": [
+        -0.025693590396337573,
+        0.011151682331663759
+      ],
+      "auc_delta_tuned_ewma_position_two_setting95": [
+        -0.027269683831302925,
+        0.012727775766629111
+      ],
+      "auc_delta_tuned_ewma_position_four_setting95": [
+        -0.02814027506431943,
+        0.013598366999645617
+      ],
+      "auc_delta_tuned_ewma_position_six_setting95": [
+        -0.02913106559081058,
+        0.014589157526136765
+      ],
+      "position_auc_delta_tuned_ewma_position": -0.03234655365681316,
+      "position_auc_delta_tuned_ewma_position_ci95": [
+        -0.04133084986843,
+        -0.023381442078518267
+      ],
+      "position_auc_delta_tuned_ewma_position_simultaneous95": [
+        -0.046722513351432404,
+        -0.017970593962193915
+      ],
+      "position_auc_delta_tuned_ewma_position_two_setting95": [
+        -0.04795240549327,
+        -0.01674070182035632
+      ],
+      "position_auc_delta_tuned_ewma_position_four_setting95": [
+        -0.04863176452902618,
+        -0.016061342784600145
+      ],
+      "position_auc_delta_tuned_ewma_position_six_setting95": [
+        -0.0494049201400483,
+        -0.015288187173578022
+      ]
+    },
+    "ewma_0.5": {
+      "auc": 0.7583170125954507,
+      "auc_ci95": [
+        0.7351172273671286,
+        0.7822829717434475
+      ],
+      "auc_delta_per_step": 0.021260414299206554,
+      "auc_delta_per_step_ci95": [
+        0.01505693782628259,
+        0.027483515032451
+      ],
+      "auc_delta_per_step_simultaneous95": [
+        0.011326147452898184,
+        0.03119468114551492
+      ],
+      "auc_delta_per_step_four_setting95": [
+        0.01000679131405591,
+        0.0325140372843572
+      ],
+      "auc_delta_per_step_six_setting95": [
+        0.009472515041948027,
+        0.03304831355646508
+      ],
+      "auc_delta_per_step_two_setting95": [
+        0.010476251029373466,
+        0.03204457756903964
+      ],
+      "auc_delta_tuned_ewma": 0.0004096296871056726,
+      "auc_delta_tuned_ewma_ci95": [
+        -0.0010885795866666687,
+        0.0018438186975908873
+      ],
+      "auc_delta_tuned_ewma_simultaneous95": [
+        -0.0019571464005416206,
+        0.002776405774752966
+      ],
+      "auc_delta_tuned_ewma_four_setting95": [
+        -0.002271474635207769,
+        0.0030907340094191143
+      ],
+      "auc_delta_tuned_ewma_six_setting95": [
+        -0.002398762569444424,
+        0.003218021943655769
+      ],
+      "auc_delta_tuned_ewma_two_setting95": [
+        -0.0021596288346552917,
+        0.002978888208866637
+      ],
+      "position_auc": 0.7475356135556487,
+      "position_auc_ci95": [
+        0.723209346928592,
+        0.7726057026634345
+      ],
+      "position_auc_delta_per_step": 0.02757845152746785,
+      "position_auc_delta_per_step_ci95": [
+        0.021420940504104754,
+        0.033742230803719
+      ],
+      "position_auc_delta_per_step_simultaneous95": [
+        0.017632736444132102,
+        0.0375241666108036
+      ],
+      "position_auc_delta_per_step_four_setting95": [
+        0.016311859880880592,
+        0.03884504317405511
+      ],
+      "position_auc_delta_per_step_six_setting95": [
+        0.015776967909446746,
+        0.03937993514548896
+      ],
+      "position_auc_delta_per_step_two_setting95": [
+        0.01678186060100292,
+        0.03837504245393278
+      ],
+      "position_auc_delta_tuned_ewma": 0.0027343896680146473,
+      "position_auc_delta_tuned_ewma_ci95": [
+        0.0012829340624321423,
+        0.004101553276514481
+      ],
+      "position_auc_delta_tuned_ewma_simultaneous95": [
+        0.0004516347128364442,
+        0.005017144623192851
+      ],
+      "position_auc_delta_tuned_ewma_four_setting95": [
+        0.0001484652077102383,
+        0.005320314128319056
+      ],
+      "position_auc_delta_tuned_ewma_six_setting95": [
+        2.56960264050643e-05,
+        0.00544308330962423
+      ],
+      "position_auc_delta_tuned_ewma_two_setting95": [
+        0.00025634045487011627,
+        0.005212438881159178
+      ],
+      "auc_delta_tuned_ewma_position": 0.013989460266869647,
+      "auc_delta_tuned_ewma_position_ci95": [
+        0.00785911351810043,
+        0.020444133908798887
+      ],
+      "auc_delta_tuned_ewma_position_simultaneous95": [
+        0.0037132467625465085,
+        0.024265673771192785
+      ],
+      "auc_delta_tuned_ewma_position_two_setting95": [
+        0.002834096117630405,
+        0.025144824416108887
+      ],
+      "auc_delta_tuned_ewma_position_four_setting95": [
+        0.00234847716447387,
+        0.025630443369265423
+      ],
+      "auc_delta_tuned_ewma_position_six_setting95": [
+        0.0017958106086610765,
+        0.02618310992507822
+      ],
+      "position_auc_delta_tuned_ewma_position": -0.0047681021293453085,
+      "position_auc_delta_tuned_ewma_position_ci95": [
+        -0.00833807591863758,
+        -0.001180265683320394
+      ],
+      "position_auc_delta_tuned_ewma_position_simultaneous95": [
+        -0.010604567809598871,
+        0.001068363550908254
+      ],
+      "position_auc_delta_tuned_ewma_position_two_setting95": [
+        -0.011103889136921136,
+        0.0015676848782305193
+      ],
+      "position_auc_delta_tuned_ewma_position_four_setting95": [
+        -0.011379700684879576,
+        0.0018434964261889583
+      ],
+      "position_auc_delta_tuned_ewma_position_six_setting95": [
+        -0.011693592507414044,
+        0.002157388248723427
+      ]
+    },
+    "theory_balanced": {
+      "auc": 0.7340003948506683,
+      "auc_ci95": [
+        0.706230863429792,
+        0.7632007628538975
+      ],
+      "auc_delta_per_step": -0.003056203445575889,
+      "auc_delta_per_step_ci95": [
+        -0.016818626766106563,
+        0.010398712492072295
+      ],
+      "auc_delta_per_step_simultaneous95": [
+        -0.025120426109332933,
+        0.019008019218181155
+      ],
+      "auc_delta_per_step_four_setting95": [
+        -0.02805074478010916,
+        0.021938337888957382
+      ],
+      "auc_delta_per_step_six_setting95": [
+        -0.02923738399708681,
+        0.023124977105935033
+      ],
+      "auc_delta_per_step_two_setting95": [
+        -0.027008064545051884,
+        0.020895657653900106
+      ],
+      "auc_delta_tuned_ewma": -0.02390698805767677,
+      "auc_delta_tuned_ewma_ci95": [
+        -0.03357809004583272,
+        -0.014107693100332731
+      ],
+      "auc_delta_tuned_ewma_simultaneous95": [
+        -0.039759116054919955,
+        -0.008054860060433586
+      ],
+      "auc_delta_tuned_ewma_four_setting95": [
+        -0.04186441508809906,
+        -0.005949561027254479
+      ],
+      "auc_delta_tuned_ewma_six_setting95": [
+        -0.04271696072456859,
+        -0.005097015390784949
+      ],
+      "auc_delta_tuned_ewma_two_setting95": [
+        -0.04111529735129006,
+        -0.006698678764063479
+      ],
+      "position_auc": 0.7522718411356765,
+      "position_auc_ci95": [
+        0.7271981579570397,
+        0.7779774798185611
+      ],
+      "position_auc_delta_per_step": 0.032314679107495636,
+      "position_auc_delta_per_step_ci95": [
+        0.022140477215271744,
+        0.04219359646918653
+      ],
+      "position_auc_delta_per_step_simultaneous95": [
+        0.016185192213991475,
+        0.048444166000999794
+      ],
+      "position_auc_delta_per_step_four_setting95": [
+        0.014043057532232985,
+        0.05058630068275829
+      ],
+      "position_auc_delta_per_step_six_setting95": [
+        0.013175595216010149,
+        0.05145376299898112
+      ],
+      "position_auc_delta_per_step_two_setting95": [
+        0.014805282308594469,
+        0.0498240759063968
+      ],
+      "position_auc_delta_tuned_ewma": 0.007470617248042433,
+      "position_auc_delta_tuned_ewma_ci95": [
+        0.0018555827113229202,
+        0.013022566879707796
+      ],
+      "position_auc_delta_tuned_ewma_simultaneous95": [
+        -0.0017882945961131946,
+        0.01672952909219806
+      ],
+      "position_auc_delta_tuned_ewma_four_setting95": [
+        -0.0030179577780646265,
+        0.017959192274149494
+      ],
+      "position_auc_delta_tuned_ewma_six_setting95": [
+        -0.003515912683082028,
+        0.018457147179166893
+      ],
+      "position_auc_delta_tuned_ewma_two_setting95": [
+        -0.002580413046706531,
+        0.017521647542791396
+      ],
+      "auc_delta_tuned_ewma_position": -0.010327157477912796,
+      "auc_delta_tuned_ewma_position_ci95": [
+        -0.014218394380950041,
+        -0.006745716962296313
+      ],
+      "auc_delta_tuned_ewma_position_simultaneous95": [
+        -0.016272029002662797,
+        -0.004382285953162796
+      ],
+      "auc_delta_tuned_ewma_position_two_setting95": [
+        -0.016780624667080298,
+        -0.003873690288745294
+      ],
+      "auc_delta_tuned_ewma_position_four_setting95": [
+        -0.01706155910711355,
+        -0.0035927558487120394
+      ],
+      "auc_delta_tuned_ewma_position_six_setting95": [
+        -0.017381281120377574,
+        -0.003273033835448016
+      ],
+      "position_auc_delta_tuned_ewma_position": -3.1874549317523204e-05,
+      "position_auc_delta_tuned_ewma_position_ci95": [
+        -0.0019943652437759223,
+        0.001884164355400305
+      ],
+      "position_auc_delta_tuned_ewma_position_simultaneous95": [
+        -0.003216790304475662,
+        0.0031530412058406155
+      ],
+      "position_auc_delta_tuned_ewma_position_two_setting95": [
+        -0.0034892662255892886,
+        0.003425517126954242
+      ],
+      "position_auc_delta_tuned_ewma_position_four_setting95": [
+        -0.003639774528502709,
+        0.0035760254298676628
+      ],
+      "position_auc_delta_tuned_ewma_position_six_setting95": [
+        -0.0038110629530003753,
+        0.003747313854365329
+      ]
+    },
+    "theory_stationary": {
+      "auc": 0.7201104342578832,
+      "auc_ci95": [
+        0.690651454162354,
+        0.7513863396340216
+      ],
+      "auc_delta_per_step": -0.01694616403836091,
+      "auc_delta_per_step_ci95": [
+        -0.03346007297822052,
+        -0.0010734366959864212
+      ],
+      "auc_delta_per_step_simultaneous95": [
+        -0.04314671599412634,
+        0.009254387917404516
+      ],
+      "auc_delta_per_step_four_setting95": [
+        -0.046626374795192334,
+        0.012734046718470511
+      ],
+      "auc_delta_per_step_six_setting95": [
+        -0.04803547054857419,
+        0.014143142471852367
+      ],
+      "auc_delta_per_step_two_setting95": [
+        -0.04538822568438128,
+        0.011495897607659459
+      ],
+      "auc_delta_tuned_ewma": -0.03779694865046179,
+      "auc_delta_tuned_ewma_ci95": [
+        -0.05047036133790583,
+        -0.02529944305986582
+      ],
+      "auc_delta_tuned_ewma_simultaneous95": [
+        -0.058407056105947874,
+        -0.01718684119497571
+      ],
+      "auc_delta_tuned_ewma_four_setting95": [
+        -0.061144255761874086,
+        -0.014449641539049495
+      ],
+      "auc_delta_tuned_ewma_six_setting95": [
+        -0.06225269099412799,
+        -0.013341206306795597
+      ],
+      "auc_delta_tuned_ewma_two_setting95": [
+        -0.06017029207352076,
+        -0.015423605227402826
+      ],
+      "position_auc": 0.7520717267221585,
+      "position_auc_ci95": [
+        0.7266679622132203,
+        0.7781921159133119
+      ],
+      "position_auc_delta_per_step": 0.032114564693977665,
+      "position_auc_delta_per_step_ci95": [
+        0.021116748491982713,
+        0.04266642277651235
+      ],
+      "position_auc_delta_per_step_simultaneous95": [
+        0.014631564969023667,
+        0.049597564418931664
+      ],
+      "position_auc_delta_per_step_four_setting95": [
+        0.012309672133915515,
+        0.05191945725403982
+      ],
+      "position_auc_delta_per_step_six_setting95": [
+        0.011369416344251211,
+        0.05285971304370412
+      ],
+      "position_auc_delta_per_step_two_setting95": [
+        0.013135859330288619,
+        0.051093270057666715
+      ],
+      "position_auc_delta_tuned_ewma": 0.0072705028345244616,
+      "position_auc_delta_tuned_ewma_ci95": [
+        0.0006828239388461249,
+        0.01397532415590556
+      ],
+      "position_auc_delta_tuned_ewma_simultaneous95": [
+        -0.003560232484146334,
+        0.018101238153195257
+      ],
+      "position_auc_delta_tuned_ewma_four_setting95": [
+        -0.004998647351789459,
+        0.019539653020838384
+      ],
+      "position_auc_delta_tuned_ewma_six_setting95": [
+        -0.005581136727177737,
+        0.020122142396226658
+      ],
+      "position_auc_delta_tuned_ewma_two_setting95": [
+        -0.004486823580790954,
+        0.019027829249839878
+      ],
+      "auc_delta_tuned_ewma_position": -0.02421711807069782,
+      "auc_delta_tuned_ewma_position_ci95": [
+        -0.031125765219725245,
+        -0.01794962451696916
+      ],
+      "auc_delta_tuned_ewma_position_simultaneous95": [
+        -0.03484380157876587,
+        -0.01359043456262977
+      ],
+      "auc_delta_tuned_ewma_position_two_setting95": [
+        -0.03575293563436981,
+        -0.012681300507025824
+      ],
+      "auc_delta_tuned_ewma_position_four_setting95": [
+        -0.036255116609740054,
+        -0.012179119531655583
+      ],
+      "auc_delta_tuned_ewma_position_six_setting95": [
+        -0.036826631844572986,
+        -0.01160760429682265
+      ],
+      "position_auc_delta_tuned_ewma_position": -0.0002319889628354943,
+      "position_auc_delta_tuned_ewma_position_ci95": [
+        -0.0032004627815188868,
+        0.0026998709416722693
+      ],
+      "position_auc_delta_tuned_ewma_position_simultaneous95": [
+        -0.004931844025723895,
+        0.004467866100052906
+      ],
+      "position_auc_delta_tuned_ewma_position_two_setting95": [
+        -0.0053339260385014894,
+        0.004869948112830501
+      ],
+      "position_auc_delta_tuned_ewma_position_four_setting95": [
+        -0.005556025228506362,
+        0.005092047302835374
+      ],
+      "position_auc_delta_tuned_ewma_position_six_setting95": [
+        -0.0058087888276018,
+        0.0053448109019308115
+      ]
+    },
+    "tuned_ewma": {
+      "auc": 0.757907382908345,
+      "auc_ci95": [
+        0.735638067388874,
+        0.7810604188870921
+      ],
+      "auc_delta_per_step": 0.02085078461210088,
+      "auc_delta_per_step_ci95": [
+        0.01582830996416145,
+        0.02599221622279183
+      ],
+      "auc_delta_per_step_simultaneous95": [
+        0.0128289670471022,
+        0.02887260217709956
+      ],
+      "auc_delta_per_step_four_setting95": [
+        0.011763600632771714,
+        0.029937968591430046
+      ],
+      "auc_delta_per_step_six_setting95": [
+        0.011332178077845107,
+        0.030369391146356655
+      ],
+      "auc_delta_per_step_two_setting95": [
+        0.01214268448955306,
+        0.029558884734648704
+      ],
+      "auc_delta_tuned_ewma": 0.0,
+      "auc_delta_tuned_ewma_ci95": [
+        0.0,
+        0.0
+      ],
+      "auc_delta_tuned_ewma_simultaneous95": [
+        0.0,
+        0.0
+      ],
+      "auc_delta_tuned_ewma_four_setting95": [
+        0.0,
+        0.0
+      ],
+      "auc_delta_tuned_ewma_six_setting95": [
+        0.0,
+        0.0
+      ],
+      "auc_delta_tuned_ewma_two_setting95": [
+        0.0,
+        0.0
+      ],
+      "position_auc": 0.744801223887634,
+      "position_auc_ci95": [
+        0.7206775724550523,
+        0.7697234837794565
+      ],
+      "position_auc_delta_per_step": 0.024844061859453204,
+      "position_auc_delta_per_step_ci95": [
+        0.019389417888128188,
+        0.030134877250893838
+      ],
+      "position_auc_delta_per_step_simultaneous95": [
+        0.016339580822414504,
+        0.0333485428964919
+      ],
+      "position_auc_delta_per_step_four_setting95": [
+        0.015210112544838058,
+        0.034478011174068346
+      ],
+      "position_auc_delta_per_step_six_setting95": [
+        0.014752731794453874,
+        0.03493539192445253
+      ],
+      "position_auc_delta_per_step_two_setting95": [
+        0.015612005438228108,
+        0.0340761182806783
+      ],
+      "position_auc_delta_tuned_ewma": 0.0,
+      "position_auc_delta_tuned_ewma_ci95": [
+        0.0,
+        0.0
+      ],
+      "position_auc_delta_tuned_ewma_simultaneous95": [
+        0.0,
+        0.0
+      ],
+      "position_auc_delta_tuned_ewma_four_setting95": [
+        0.0,
+        0.0
+      ],
+      "position_auc_delta_tuned_ewma_six_setting95": [
+        0.0,
+        0.0
+      ],
+      "position_auc_delta_tuned_ewma_two_setting95": [
+        0.0,
+        0.0
+      ],
+      "auc_delta_tuned_ewma_position": 0.013579830579763974,
+      "auc_delta_tuned_ewma_position_ci95": [
+        0.006446031875817754,
+        0.020980617176214172
+      ],
+      "auc_delta_tuned_ewma_position_simultaneous95": [
+        0.0016409324264987923,
+        0.025518728733029156
+      ],
+      "auc_delta_tuned_ewma_position_two_setting95": [
+        0.0006195357800963894,
+        0.02654012537943156
+      ],
+      "auc_delta_tuned_ewma_position_four_setting95": [
+        5.53439967520622e-05,
+        0.027104317162775886
+      ],
+      "auc_delta_tuned_ewma_position_six_setting95": [
+        -0.0005867436476695888,
+        0.027746404807197537
+      ],
+      "position_auc_delta_tuned_ewma_position": -0.007502491797359956,
+      "position_auc_delta_tuned_ewma_position_ci95": [
+        -0.01193246912777228,
+        -0.003030314499583315
+      ],
+      "position_auc_delta_tuned_ewma_position_simultaneous95": [
+        -0.014772881452779446,
+        -0.00023210214194046598
+      ],
+      "position_auc_delta_tuned_ewma_position_two_setting95": [
+        -0.015394877847819743,
+        0.00038989425309983103
+      ],
+      "position_auc_delta_tuned_ewma_position_four_setting95": [
+        -0.015738451773373116,
+        0.0007334681786532061
+      ],
+      "position_auc_delta_tuned_ewma_position_six_setting95": [
+        -0.016129461672942377,
+        0.001124478078222465
+      ]
+    },
+    "finite_lmmse": {
+      "auc": 0.7707658601737724,
+      "auc_ci95": [
+        0.7485539802627564,
+        0.7936633115971149
+      ],
+      "auc_delta_per_step": 0.03370926187752821,
+      "auc_delta_per_step_ci95": [
+        0.023474006777376398,
+        0.044720192438322315
+      ],
+      "auc_delta_per_step_simultaneous95": [
+        0.016706588386566572,
+        0.05071193536848984
+      ],
+      "auc_delta_per_step_four_setting95": [
+        0.014448487009375652,
+        0.052970036745680765
+      ],
+      "auc_delta_per_step_six_setting95": [
+        0.013534063715824378,
+        0.053884460039232036
+      ],
+      "auc_delta_per_step_two_setting95": [
+        0.015251975619073144,
+        0.05216654813598327
+      ],
+      "auc_delta_tuned_ewma": 0.012858477265427326,
+      "auc_delta_tuned_ewma_ci95": [
+        0.004789888361368353,
+        0.0220629885098506
+      ],
+      "auc_delta_tuned_ewma_simultaneous95": [
+        -0.0007612645051716053,
+        0.026478219036026256
+      ],
+      "auc_delta_tuned_ewma_four_setting95": [
+        -0.0025700834338843685,
+        0.02828703796473902
+      ],
+      "auc_delta_tuned_ewma_six_setting95": [
+        -0.0033025687770752155,
+        0.029019523307929868
+      ],
+      "auc_delta_tuned_ewma_two_setting95": [
+        -0.001926460689172212,
+        0.027643415220026862
+      ],
+      "position_auc": 0.7522409469246805,
+      "position_auc_ci95": [
+        0.7271038667422526,
+        0.7779910596484554
+      ],
+      "position_auc_delta_per_step": 0.032283784896499634,
+      "position_auc_delta_per_step_ci95": [
+        0.02282026276448395,
+        0.041441296301844
+      ],
+      "position_auc_delta_per_step_simultaneous95": [
+        0.017353910086223515,
+        0.047213659706775754
+      ],
+      "position_auc_delta_per_step_four_setting95": [
+        0.015371094213867093,
+        0.049196475579132176
+      ],
+      "position_auc_delta_per_step_six_setting95": [
+        0.014568148412221354,
+        0.04999942138077791
+      ],
+      "position_auc_delta_per_step_two_setting95": [
+        0.0160766293969454,
+        0.048490940396053867
+      ],
+      "position_auc_delta_tuned_ewma": 0.007439723037046431,
+      "position_auc_delta_tuned_ewma_ci95": [
+        0.0026438621383695765,
+        0.01232389683594101
+      ],
+      "position_auc_delta_tuned_ewma_simultaneous95": [
+        -0.0004985822723836842,
+        0.015378028346476546
+      ],
+      "position_auc_delta_tuned_ewma_four_setting95": [
+        -0.0015528575404063893,
+        0.016432303614499252
+      ],
+      "position_auc_delta_tuned_ewma_six_setting95": [
+        -0.0019797887103852416,
+        0.0168592347844781
+      ],
+      "position_auc_delta_tuned_ewma_two_setting95": [
+        -0.0011777201892234218,
+        0.016057166263316283
+      ],
+      "auc_delta_tuned_ewma_position": 0.0264383078451913,
+      "auc_delta_tuned_ewma_position_ci95": [
+        0.015605525761560176,
+        0.03788394295180175
+      ],
+      "auc_delta_tuned_ewma_position_simultaneous95": [
+        0.008620882075334107,
+        0.04425573361504849
+      ],
+      "auc_delta_tuned_ewma_position_two_setting95": [
+        0.007096565618720501,
+        0.045780050071662096
+      ],
+      "auc_delta_tuned_ewma_position_four_setting95": [
+        0.006254574583144774,
+        0.046622041107237826
+      ],
+      "auc_delta_tuned_ewma_position_six_setting95": [
+        0.005296332976979772,
+        0.047580282713402824
+      ],
+      "position_auc_delta_tuned_ewma_position": -6.276876031352518e-05,
+      "position_auc_delta_tuned_ewma_position_ci95": [
+        -0.0017483739536065883,
+        0.0016201613339688766
+      ],
+      "position_auc_delta_tuned_ewma_position_simultaneous95": [
+        -0.002739954129628928,
+        0.0026144166090018776
+      ],
+      "position_auc_delta_tuned_ewma_position_two_setting95": [
+        -0.002968992699429314,
+        0.0028434551788022637
+      ],
+      "position_auc_delta_tuned_ewma_position_four_setting95": [
+        -0.0030955073885126035,
+        0.002969969867885553
+      ],
+      "position_auc_delta_tuned_ewma_position_six_setting95": [
+        -0.0032394894901602083,
+        0.003113951969533158
+      ]
+    },
+    "hmm": {
+      "auc": 0.7722211286480639,
+      "auc_ci95": [
+        0.7496990912778836,
+        0.7955024854816755
+      ],
+      "auc_delta_per_step": 0.03516453035181977,
+      "auc_delta_per_step_ci95": [
+        0.026401195625094742,
+        0.044724659118985925
+      ],
+      "auc_delta_per_step_simultaneous95": [
+        0.020270727534577135,
+        0.0500583331690624
+      ],
+      "auc_delta_per_step_four_setting95": [
+        0.01829270233335783,
+        0.052036358370281706
+      ],
+      "auc_delta_per_step_six_setting95": [
+        0.017491696524895645,
+        0.05283736417874389
+      ],
+      "auc_delta_per_step_two_setting95": [
+        0.01899653287654248,
+        0.05133252782709705
+      ],
+      "auc_delta_tuned_ewma": 0.014313745739718886,
+      "auc_delta_tuned_ewma_ci95": [
+        0.007612422669568714,
+        0.021888613351584058
+      ],
+      "auc_delta_tuned_ewma_simultaneous95": [
+        0.002866875826565784,
+        0.025760615652871986
+      ],
+      "auc_delta_tuned_ewma_four_setting95": [
+        0.001346632981865107,
+        0.027280858497572665
+      ],
+      "auc_delta_tuned_ewma_six_setting95": [
+        0.0007310071808754749,
+        0.0278964842985623
+      ],
+      "auc_delta_tuned_ewma_two_setting95": [
+        0.0018875731814635196,
+        0.02673991829797425
+      ],
+      "position_auc": 0.7513090199293831,
+      "position_auc_ci95": [
+        0.7263959384617441,
+        0.7769904943405812
+      ],
+      "position_auc_delta_per_step": 0.03135185790120232,
+      "position_auc_delta_per_step_ci95": [
+        0.02305590567370971,
+        0.03940926674557393
+      ],
+      "position_auc_delta_per_step_simultaneous95": [
+        0.018346969053129533,
+        0.0443567467492751
+      ],
+      "position_auc_delta_per_step_four_setting95": [
+        0.016619807884407527,
+        0.04608390791799711
+      ],
+      "position_auc_delta_per_step_six_setting95": [
+        0.015920390037029317,
+        0.04678332576537532
+      ],
+      "position_auc_delta_per_step_two_setting95": [
+        0.01723437476798399,
+        0.04546934103442064
+      ],
+      "position_auc_delta_tuned_ewma": 0.006507796041749114,
+      "position_auc_delta_tuned_ewma_ci95": [
+        0.0027980045318659772,
+        0.010237100168951506
+      ],
+      "position_auc_delta_tuned_ewma_simultaneous95": [
+        0.00039083499738664425,
+        0.012624757086111583
+      ],
+      "position_auc_delta_tuned_ewma_four_setting95": [
+        -0.00042155007639841247,
+        0.01343714215989664
+      ],
+      "position_auc_delta_tuned_ewma_six_setting95": [
+        -0.0007505272615266328,
+        0.013766119345024861
+      ],
+      "position_auc_delta_tuned_ewma_two_setting95": [
+        -0.00013248327006814935,
+        0.013148075353566378
+      ],
+      "auc_delta_tuned_ewma_position": 0.02789357631948286,
+      "auc_delta_tuned_ewma_position_ci95": [
+        0.017580219409506263,
+        0.038549837064076546
+      ],
+      "auc_delta_tuned_ewma_position_simultaneous95": [
+        0.011291547163274244,
+        0.04449560547569148
+      ],
+      "auc_delta_tuned_ewma_position_two_setting95": [
+        0.009871210320967841,
+        0.04591594231799788
+      ],
+      "auc_delta_tuned_ewma_position_four_setting95": [
+        0.009086654801980176,
+        0.046700497836985544
+      ],
+      "auc_delta_tuned_ewma_position_six_setting95": [
+        0.00819377862055349,
+        0.04759337401841223
+      ],
+      "position_auc_delta_tuned_ewma_position": -0.0009946957556108416,
+      "position_auc_delta_tuned_ewma_position_ci95": [
+        -0.0039010863709516867,
+        0.0019392192370379004
+      ],
+      "position_auc_delta_tuned_ewma_position_simultaneous95": [
+        -0.0057232067803210315,
+        0.0037338152690993484
+      ],
+      "position_auc_delta_tuned_ewma_position_two_setting95": [
+        -0.006127740368020237,
+        0.004138348856798554
+      ],
+      "position_auc_delta_tuned_ewma_position_four_setting95": [
+        -0.006351193741467848,
+        0.004361802230246165
+      ],
+      "position_auc_delta_tuned_ewma_position_six_setting95": [
+        -0.006605498491077225,
+        0.004616106979855542
+      ]
+    },
+    "position_prior": {
+      "auc": 0.6577545367061839,
+      "auc_ci95": [
+        0.6361033787671029,
+        0.6804054647407002
+      ],
+      "auc_delta_per_step": -0.07930206159006026,
+      "auc_delta_per_step_ci95": [
+        -0.10869694789767803,
+        -0.050717757880664426
+      ],
+      "auc_delta_per_step_simultaneous95": [
+        -0.12605539383215028,
+        -0.03254872934797023
+      ],
+      "auc_delta_per_step_four_setting95": [
+        -0.1322646387476778,
+        -0.02633948443244271
+      ],
+      "auc_delta_per_step_six_setting95": [
+        -0.13477908661236424,
+        -0.02382503656775628
+      ],
+      "auc_delta_per_step_two_setting95": [
+        -0.13005523503585031,
+        -0.02854888814427021
+      ],
+      "auc_delta_tuned_ewma": -0.10015284620216114,
+      "auc_delta_tuned_ewma_ci95": [
+        -0.13049446592265643,
+        -0.06995860732441816
+      ],
+      "auc_delta_tuned_ewma_simultaneous95": [
+        -0.1495001052645512,
+        -0.05080558713977108
+      ],
+      "auc_delta_tuned_ewma_four_setting95": [
+        -0.15605384598706845,
+        -0.04425184641725382
+      ],
+      "auc_delta_tuned_ewma_six_setting95": [
+        -0.15870779821308434,
+        -0.041597894191237945
+      ],
+      "auc_delta_tuned_ewma_two_setting95": [
+        -0.1537218621024459,
+        -0.04658383030187637
+      ],
+      "position_auc": 0.5,
+      "position_auc_ci95": [
+        0.5,
+        0.5
+      ],
+      "position_auc_delta_per_step": -0.21995716202818083,
+      "position_auc_delta_per_step_ci95": [
+        -0.24260284032307255,
+        -0.19726915823337038
+      ],
+      "position_auc_delta_per_step_simultaneous95": [
+        -0.25569216285421864,
+        -0.18422216120214302
+      ],
+      "position_auc_delta_per_step_four_setting95": [
+        -0.26043807852577994,
+        -0.17947624553058175
+      ],
+      "position_auc_delta_per_step_six_setting95": [
+        -0.2623599478816653,
+        -0.1775543761746964
+      ],
+      "position_auc_delta_per_step_two_setting95": [
+        -0.2587493637394544,
+        -0.18116496031690726
+      ],
+      "position_auc_delta_tuned_ewma": -0.24480122388763403,
+      "position_auc_delta_tuned_ewma_ci95": [
+        -0.2697234837794565,
+        -0.22067757245505226
+      ],
+      "position_auc_delta_tuned_ewma_simultaneous95": [
+        -0.2840045563983531,
+        -0.205597891376915
+      ],
+      "position_auc_delta_tuned_ewma_four_setting95": [
+        -0.2892110963686693,
+        -0.20039135140659875
+      ],
+      "position_auc_delta_tuned_ewma_six_setting95": [
+        -0.2913194965830058,
+        -0.19828295119226225
+      ],
+      "position_auc_delta_tuned_ewma_two_setting95": [
+        -0.28735848000505504,
+        -0.20224396777021303
+      ],
+      "auc_delta_tuned_ewma_position": -0.08657301562239716,
+      "auc_delta_tuned_ewma_position_ci95": [
+        -0.12214213114858656,
+        -0.05225195137625132
+      ],
+      "auc_delta_tuned_ewma_position_simultaneous95": [
+        -0.14287038119700518,
+        -0.030275650047789156
+      ],
+      "auc_delta_tuned_ewma_position_two_setting95": [
+        -0.14768673356562542,
+        -0.025459297679168907
+      ],
+      "auc_delta_tuned_ewma_position_four_setting95": [
+        -0.15034715588210518,
+        -0.022798875362689153
+      ],
+      "auc_delta_tuned_ewma_position_six_setting95": [
+        -0.1533748928126743,
+        -0.019771138432120028
+      ],
+      "position_auc_delta_tuned_ewma_position": -0.252303715684994,
+      "position_auc_delta_tuned_ewma_position_ci95": [
+        -0.2784006560854445,
+        -0.22720068803198468
+      ],
+      "position_auc_delta_tuned_ewma_position_simultaneous95": [
+        -0.29347287342871803,
+        -0.21113455794126995
+      ],
+      "position_auc_delta_tuned_ewma_position_two_setting95": [
+        -0.29699497732095625,
+        -0.2076124540490317
+      ],
+      "position_auc_delta_tuned_ewma_position_four_setting95": [
+        -0.29894049190932415,
+        -0.20566693946066383
+      ],
+      "position_auc_delta_tuned_ewma_position_six_setting95": [
+        -0.3011546164607813,
+        -0.20345281490920666
+      ]
+    },
+    "memoryless_prior": {
+      "auc": 0.7409520248603428,
+      "auc_ci95": [
+        0.7220121282700489,
+        0.7603419363158921
+      ],
+      "auc_delta_per_step": 0.003895426564098692,
+      "auc_delta_per_step_ci95": [
+        -0.011295119340035997,
+        0.01986022149181618
+      ],
+      "auc_delta_per_step_simultaneous95": [
+        -0.02111489848121229,
+        0.028905751609409672
+      ],
+      "auc_delta_per_step_four_setting95": [
+        -0.02443648490459629,
+        0.03222733803279368
+      ],
+      "auc_delta_per_step_six_setting95": [
+        -0.025781568888763755,
+        0.03357242201696114
+      ],
+      "auc_delta_per_step_two_setting95": [
+        -0.0232545818756743,
+        0.031045435003871684
+      ],
+      "auc_delta_tuned_ewma": -0.01695535804800219,
+      "auc_delta_tuned_ewma_ci95": [
+        -0.0340495772135085,
+        0.0006653328974161973
+      ],
+      "auc_delta_tuned_ewma_simultaneous95": [
+        -0.044465617514059017,
+        0.010554901418054641
+      ],
+      "auc_delta_tuned_ewma_four_setting95": [
+        -0.04811921674480382,
+        0.014208500648799444
+      ],
+      "auc_delta_tuned_ewma_six_setting95": [
+        -0.04959875007118184,
+        0.015688033975177464
+      ],
+      "auc_delta_tuned_ewma_two_setting95": [
+        -0.04681917530470033,
+        0.012908459208695953
+      ],
+      "position_auc": 0.7199571620281808,
+      "position_auc_ci95": [
+        0.6972691582333703,
+        0.7426028403230726
+      ],
+      "position_auc_delta_per_step": 0.0,
+      "position_auc_delta_per_step_ci95": [
+        0.0,
+        0.0
+      ],
+      "position_auc_delta_per_step_simultaneous95": [
+        0.0,
+        0.0
+      ],
+      "position_auc_delta_per_step_four_setting95": [
+        0.0,
+        0.0
+      ],
+      "position_auc_delta_per_step_six_setting95": [
+        0.0,
+        0.0
+      ],
+      "position_auc_delta_per_step_two_setting95": [
+        0.0,
+        0.0
+      ],
+      "position_auc_delta_tuned_ewma": -0.024844061859453204,
+      "position_auc_delta_tuned_ewma_ci95": [
+        -0.030134877250893838,
+        -0.01938941788812819
+      ],
+      "position_auc_delta_tuned_ewma_simultaneous95": [
+        -0.0333485428964919,
+        -0.016339580822414504
+      ],
+      "position_auc_delta_tuned_ewma_four_setting95": [
+        -0.034478011174068346,
+        -0.015210112544838058
+      ],
+      "position_auc_delta_tuned_ewma_six_setting95": [
+        -0.03493539192445253,
+        -0.014752731794453874
+      ],
+      "position_auc_delta_tuned_ewma_two_setting95": [
+        -0.0340761182806783,
+        -0.015612005438228108
+      ],
+      "auc_delta_tuned_ewma_position": -0.0033755274682382153,
+      "auc_delta_tuned_ewma_position_ci95": [
+        -0.025472421601987837,
+        0.018521892603247145
+      ],
+      "auc_delta_tuned_ewma_position_simultaneous95": [
+        -0.039049004454899526,
+        0.032297949518423096
+      ],
+      "auc_delta_tuned_ewma_position_two_setting95": [
+        -0.042100941852466156,
+        0.035349886915989726
+      ],
+      "auc_delta_tuned_ewma_position_four_setting95": [
+        -0.043786749231071925,
+        0.037035694294595495
+      ],
+      "auc_delta_tuned_ewma_position_six_setting95": [
+        -0.045705309764267434,
+        0.038954254827791
+      ],
+      "position_auc_delta_tuned_ewma_position": -0.03234655365681316,
+      "position_auc_delta_tuned_ewma_position_ci95": [
+        -0.04133084986843,
+        -0.023381442078518267
+      ],
+      "position_auc_delta_tuned_ewma_position_simultaneous95": [
+        -0.046722513351432404,
+        -0.017970593962193915
+      ],
+      "position_auc_delta_tuned_ewma_position_two_setting95": [
+        -0.04795240549327,
+        -0.01674070182035632
+      ],
+      "position_auc_delta_tuned_ewma_position_four_setting95": [
+        -0.04863176452902618,
+        -0.016061342784600145
+      ],
+      "position_auc_delta_tuned_ewma_position_six_setting95": [
+        -0.0494049201400483,
+        -0.015288187173578022
+      ]
+    },
+    "fixed_gain": {
+      "auc": 0.6788548516356496,
+      "auc_ci95": [
+        0.6577078393521703,
+        0.7008854632601231
+      ],
+      "auc_delta_per_step": -0.05820174666059452,
+      "auc_delta_per_step_ci95": [
+        -0.0850590880978493,
+        -0.03130744613883697
+      ],
+      "auc_delta_per_step_simultaneous95": [
+        -0.10203801223681155,
+        -0.014365481084377497
+      ],
+      "auc_delta_per_step_four_setting95": [
+        -0.10785984559267657,
+        -0.008543647728512474
+      ],
+      "auc_delta_per_step_six_setting95": [
+        -0.1102174102642855,
+        -0.006186083056903546
+      ],
+      "auc_delta_per_step_two_setting95": [
+        -0.10578829254539326,
+        -0.010615200775795773
+      ],
+      "auc_delta_tuned_ewma": -0.0790525312726954,
+      "auc_delta_tuned_ewma_ci95": [
+        -0.10770642370410384,
+        -0.050879886188633205
+      ],
+      "auc_delta_tuned_ewma_simultaneous95": [
+        -0.1252609859889801,
+        -0.03284407655641071
+      ],
+      "auc_delta_tuned_ewma_four_setting95": [
+        -0.13139786647946144,
+        -0.02670719606592937
+      ],
+      "auc_delta_tuned_ewma_six_setting95": [
+        -0.1338830102054785,
+        -0.0242220523399123
+      ],
+      "auc_delta_tuned_ewma_two_setting95": [
+        -0.1292142118291505,
+        -0.028890850716240313
+      ],
+      "position_auc": 0.7520714884673481,
+      "position_auc_ci95": [
+        0.726668015987069,
+        0.7781897787536318
+      ],
+      "position_auc_delta_per_step": 0.03211432643916723,
+      "position_auc_delta_per_step_ci95": [
+        0.021105638315274625,
+        0.04266391633173304
+      ],
+      "position_auc_delta_per_step_simultaneous95": [
+        0.014631379776596981,
+        0.04959727310173748
+      ],
+      "position_auc_delta_per_step_four_setting95": [
+        0.012309493988630085,
+        0.05191915888970437
+      ],
+      "position_auc_delta_per_step_six_setting95": [
+        0.011369241052721676,
+        0.05285941182561278
+      ],
+      "position_auc_delta_per_step_two_setting95": [
+        0.013135678677455128,
+        0.051092974200879326
+      ],
+      "position_auc_delta_tuned_ewma": 0.007270264579714025,
+      "position_auc_delta_tuned_ewma_ci95": [
+        0.0006825390625202765,
+        0.013975804554933956
+      ],
+      "position_auc_delta_tuned_ewma_simultaneous95": [
+        -0.003560231241059572,
+        0.018100760400487623
+      ],
+      "position_auc_delta_tuned_ewma_four_setting95": [
+        -0.004998614301320653,
+        0.019539143460748705
+      ],
+      "position_auc_delta_tuned_ewma_six_setting95": [
+        -0.005581090796237158,
+        0.020121619955665207
+      ],
+      "position_auc_delta_tuned_ewma_two_setting95": [
+        -0.0044868018481794576,
+        0.019027331007607506
+      ],
+      "auc_delta_tuned_ewma_position": -0.06547270069293143,
+      "auc_delta_tuned_ewma_position_ci95": [
+        -0.09828438713548111,
+        -0.032466567706598976
+      ],
+      "auc_delta_tuned_ewma_position_simultaneous95": [
+        -0.11859449445260967,
+        -0.012350906933253185
+      ],
+      "auc_delta_tuned_ewma_position_two_setting95": [
+        -0.12313917029291545,
+        -0.0078062310929474105
+      ],
+      "auc_delta_tuned_ewma_position_four_setting95": [
+        -0.12564952586936584,
+        -0.005295875516497024
+      ],
+      "auc_delta_tuned_ewma_position_six_setting95": [
+        -0.1285064769032664,
+        -0.002438924482596458
+      ],
+      "position_auc_delta_tuned_ewma_position": -0.00023222721764593057,
+      "position_auc_delta_tuned_ewma_position_ci95": [
+        -0.0031978018626103444,
+        0.0027037197222087635
+      ],
+      "position_auc_delta_tuned_ewma_position_simultaneous95": [
+        -0.0049314834318113804,
+        0.004467028996519519
+      ],
+      "position_auc_delta_tuned_ewma_position_two_setting95": [
+        -0.005333514211881444,
+        0.004869059776589583
+      ],
+      "position_auc_delta_tuned_ewma_position_four_setting95": [
+        -0.005555585102329305,
+        0.005091130667037444
+      ],
+      "position_auc_delta_tuned_ewma_position_six_setting95": [
+        -0.00580831649465315,
+        0.005343862059361289
+      ]
+    },
+    "ar1_balanced": {
+      "auc": 0.7364960532528445,
+      "auc_ci95": [
+        0.7089455828048106,
+        0.7653702842713727
+      ],
+      "auc_delta_per_step": -0.0005605450433996406,
+      "auc_delta_per_step_ci95": [
+        -0.014082916605153959,
+        0.012311410138081402
+      ],
+      "auc_delta_per_step_simultaneous95": [
+        -0.02183979589337105,
+        0.020718705806571768
+      ],
+      "auc_delta_per_step_four_setting95": [
+        -0.024665863551228177,
+        0.023544773464428896
+      ],
+      "auc_delta_per_step_six_setting95": [
+        -0.025810286083183424,
+        0.024689195996384142
+      ],
+      "auc_delta_per_step_two_setting95": [
+        -0.023660278418399718,
+        0.022539188331600436
+      ],
+      "auc_delta_tuned_ewma": -0.02141132965550052,
+      "auc_delta_tuned_ewma_ci95": [
+        -0.030511111352977287,
+        -0.012202473278579727
+      ],
+      "auc_delta_tuned_ewma_simultaneous95": [
+        -0.036356069287208914,
+        -0.006466590023792129
+      ],
+      "auc_delta_tuned_ewma_four_setting95": [
+        -0.03834085933578919,
+        -0.004481799975211847
+      ],
+      "auc_delta_tuned_ewma_six_setting95": [
+        -0.03914460458459125,
+        -0.00367805472640979
+      ],
+      "auc_delta_tuned_ewma_two_setting95": [
+        -0.03763462169172954,
+        -0.005188037619271505
+      ],
+      "position_auc": 0.7523487642668835,
+      "position_auc_ci95": [
+        0.7272851176592476,
+        0.7780792788564217
+      ],
+      "position_auc_delta_per_step": 0.03239160223870263,
+      "position_auc_delta_per_step_ci95": [
+        0.022495845866508594,
+        0.04200476556006972
+      ],
+      "position_auc_delta_per_step_simultaneous95": [
+        0.016566734792126465,
+        0.048216469685278804
+      ],
+      "position_auc_delta_per_step_four_setting95": [
+        0.014465056194700409,
+        0.05031814828270485
+      ],
+      "position_auc_delta_per_step_six_setting95": [
+        0.013613976661931464,
+        0.0511692278154738
+      ],
+      "position_auc_delta_per_step_two_setting95": [
+        0.015212885690459161,
+        0.04957031878694611
+      ],
+      "position_auc_delta_tuned_ewma": 0.007547540379249429,
+      "position_auc_delta_tuned_ewma_ci95": [
+        0.0021172791921371613,
+        0.013010953171018177
+      ],
+      "position_auc_delta_tuned_ewma_simultaneous95": [
+        -0.001354001212025108,
+        0.016449081970523964
+      ],
+      "position_auc_delta_tuned_ewma_four_setting95": [
+        -0.0025362025486010565,
+        0.017631283307099913
+      ],
+      "position_auc_delta_tuned_ewma_six_setting95": [
+        -0.0030149376712806687,
+        0.018110018429779526
+      ],
+      "position_auc_delta_tuned_ewma_two_setting95": [
+        -0.002115545921798242,
+        0.0172106266802971
+      ],
+      "auc_delta_tuned_ewma_position": -0.007831499075736548,
+      "auc_delta_tuned_ewma_position_ci95": [
+        -0.011314284425232532,
+        -0.004643484262114215
+      ],
+      "auc_delta_tuned_ewma_position_simultaneous95": [
+        -0.013037862634785997,
+        -0.0026251355166870983
+      ],
+      "auc_delta_tuned_ewma_position_two_setting95": [
+        -0.01348327746376755,
+        -0.0021797206877055457
+      ],
+      "auc_delta_tuned_ewma_position_four_setting95": [
+        -0.013729312525245622,
+        -0.0019336856262274745
+      ],
+      "auc_delta_tuned_ewma_position_six_setting95": [
+        -0.01400931673256173,
+        -0.0016536814189113654
+      ],
+      "position_auc_delta_tuned_ewma_position": 4.504858188947303e-05,
+      "position_auc_delta_tuned_ewma_position_ci95": [
+        -0.0017884576732791063,
+        0.0018464857343539046
+      ],
+      "position_auc_delta_tuned_ewma_position_simultaneous95": [
+        -0.0028639876158000274,
+        0.0029540847795789735
+      ],
+      "position_auc_delta_tuned_ewma_position_two_setting95": [
+        -0.0031128614882830283,
+        0.0032029586520619744
+      ],
+      "position_auc_delta_tuned_ewma_position_four_setting95": [
+        -0.0032503326601715974,
+        0.0033404298239505434
+      ],
+      "position_auc_delta_tuned_ewma_position_six_setting95": [
+        -0.0034067839654539803,
+        0.0034968811292329263
+      ]
+    },
+    "ar1_stationary": {
+      "auc": 0.7277608976581782,
+      "auc_ci95": [
+        0.6993500342316156,
+        0.7575286339595665
+      ],
+      "auc_delta_per_step": -0.009295700638065951,
+      "auc_delta_per_step_ci95": [
+        -0.02432270453714141,
+        0.00527600621745042
+      ],
+      "auc_delta_per_step_simultaneous95": [
+        -0.03329064158530243,
+        0.014699240309170521
+      ],
+      "auc_delta_per_step_four_setting95": [
+        -0.03647737626131513,
+        0.01788597498518323
+      ],
+      "auc_delta_per_step_six_setting95": [
+        -0.037767851723377266,
+        0.019176450447245363
+      ],
+      "auc_delta_per_step_two_setting95": [
+        -0.035343456836718926,
+        0.016752055560587023
+      ],
+      "auc_delta_tuned_ewma": -0.030146485250166832,
+      "auc_delta_tuned_ewma_ci95": [
+        -0.04122051837654496,
+        -0.01905901831193332
+      ],
+      "auc_delta_tuned_ewma_simultaneous95": [
+        -0.048210310607107856,
+        -0.012082659893225805
+      ],
+      "auc_delta_tuned_ewma_four_setting95": [
+        -0.05060934208515913,
+        -0.009683628415174537
+      ],
+      "auc_delta_tuned_ewma_six_setting95": [
+        -0.051580835343899276,
+        -0.008712135156434389
+      ],
+      "auc_delta_tuned_ewma_two_setting95": [
+        -0.049755707041847716,
+        -0.010537263458485949
+      ],
+      "position_auc": 0.7519996550683792,
+      "position_auc_ci95": [
+        0.7267604510419318,
+        0.7779923033321922
+      ],
+      "position_auc_delta_per_step": 0.03204249304019835,
+      "position_auc_delta_per_step_ci95": [
+        0.021477423207589837,
+        0.04224995603432381
+      ],
+      "position_auc_delta_per_step_simultaneous95": [
+        0.01525831976911721,
+        0.04882666631127949
+      ],
+      "position_auc_delta_per_step_four_setting95": [
+        0.013029237101701018,
+        0.05105574897869568
+      ],
+      "position_auc_delta_per_step_six_setting95": [
+        0.01212656500073784,
+        0.05195842107965886
+      ],
+      "position_auc_delta_per_step_two_setting95": [
+        0.013822400133013217,
+        0.05026258594738348
+      ],
+      "position_auc_delta_tuned_ewma": 0.007198431180745146,
+      "position_auc_delta_tuned_ewma_ci95": [
+        0.001149151872671253,
+        0.013303393838254157
+      ],
+      "position_auc_delta_tuned_ewma_simultaneous95": [
+        -0.002796440333978731,
+        0.017193302695469023
+      ],
+      "position_auc_delta_tuned_ewma_four_setting95": [
+        -0.004123845294395212,
+        0.018520707655885503
+      ],
+      "position_auc_delta_tuned_ewma_six_setting95": [
+        -0.004661380955123749,
+        0.019058243316614043
+      ],
+      "position_auc_delta_tuned_ewma_two_setting95": [
+        -0.0036515216082561135,
+        0.018048383969746406
+      ],
+      "auc_delta_tuned_ewma_position": -0.01656665467040286,
+      "auc_delta_tuned_ewma_position_ci95": [
+        -0.021743645701879956,
+        -0.011813780734154468
+      ],
+      "auc_delta_tuned_ewma_position_simultaneous95": [
+        -0.024529100938251995,
+        -0.00860420840255372
+      ],
+      "auc_delta_tuned_ewma_position_two_setting95": [
+        -0.025210304162430284,
+        -0.007923005178375433
+      ],
+      "auc_delta_tuned_ewma_position_four_setting95": [
+        -0.025586582333327702,
+        -0.007546727007478014
+      ],
+      "auc_delta_tuned_ewma_position_six_setting95": [
+        -0.026014811831755826,
+        -0.0071184975090498905
+      ],
+      "position_auc_delta_tuned_ewma_position": -0.00030406061661480965,
+      "position_auc_delta_tuned_ewma_position_ci95": [
+        -0.002707604449496698,
+        0.0019941276950825523
+      ],
+      "position_auc_delta_tuned_ewma_position_simultaneous95": [
+        -0.004138644038190283,
+        0.003530522804960664
+      ],
+      "position_auc_delta_tuned_ewma_position_two_setting95": [
+        -0.00446670032922048,
+        0.003858579095990861
+      ],
+      "position_auc_delta_tuned_ewma_position_four_setting95": [
+        -0.004647909719838288,
+        0.004039788486608669
+      ],
+      "position_auc_delta_tuned_ewma_position_six_setting95": [
+        -0.0048541380170303815,
+        0.004246016783800762
+      ]
+    },
+    "kernel_balanced": {
+      "auc": 0.7359800881582332,
+      "auc_ci95": [
+        0.7084443431198143,
+        0.7648075206549143
+      ],
+      "auc_delta_per_step": -0.001076510138010911,
+      "auc_delta_per_step_ci95": [
+        -0.014582096409517482,
+        0.012147615831324272
+      ],
+      "auc_delta_per_step_simultaneous95": [
+        -0.022668387065058842,
+        0.02051536678903702
+      ],
+      "auc_delta_per_step_four_setting95": [
+        -0.025535974156643118,
+        0.023382953880621296
+      ],
+      "auc_delta_per_step_six_setting95": [
+        -0.026697210077810493,
+        0.02454418980178867
+      ],
+      "auc_delta_per_step_two_setting95": [
+        -0.02451561537706087,
+        0.022362595101039048
+      ],
+      "auc_delta_tuned_ewma": -0.021927294750111792,
+      "auc_delta_tuned_ewma_ci95": [
+        -0.031362420054281324,
+        -0.012442130415184828
+      ],
+      "auc_delta_tuned_ewma_simultaneous95": [
+        -0.037267131366447145,
+        -0.006587458133776437
+      ],
+      "auc_delta_tuned_ewma_four_setting95": [
+        -0.03930439369508294,
+        -0.004550195805140645
+      ],
+      "auc_delta_tuned_ewma_six_setting95": [
+        -0.04012938771315336,
+        -0.003725201787070226
+      ],
+      "auc_delta_tuned_ewma_two_setting95": [
+        -0.03857948510924214,
+        -0.005275104390981448
+      ],
+      "position_auc": 0.7524060657835844,
+      "position_auc_ci95": [
+        0.7272829495911228,
+        0.7780094541296695
+      ],
+      "position_auc_delta_per_step": 0.032448903755403546,
+      "position_auc_delta_per_step_ci95": [
+        0.022562433451161743,
+        0.042172283241652925
+      ],
+      "position_auc_delta_per_step_simultaneous95": [
+        0.01670831986843011,
+        0.04818948764237699
+      ],
+      "position_auc_delta_per_step_four_setting95": [
+        0.014617834853125986,
+        0.05027997265768111
+      ],
+      "position_auc_delta_per_step_six_setting95": [
+        0.013771288186920947,
+        0.05112651932388615
+      ],
+      "position_auc_delta_per_step_two_setting95": [
+        0.015361681394076981,
+        0.04953612611673011
+      ],
+      "position_auc_delta_tuned_ewma": 0.007604841895950343,
+      "position_auc_delta_tuned_ewma_ci95": [
+        0.0022680027481491393,
+        0.01289904659866532
+      ],
+      "position_auc_delta_tuned_ewma_simultaneous95": [
+        -0.0012147582740073166,
+        0.016424442065908002
+      ],
+      "position_auc_delta_tuned_ewma_four_setting95": [
+        -0.002386077084583868,
+        0.017595760876484554
+      ],
+      "position_auc_delta_tuned_ewma_six_setting95": [
+        -0.0028604053035845567,
+        0.018070089095485242
+      ],
+      "position_auc_delta_tuned_ewma_two_setting95": [
+        -0.0019692927310871033,
+        0.01717897652298779
+      ],
+      "auc_delta_tuned_ewma_position": -0.008347464170347818,
+      "auc_delta_tuned_ewma_position_ci95": [
+        -0.012022705063505343,
+        -0.00494459789086518
+      ],
+      "auc_delta_tuned_ewma_position_simultaneous95": [
+        -0.013889838262941762,
+        -0.002805090077753874
+      ],
+      "auc_delta_tuned_ewma_position_two_setting95": [
+        -0.014363999465978309,
+        -0.0023309288747173276
+      ],
+      "auc_delta_tuned_ewma_position_four_setting95": [
+        -0.014625913244211418,
+        -0.0020690150964842186
+      ],
+      "auc_delta_tuned_ewma_position_six_setting95": [
+        -0.0149239884836458,
+        -0.0017709398570498365
+      ],
+      "position_auc_delta_tuned_ewma_position": 0.0001023500985903869,
+      "position_auc_delta_tuned_ewma_position_ci95": [
+        -0.0016741442320951177,
+        0.001822920033479183
+      ],
+      "position_auc_delta_tuned_ewma_position_simultaneous95": [
+        -0.0027601172032802324,
+        0.002964817400461006
+      ],
+      "position_auc_delta_tuned_ewma_position_two_setting95": [
+        -0.0030050070134649,
+        0.0032097072106456737
+      ],
+      "position_auc_delta_tuned_ewma_position_four_setting95": [
+        -0.0031402774974806738,
+        0.0033449776946614476
+      ],
+      "position_auc_delta_tuned_ewma_position_six_setting95": [
+        -0.0032942242741008793,
+        0.003498924471281653
+      ]
+    },
+    "kernel_stationary": {
+      "auc": 0.7201104342578832,
+      "auc_ci95": [
+        0.690651454162354,
+        0.7513863396340216
+      ],
+      "auc_delta_per_step": -0.01694616403836091,
+      "auc_delta_per_step_ci95": [
+        -0.03346007297822052,
+        -0.0010734366959864212
+      ],
+      "auc_delta_per_step_simultaneous95": [
+        -0.04314671599412634,
+        0.009254387917404516
+      ],
+      "auc_delta_per_step_four_setting95": [
+        -0.046626374795192334,
+        0.012734046718470511
+      ],
+      "auc_delta_per_step_six_setting95": [
+        -0.04803547054857419,
+        0.014143142471852367
+      ],
+      "auc_delta_per_step_two_setting95": [
+        -0.04538822568438128,
+        0.011495897607659459
+      ],
+      "auc_delta_tuned_ewma": -0.03779694865046179,
+      "auc_delta_tuned_ewma_ci95": [
+        -0.05047036133790583,
+        -0.02529944305986582
+      ],
+      "auc_delta_tuned_ewma_simultaneous95": [
+        -0.058407056105947874,
+        -0.01718684119497571
+      ],
+      "auc_delta_tuned_ewma_four_setting95": [
+        -0.061144255761874086,
+        -0.014449641539049495
+      ],
+      "auc_delta_tuned_ewma_six_setting95": [
+        -0.06225269099412799,
+        -0.013341206306795597
+      ],
+      "auc_delta_tuned_ewma_two_setting95": [
+        -0.06017029207352076,
+        -0.015423605227402826
+      ],
+      "position_auc": 0.7520717267221585,
+      "position_auc_ci95": [
+        0.7266679622132203,
+        0.7781921159133119
+      ],
+      "position_auc_delta_per_step": 0.032114564693977665,
+      "position_auc_delta_per_step_ci95": [
+        0.021116748491982713,
+        0.04266642277651235
+      ],
+      "position_auc_delta_per_step_simultaneous95": [
+        0.014631564969023667,
+        0.049597564418931664
+      ],
+      "position_auc_delta_per_step_four_setting95": [
+        0.012309672133915515,
+        0.05191945725403982
+      ],
+      "position_auc_delta_per_step_six_setting95": [
+        0.011369416344251211,
+        0.05285971304370412
+      ],
+      "position_auc_delta_per_step_two_setting95": [
+        0.013135859330288619,
+        0.051093270057666715
+      ],
+      "position_auc_delta_tuned_ewma": 0.0072705028345244616,
+      "position_auc_delta_tuned_ewma_ci95": [
+        0.0006828239388461249,
+        0.01397532415590556
+      ],
+      "position_auc_delta_tuned_ewma_simultaneous95": [
+        -0.003560232484146334,
+        0.018101238153195257
+      ],
+      "position_auc_delta_tuned_ewma_four_setting95": [
+        -0.004998647351789459,
+        0.019539653020838384
+      ],
+      "position_auc_delta_tuned_ewma_six_setting95": [
+        -0.005581136727177737,
+        0.020122142396226658
+      ],
+      "position_auc_delta_tuned_ewma_two_setting95": [
+        -0.004486823580790954,
+        0.019027829249839878
+      ],
+      "auc_delta_tuned_ewma_position": -0.02421711807069782,
+      "auc_delta_tuned_ewma_position_ci95": [
+        -0.031125765219725245,
+        -0.01794962451696916
+      ],
+      "auc_delta_tuned_ewma_position_simultaneous95": [
+        -0.03484380157876587,
+        -0.01359043456262977
+      ],
+      "auc_delta_tuned_ewma_position_two_setting95": [
+        -0.03575293563436981,
+        -0.012681300507025824
+      ],
+      "auc_delta_tuned_ewma_position_four_setting95": [
+        -0.036255116609740054,
+        -0.012179119531655583
+      ],
+      "auc_delta_tuned_ewma_position_six_setting95": [
+        -0.036826631844572986,
+        -0.01160760429682265
+      ],
+      "position_auc_delta_tuned_ewma_position": -0.0002319889628354943,
+      "position_auc_delta_tuned_ewma_position_ci95": [
+        -0.0032004627815188868,
+        0.0026998709416722693
+      ],
+      "position_auc_delta_tuned_ewma_position_simultaneous95": [
+        -0.004931844025723895,
+        0.004467866100052906
+      ],
+      "position_auc_delta_tuned_ewma_position_two_setting95": [
+        -0.0053339260385014894,
+        0.004869948112830501
+      ],
+      "position_auc_delta_tuned_ewma_position_four_setting95": [
+        -0.005556025228506362,
+        0.005092047302835374
+      ],
+      "position_auc_delta_tuned_ewma_position_six_setting95": [
+        -0.0058087888276018,
+        0.0053448109019308115
+      ]
+    },
+    "lag_logistic": {
+      "auc": 0.7558689996156469,
+      "auc_ci95": [
+        0.7337143414104346,
+        0.7790396572579381
+      ],
+      "auc_delta_per_step": 0.01881240131940276,
+      "auc_delta_per_step_ci95": [
+        0.01351229060896048,
+        0.024220321163695914
+      ],
+      "auc_delta_per_step_simultaneous95": [
+        0.010391214926002748,
+        0.027233587712802772
+      ],
+      "auc_delta_per_step_four_setting95": [
+        0.009272808893996867,
+        0.028351993744808655
+      ],
+      "auc_delta_per_step_six_setting95": [
+        0.008819907825141107,
+        0.028804894813664415
+      ],
+      "auc_delta_per_step_two_setting95": [
+        0.009670765565389355,
+        0.027954037073416167
+      ],
+      "auc_delta_tuned_ewma": -0.0020383832926981205,
+      "auc_delta_tuned_ewma_ci95": [
+        -0.0029757248010871514,
+        -0.001208924766627307
+      ],
+      "auc_delta_tuned_ewma_simultaneous95": [
+        -0.0034584717815721987,
+        -0.000618294803824042
+      ],
+      "auc_delta_tuned_ewma_four_setting95": [
+        -0.003647071755227175,
+        -0.00042969483016906565
+      ],
+      "auc_delta_tuned_ewma_six_setting95": [
+        -0.0037234457439308216,
+        -0.00035332084146541933
+      ],
+      "auc_delta_tuned_ewma_two_setting95": [
+        -0.0035799631957303766,
+        -0.0004968033896658643
+      ],
+      "position_auc": 0.7455898120901543,
+      "position_auc_ci95": [
+        0.7217473762559067,
+        0.770543491720936
+      ],
+      "position_auc_delta_per_step": 0.02563265006197346,
+      "position_auc_delta_per_step_ci95": [
+        0.01971152214526772,
+        0.03115814971244373
+      ],
+      "position_auc_delta_per_step_simultaneous95": [
+        0.016559498179547417,
+        0.034705801944399504
+      ],
+      "position_auc_delta_per_step_four_setting95": [
+        0.015354505519301379,
+        0.035910794604645545
+      ],
+      "position_auc_delta_per_step_six_setting95": [
+        0.014866540998214188,
+        0.03639875912573273
+      ],
+      "position_auc_delta_per_step_two_setting95": [
+        0.01578327186569155,
+        0.035482028258255374
+      ],
+      "position_auc_delta_tuned_ewma": 0.0007885882025202573,
+      "position_auc_delta_tuned_ewma_ci95": [
+        -0.00021511968828459848,
+        0.0017573290860981357
+      ],
+      "position_auc_delta_tuned_ewma_simultaneous95": [
+        -0.0007853017704617796,
+        0.0023624781755022944
+      ],
+      "position_auc_delta_tuned_ewma_four_setting95": [
+        -0.0009943279049356888,
+        0.002571504309976203
+      ],
+      "position_auc_delta_tuned_ewma_six_setting95": [
+        -0.0010789735139657404,
+        0.002656149919006255
+      ],
+      "position_auc_delta_tuned_ewma_two_setting95": [
+        -0.0009199512095953706,
+        0.002497127614635885
+      ],
+      "auc_delta_tuned_ewma_position": 0.011541447287065854,
+      "auc_delta_tuned_ewma_position_ci95": [
+        0.0041327863757101655,
+        0.019081002109242132
+      ],
+      "auc_delta_tuned_ewma_position_simultaneous95": [
+        -0.0006436435238250989,
+        0.023726538097956808
+      ],
+      "auc_delta_tuned_ewma_position_two_setting95": [
+        -0.0016861024451242084,
+        0.024768997019255917
+      ],
+      "auc_delta_tuned_ewma_position_four_setting95": [
+        -0.0022619284574207418,
+        0.02534482303155245
+      ],
+      "auc_delta_tuned_ewma_position_six_setting95": [
+        -0.0029172566255138005,
+        0.026000151199645508
+      ],
+      "position_auc_delta_tuned_ewma_position": -0.0067139035948396986,
+      "position_auc_delta_tuned_ewma_position_ci95": [
+        -0.0110347549027222,
+        -0.002474963769562608
+      ],
+      "position_auc_delta_tuned_ewma_position_simultaneous95": [
+        -0.013639434217386222,
+        0.00021162702770682537
+      ],
+      "position_auc_delta_tuned_ewma_position_two_setting95": [
+        -0.014231927231533562,
+        0.0008041200418541635
+      ],
+      "position_auc_delta_tuned_ewma_position_four_setting95": [
+        -0.01455920429030231,
+        0.001131397100622912
+      ],
+      "position_auc_delta_tuned_ewma_position_six_setting95": [
+        -0.014931667275304383,
+        0.0015038600856249855
+      ]
+    },
+    "lag_logistic_position": {
+      "auc": 0.7725164270233221,
+      "auc_ci95": [
+        0.7525497787064458,
+        0.7935246161493182
+      ],
+      "auc_delta_per_step": 0.03545982872707798,
+      "auc_delta_per_step_ci95": [
+        0.026731528359145627,
+        0.04503783190156012
+      ],
+      "auc_delta_per_step_simultaneous95": [
+        0.021087813648300924,
+        0.049831843805855036
+      ],
+      "auc_delta_per_step_four_setting95": [
+        0.01917908634964128,
+        0.05174057110451468
+      ],
+      "auc_delta_per_step_six_setting95": [
+        0.018406142884586207,
+        0.05251351456956975
+      ],
+      "auc_delta_per_step_two_setting95": [
+        0.019858258976248298,
+        0.051061398477907666
+      ],
+      "auc_delta_tuned_ewma": 0.014609044114977099,
+      "auc_delta_tuned_ewma_ci95": [
+        0.006226057793814588,
+        0.023532207172078965
+      ],
+      "auc_delta_tuned_ewma_simultaneous95": [
+        0.0009242668115640503,
+        0.028293821418390146
+      ],
+      "auc_delta_tuned_ewma_four_setting95": [
+        -0.0008931893956503536,
+        0.030111277625604553
+      ],
+      "auc_delta_tuned_ewma_six_setting95": [
+        -0.0016291724244343157,
+        0.030847260654388513
+      ],
+      "auc_delta_tuned_ewma_two_setting95": [
+        -0.0002464932925119751,
+        0.02946458152246617
+      ],
+      "position_auc": 0.7498892548900209,
+      "position_auc_ci95": [
+        0.7252780490188592,
+        0.7755010355349864
+      ],
+      "position_auc_delta_per_step": 0.029932092861840065,
+      "position_auc_delta_per_step_ci95": [
+        0.02219210114850337,
+        0.03744014615205887
+      ],
+      "position_auc_delta_per_step_simultaneous95": [
+        0.018031832001444294,
+        0.041832353722235836
+      ],
+      "position_auc_delta_per_step_four_setting95": [
+        0.01645137493673176,
+        0.04341281078694837
+      ],
+      "position_auc_delta_per_step_six_setting95": [
+        0.015811365250262915,
+        0.044052820473417215
+      ],
+      "position_auc_delta_per_step_two_setting95": [
+        0.0170137408528237,
+        0.04285044487085643
+      ],
+      "position_auc_delta_tuned_ewma": 0.005088031002386861,
+      "position_auc_delta_tuned_ewma_ci95": [
+        0.002399852005519898,
+        0.007852521989384454
+      ],
+      "position_auc_delta_tuned_ewma_simultaneous95": [
+        0.0006218215114454882,
+        0.009554240493328234
+      ],
+      "position_auc_delta_tuned_ewma_four_setting95": [
+        2.8670451544292146e-05,
+        0.01014739155322943
+      ],
+      "position_auc_delta_tuned_ewma_six_setting95": [
+        -0.0002115274205472693,
+        0.010387589425320993
+      ],
+      "position_auc_delta_tuned_ewma_two_setting95": [
+        0.00023972834525740928,
+        0.009936333659516313
+      ],
+      "auc_delta_tuned_ewma_position": 0.028188874694741073,
+      "auc_delta_tuned_ewma_position_ci95": [
+        0.015110366301054992,
+        0.04176252372916608
+      ],
+      "auc_delta_tuned_ewma_position_simultaneous95": [
+        0.006879388233805225,
+        0.04949836115567692
+      ],
+      "auc_delta_tuned_ewma_position_two_setting95": [
+        0.005056318991707314,
+        0.05132143039777483
+      ],
+      "auc_delta_tuned_ewma_position_four_setting95": [
+        0.004049305026581972,
+        0.05232844436290017
+      ],
+      "auc_delta_tuned_ewma_position_six_setting95": [
+        0.002903256388769003,
+        0.05347449300071314
+      ],
+      "position_auc_delta_tuned_ewma_position": -0.0024144607949730945,
+      "position_auc_delta_tuned_ewma_position_ci95": [
+        -0.004743143474197739,
+        -9.125847454071209e-06
+      ],
+      "position_auc_delta_tuned_ewma_position_simultaneous95": [
+        -0.0062471651062573595,
+        0.00141824351631117
+      ],
+      "position_auc_delta_tuned_ewma_position_two_setting95": [
+        -0.006575060635638949,
+        0.0017461390456927602
+      ],
+      "position_auc_delta_tuned_ewma_position_four_setting95": [
+        -0.006756181225885677,
+        0.0019272596359394883
+      ],
+      "position_auc_delta_tuned_ewma_position_six_setting95": [
+        -0.006962308462369739,
+        0.00213338687242355
+      ]
+    },
+    "per_step_position": {
+      "auc": 0.7496360625381794,
+      "auc_ci95": [
+        0.7316236793185029,
+        0.7682918331975963
+      ],
+      "auc_delta_per_step": 0.012579464241935234,
+      "auc_delta_per_step_ci95": [
+        0.0029898109106256455,
+        0.022797008312304922
+      ],
+      "auc_delta_per_step_simultaneous95": [
+        -0.003191294584276784,
+        0.028350223068147253
+      ],
+      "auc_delta_per_step_four_setting95": [
+        -0.00528578709121965,
+        0.03044471557509012
+      ],
+      "auc_delta_per_step_six_setting95": [
+        -0.006133956600287368,
+        0.03129288508415784
+      ],
+      "auc_delta_per_step_two_setting95": [
+        -0.004540514585111503,
+        0.029699443068981972
+      ],
+      "auc_delta_tuned_ewma": -0.008271320370165647,
+      "auc_delta_tuned_ewma_ci95": [
+        -0.02025869320637663,
+        0.003441728573290935
+      ],
+      "auc_delta_tuned_ewma_simultaneous95": [
+        -0.02715163437710901,
+        0.010608993636777718
+      ],
+      "auc_delta_tuned_ewma_four_setting95": [
+        -0.02965910257518617,
+        0.013116461834854876
+      ],
+      "auc_delta_tuned_ewma_six_setting95": [
+        -0.03067450753057092,
+        0.014131866790239627
+      ],
+      "auc_delta_tuned_ewma_two_setting95": [
+        -0.028766883050994566,
+        0.012224242310663273
+      ],
+      "position_auc": 0.7199571620281808,
+      "position_auc_ci95": [
+        0.6972691582333703,
+        0.7426028403230726
+      ],
+      "position_auc_delta_per_step": 0.0,
+      "position_auc_delta_per_step_ci95": [
+        0.0,
+        0.0
+      ],
+      "position_auc_delta_per_step_simultaneous95": [
+        0.0,
+        0.0
+      ],
+      "position_auc_delta_per_step_four_setting95": [
+        0.0,
+        0.0
+      ],
+      "position_auc_delta_per_step_six_setting95": [
+        0.0,
+        0.0
+      ],
+      "position_auc_delta_per_step_two_setting95": [
+        0.0,
+        0.0
+      ],
+      "position_auc_delta_tuned_ewma": -0.024844061859453204,
+      "position_auc_delta_tuned_ewma_ci95": [
+        -0.030134877250893838,
+        -0.01938941788812819
+      ],
+      "position_auc_delta_tuned_ewma_simultaneous95": [
+        -0.0333485428964919,
+        -0.016339580822414504
+      ],
+      "position_auc_delta_tuned_ewma_four_setting95": [
+        -0.034478011174068346,
+        -0.015210112544838058
+      ],
+      "position_auc_delta_tuned_ewma_six_setting95": [
+        -0.03493539192445253,
+        -0.014752731794453874
+      ],
+      "position_auc_delta_tuned_ewma_two_setting95": [
+        -0.0340761182806783,
+        -0.015612005438228108
+      ],
+      "auc_delta_tuned_ewma_position": 0.005308510209598327,
+      "auc_delta_tuned_ewma_position_ci95": [
+        -0.01185507427062638,
+        0.022773171763437475
+      ],
+      "auc_delta_tuned_ewma_position_simultaneous95": [
+        -0.022869174108329296,
+        0.03348619452752595
+      ],
+      "auc_delta_tuned_ewma_position_two_setting95": [
+        -0.025279831431664082,
+        0.035896851850860736
+      ],
+      "auc_delta_tuned_ewma_position_four_setting95": [
+        -0.026611413103754755,
+        0.03722843352295141
+      ],
+      "auc_delta_tuned_ewma_position_six_setting95": [
+        -0.028126841304640014,
+        0.03874386172383667
+      ],
+      "position_auc_delta_tuned_ewma_position": -0.03234655365681316,
+      "position_auc_delta_tuned_ewma_position_ci95": [
+        -0.04133084986843,
+        -0.023381442078518267
+      ],
+      "position_auc_delta_tuned_ewma_position_simultaneous95": [
+        -0.046722513351432404,
+        -0.017970593962193915
+      ],
+      "position_auc_delta_tuned_ewma_position_two_setting95": [
+        -0.04795240549327,
+        -0.01674070182035632
+      ],
+      "position_auc_delta_tuned_ewma_position_four_setting95": [
+        -0.04863176452902618,
+        -0.016061342784600145
+      ],
+      "position_auc_delta_tuned_ewma_position_six_setting95": [
+        -0.0494049201400483,
+        -0.015288187173578022
+      ]
+    },
+    "cusum": {
+      "auc": 0.7472300436019775,
+      "auc_ci95": [
+        0.723753400334625,
+        0.7706970923106091
+      ],
+      "auc_delta_per_step": 0.010173445305733386,
+      "auc_delta_per_step_ci95": [
+        0.0010724028066778247,
+        0.019506633242603957
+      ],
+      "auc_delta_per_step_simultaneous95": [
+        -0.00450236011913306,
+        0.024849250730599834
+      ],
+      "auc_delta_per_step_four_setting95": [
+        -0.006451433390397918,
+        0.02679832400186469
+      ],
+      "auc_delta_per_step_six_setting95": [
+        -0.007240715048912261,
+        0.027587605660379034
+      ],
+      "auc_delta_per_step_two_setting95": [
+        -0.005757904663678252,
+        0.026104795275145025
+      ],
+      "auc_delta_tuned_ewma": -0.010677339306367495,
+      "auc_delta_tuned_ewma_ci95": [
+        -0.018601817086450947,
+        -0.0028586615780282704
+      ],
+      "auc_delta_tuned_ewma_simultaneous95": [
+        -0.02335752893616231,
+        0.0020028503234273184
+      ],
+      "auc_delta_tuned_ewma_four_setting95": [
+        -0.025041567254095225,
+        0.0036868886413602368
+      ],
+      "auc_delta_tuned_ewma_six_setting95": [
+        -0.02572352240487169,
+        0.004368843792136699
+      ],
+      "auc_delta_tuned_ewma_two_setting95": [
+        -0.024442344552926473,
+        0.0030876659401914853
+      ],
+      "position_auc": 0.7165071024769868,
+      "position_auc_ci95": [
+        0.6907579706437882,
+        0.7415292382192613
+      ],
+      "position_auc_delta_per_step": -0.00345005955119404,
+      "position_auc_delta_per_step_ci95": [
+        -0.012888232106454072,
+        0.005708366230620946
+      ],
+      "position_auc_delta_per_step_simultaneous95": [
+        -0.018475648954437866,
+        0.011575529852049788
+      ],
+      "position_auc_delta_per_step_four_setting95": [
+        -0.020471176548531027,
+        0.013571057446142946
+      ],
+      "position_auc_delta_per_step_six_setting95": [
+        -0.021279269990833922,
+        0.014379150888445841
+      ],
+      "position_auc_delta_per_step_two_setting95": [
+        -0.019761118218826847,
+        0.012860999116438766
+      ],
+      "position_auc_delta_tuned_ewma": -0.028294121410647244,
+      "position_auc_delta_tuned_ewma_ci95": [
+        -0.03795430255899584,
+        -0.01938047802037214
+      ],
+      "position_auc_delta_tuned_ewma_simultaneous95": [
+        -0.04313964315831511,
+        -0.013448599662979377
+      ],
+      "position_auc_delta_tuned_ewma_four_setting95": [
+        -0.04511125621795227,
+        -0.011476986603342215
+      ],
+      "position_auc_delta_tuned_ewma_six_setting95": [
+        -0.04590966541508271,
+        -0.010678577406211785
+      ],
+      "position_auc_delta_tuned_ewma_two_setting95": [
+        -0.04440970727415774,
+        -0.01217853554713675
+      ],
+      "auc_delta_tuned_ewma_position": 0.002902491273396479,
+      "auc_delta_tuned_ewma_position_ci95": [
+        -0.007978575669415774,
+        0.013523515462818611
+      ],
+      "auc_delta_tuned_ewma_position_simultaneous95": [
+        -0.014293588197171577,
+        0.020098570743964535
+      ],
+      "auc_delta_tuned_ewma_position_two_setting95": [
+        -0.015764747233544114,
+        0.021569729780337072
+      ],
+      "auc_delta_tuned_ewma_position_four_setting95": [
+        -0.016577375553049223,
+        0.02238235809984218
+      ],
+      "auc_delta_tuned_ewma_position_six_setting95": [
+        -0.01750220044214712,
+        0.02330718298894008
+      ],
+      "position_auc_delta_tuned_ewma_position": -0.0357966132080072,
+      "position_auc_delta_tuned_ewma_position_ci95": [
+        -0.04751141413681071,
+        -0.02495760819402065
+      ],
+      "position_auc_delta_tuned_ewma_position_simultaneous95": [
+        -0.05368810645043917,
+        -0.017905119965575228
+      ],
+      "position_auc_delta_tuned_ewma_position_two_setting95": [
+        -0.0552187595276625,
+        -0.0163744668883519
+      ],
+      "position_auc_delta_tuned_ewma_position_four_setting95": [
+        -0.05606425074046592,
+        -0.015528975675548479
+      ],
+      "position_auc_delta_tuned_ewma_position_six_setting95": [
+        -0.05702647578030992,
+        -0.014566750635704482
+      ]
+    },
+    "signed_ar1_two_tap": {
+      "auc": 0.7551181410496006,
+      "auc_ci95": [
+        0.73332437204698,
+        0.77730662457888
+      ],
+      "auc_delta_per_step": 0.018061542753356474,
+      "auc_delta_per_step_ci95": [
+        0.01389958363411498,
+        0.02229669789193529
+      ],
+      "auc_delta_per_step_simultaneous95": [
+        0.011374570593548003,
+        0.024748514913164946
+      ],
+      "auc_delta_per_step_four_setting95": [
+        0.010486483137694212,
+        0.025636602369018737
+      ],
+      "auc_delta_per_step_six_setting95": [
+        0.01012685010060106,
+        0.025996235406111887
+      ],
+      "auc_delta_per_step_two_setting95": [
+        0.010802486733636136,
+        0.02532059877307681
+      ],
+      "auc_delta_tuned_ewma": -0.0027892418587444068,
+      "auc_delta_tuned_ewma_ci95": [
+        -0.004702618106837151,
+        -0.0009411583350551129
+      ],
+      "auc_delta_tuned_ewma_simultaneous95": [
+        -0.005795073071488358,
+        0.00021658935399954506
+      ],
+      "auc_delta_tuned_ewma_four_setting95": [
+        -0.006194273326948694,
+        0.0006157896094598808
+      ],
+      "auc_delta_tuned_ewma_six_setting95": [
+        -0.006355930379228012,
+        0.0007774466617391984
+      ],
+      "auc_delta_tuned_ewma_two_setting95": [
+        -0.00605222795135545,
+        0.00047374423386663603
+      ],
+      "position_auc": 0.7410727434179145,
+      "position_auc_ci95": [
+        0.7177259146329703,
+        0.7657433174239775
+      ],
+      "position_auc_delta_per_step": 0.021115581389733684,
+      "position_auc_delta_per_step_ci95": [
+        0.016020747721234668,
+        0.02581246854462353
+      ],
+      "position_auc_delta_per_step_simultaneous95": [
+        0.013215907712328959,
+        0.02901525506713841
+      ],
+      "position_auc_delta_per_step_four_setting95": [
+        0.01216676305753164,
+        0.03006439972193573
+      ],
+      "position_auc_delta_per_step_six_setting95": [
+        0.011741909541058908,
+        0.03048925323840846
+      ],
+      "position_auc_delta_per_step_two_setting95": [
+        0.012540074808974488,
+        0.02969108797049288
+      ],
+      "position_auc_delta_tuned_ewma": -0.0037284804697195195,
+      "position_auc_delta_tuned_ewma_ci95": [
+        -0.005773630753545386,
+        -0.0016692382179251287
+      ],
+      "position_auc_delta_tuned_ewma_simultaneous95": [
+        -0.006974432364926108,
+        -0.0004825285745129319
+      ],
+      "position_auc_delta_tuned_ewma_four_setting95": [
+        -0.00740552271367378,
+        -5.143822576525892e-05
+      ],
+      "position_auc_delta_tuned_ewma_six_setting95": [
+        -0.007580093731831698,
+        0.00012313279239265906
+      ],
+      "position_auc_delta_tuned_ewma_two_setting95": [
+        -0.00725213005005468,
+        -0.00020483088938435916
+      ],
+      "auc_delta_tuned_ewma_position": 0.010790588721019567,
+      "auc_delta_tuned_ewma_position_ci95": [
+        0.002307288215782319,
+        0.019610248758541778
+      ],
+      "auc_delta_tuned_ewma_position_simultaneous95": [
+        -0.0034121769957469305,
+        0.024993354437786067
+      ],
+      "auc_delta_tuned_ewma_position_two_setting95": [
+        -0.00462725204593294,
+        0.026208429487972074
+      ],
+      "auc_delta_tuned_ewma_position_four_setting95": [
+        -0.005298426522446307,
+        0.02687960396448544
+      ],
+      "auc_delta_tuned_ewma_position_six_setting95": [
+        -0.006062267562572533,
+        0.027643445004611668
+      ],
+      "position_auc_delta_tuned_ewma_position": -0.011230972267079475,
+      "position_auc_delta_tuned_ewma_position_ci95": [
+        -0.01678249816235448,
+        -0.005782905792796384
+      ],
+      "position_auc_delta_tuned_ewma_position_simultaneous95": [
+        -0.020125936155496606,
+        -0.002336008378662345
+      ],
+      "position_auc_delta_tuned_ewma_position_two_setting95": [
+        -0.020886918129617474,
+        -0.0015750264045414752
+      ],
+      "position_auc_delta_tuned_ewma_position_four_setting95": [
+        -0.021307263916520512,
+        -0.0011546806176384386
+      ],
+      "position_auc_delta_tuned_ewma_position_six_setting95": [
+        -0.02178564528279152,
+        -0.0006762992513674321
+      ]
+    },
+    "tuned_ewma_position": {
+      "auc": 0.744327552328581,
+      "auc_ci95": [
+        0.7179834702147402,
+        0.7704401908609066
+      ],
+      "auc_delta_per_step": 0.007270954032336907,
+      "auc_delta_per_step_ci95": [
+        -0.004155309569517646,
+        0.0183657949099386
+      ],
+      "auc_delta_per_step_simultaneous95": [
+        -0.011151682331663759,
+        0.025693590396337573
+      ],
+      "auc_delta_per_step_four_setting95": [
+        -0.013598366999645617,
+        0.02814027506431943
+      ],
+      "auc_delta_per_step_six_setting95": [
+        -0.014589157526136765,
+        0.02913106559081058
+      ],
+      "auc_delta_per_step_two_setting95": [
+        -0.012727775766629111,
+        0.027269683831302925
+      ],
+      "auc_delta_tuned_ewma": -0.013579830579763974,
+      "auc_delta_tuned_ewma_ci95": [
+        -0.020980617176214175,
+        -0.0064460318758177565
+      ],
+      "auc_delta_tuned_ewma_simultaneous95": [
+        -0.025518728733029156,
+        -0.0016409324264987923
+      ],
+      "auc_delta_tuned_ewma_four_setting95": [
+        -0.027104317162775886,
+        -5.53439967520622e-05
+      ],
+      "auc_delta_tuned_ewma_six_setting95": [
+        -0.027746404807197537,
+        0.0005867436476695888
+      ],
+      "auc_delta_tuned_ewma_two_setting95": [
+        -0.02654012537943156,
+        -0.0006195357800963894
+      ],
+      "position_auc": 0.752303715684994,
+      "position_auc_ci95": [
+        0.7272006880319847,
+        0.7784006560854445
+      ],
+      "position_auc_delta_per_step": 0.03234655365681316,
+      "position_auc_delta_per_step_ci95": [
+        0.023381442078518267,
+        0.041330849868429984
+      ],
+      "position_auc_delta_per_step_simultaneous95": [
+        0.017970593962193915,
+        0.046722513351432404
+      ],
+      "position_auc_delta_per_step_four_setting95": [
+        0.016061342784600145,
+        0.04863176452902618
+      ],
+      "position_auc_delta_per_step_six_setting95": [
+        0.015288187173578022,
+        0.0494049201400483
+      ],
+      "position_auc_delta_per_step_two_setting95": [
+        0.01674070182035632,
+        0.04795240549327
+      ],
+      "position_auc_delta_tuned_ewma": 0.007502491797359956,
+      "position_auc_delta_tuned_ewma_ci95": [
+        0.003030314499583306,
+        0.011932469127772277
+      ],
+      "position_auc_delta_tuned_ewma_simultaneous95": [
+        0.00023210214194046598,
+        0.014772881452779446
+      ],
+      "position_auc_delta_tuned_ewma_four_setting95": [
+        -0.0007334681786532061,
+        0.015738451773373116
+      ],
+      "position_auc_delta_tuned_ewma_six_setting95": [
+        -0.001124478078222465,
+        0.016129461672942377
+      ],
+      "position_auc_delta_tuned_ewma_two_setting95": [
+        -0.00038989425309983103,
+        0.015394877847819743
+      ],
+      "auc_delta_tuned_ewma_position": 0.0,
+      "auc_delta_tuned_ewma_position_ci95": [
+        0.0,
+        0.0
+      ],
+      "auc_delta_tuned_ewma_position_simultaneous95": [
+        0.0,
+        0.0
+      ],
+      "auc_delta_tuned_ewma_position_two_setting95": [
+        0.0,
+        0.0
+      ],
+      "auc_delta_tuned_ewma_position_four_setting95": [
+        0.0,
+        0.0
+      ],
+      "auc_delta_tuned_ewma_position_six_setting95": [
+        0.0,
+        0.0
+      ],
+      "position_auc_delta_tuned_ewma_position": 0.0,
+      "position_auc_delta_tuned_ewma_position_ci95": [
+        0.0,
+        0.0
+      ],
+      "position_auc_delta_tuned_ewma_position_simultaneous95": [
+        0.0,
+        0.0
+      ],
+      "position_auc_delta_tuned_ewma_position_two_setting95": [
+        0.0,
+        0.0
+      ],
+      "position_auc_delta_tuned_ewma_position_four_setting95": [
+        0.0,
+        0.0
+      ],
+      "position_auc_delta_tuned_ewma_position_six_setting95": [
+        0.0,
+        0.0
+      ]
+    },
+    "tuned_fixed_gain": {
+      "auc": 0.7726539348214607,
+      "auc_ci95": [
+        0.7508629110694601,
+        0.7952859449397577
+      ],
+      "auc_delta_per_step": 0.03559733652521657,
+      "auc_delta_per_step_ci95": [
+        0.025213252110509263,
+        0.04716519314131887
+      ],
+      "auc_delta_per_step_simultaneous95": [
+        0.018177074794603985,
+        0.05301759825582916
+      ],
+      "auc_delta_per_step_four_setting95": [
+        0.015863514105113986,
+        0.05533115894531916
+      ],
+      "auc_delta_per_step_six_setting95": [
+        0.014926632436786949,
+        0.056268040613646195
+      ],
+      "auc_delta_per_step_two_setting95": [
+        0.01668673651692686,
+        0.05450793653350629
+      ],
+      "auc_delta_tuned_ewma": 0.01474655191311569,
+      "auc_delta_tuned_ewma_ci95": [
+        0.00609053306113273,
+        0.02407791571726738
+      ],
+      "auc_delta_tuned_ewma_simultaneous95": [
+        0.0002549227512630269,
+        0.029238181074968353
+      ],
+      "auc_delta_tuned_ewma_four_setting95": [
+        -0.001669690327116377,
+        0.03116279415334776
+      ],
+      "auc_delta_tuned_ewma_six_setting95": [
+        -0.0024490667748349876,
+        0.03194217060106637
+      ],
+      "auc_delta_tuned_ewma_two_setting95": [
+        -0.0009848651451414211,
+        0.030477968971372803
+      ],
+      "position_auc": 0.7525738032991377,
+      "position_auc_ci95": [
+        0.7275632603836543,
+        0.7782862409481353
+      ],
+      "position_auc_delta_per_step": 0.03261664127095687,
+      "position_auc_delta_per_step_ci95": [
+        0.022732411364188913,
+        0.04223738992690396
+      ],
+      "position_auc_delta_per_step_simultaneous95": [
+        0.01689710596727096,
+        0.04833617657464278
+      ],
+      "position_auc_delta_per_step_four_setting95": [
+        0.014809416384987107,
+        0.050423866156926636
+      ],
+      "position_auc_delta_per_step_six_setting95": [
+        0.01396400173574779,
+        0.051269280806165954
+      ],
+      "position_auc_delta_per_step_two_setting95": [
+        0.015552268241370949,
+        0.049681014300542795
+      ],
+      "position_auc_delta_tuned_ewma": 0.007772579411503666,
+      "position_auc_delta_tuned_ewma_ci95": [
+        0.002451996234246065,
+        0.013165130602932274
+      ],
+      "position_auc_delta_tuned_ewma_simultaneous95": [
+        -0.0010049811073946733,
+        0.016550139930402004
+      ],
+      "position_auc_delta_tuned_ewma_four_setting95": [
+        -0.0021707166904861974,
+        0.01771587551349353
+      ],
+      "position_auc_delta_tuned_ewma_six_setting95": [
+        -0.0026427839688058907,
+        0.018187942791813225
+      ],
+      "position_auc_delta_tuned_ewma_two_setting95": [
+        -0.0017559189881357837,
+        0.017301077811143116
+      ],
+      "auc_delta_tuned_ewma_position": 0.028326382492879665,
+      "auc_delta_tuned_ewma_position_ci95": [
+        0.016702144183064153,
+        0.040492517220657775
+      ],
+      "auc_delta_tuned_ewma_position_simultaneous95": [
+        0.009230029423863233,
+        0.04742273556189609
+      ],
+      "auc_delta_tuned_ewma_position_two_setting95": [
+        0.007596298175567492,
+        0.04905646681019184
+      ],
+      "auc_delta_tuned_ewma_position_four_setting95": [
+        0.00669386937895072,
+        0.049958895606808607
+      ],
+      "auc_delta_tuned_ewma_position_six_setting95": [
+        0.005666845594869317,
+        0.05098591939089001
+      ],
+      "position_auc_delta_tuned_ewma_position": 0.0002700876141437103,
+      "position_auc_delta_tuned_ewma_position_ci95": [
+        -0.0015256361197177799,
+        0.0019977448164832504
+      ],
+      "position_auc_delta_tuned_ewma_position_simultaneous95": [
+        -0.0025383736975880685,
+        0.003078548925875489
+      ],
+      "position_auc_delta_tuned_ewma_position_two_setting95": [
+        -0.0027786431871614603,
+        0.003318818415448881
+      ],
+      "position_auc_delta_tuned_ewma_position_four_setting95": [
+        -0.0029113615314825523,
+        0.003451536759769973
+      ],
+      "position_auc_delta_tuned_ewma_position_six_setting95": [
+        -0.0030624038039728336,
+        0.003602579032260254
+      ]
+    },
+    "ewma_position_logistic": {
+      "auc": 0.7716107001523959,
+      "auc_ci95": [
+        0.751660644565307,
+        0.7926021447713594
+      ],
+      "auc_delta_per_step": 0.03455410185615171,
+      "auc_delta_per_step_ci95": [
+        0.025818701401147604,
+        0.04395329029671078
+      ],
+      "auc_delta_per_step_simultaneous95": [
+        0.02020697201294326,
+        0.048901231699360156
+      ],
+      "auc_delta_per_step_four_setting95": [
+        0.018301549687747883,
+        0.05080665402455553
+      ],
+      "auc_delta_per_step_six_setting95": [
+        0.01752994457922136,
+        0.05157825913308206
+      ],
+      "auc_delta_per_step_two_setting95": [
+        0.018979546322629853,
+        0.050128657389673564
+      ],
+      "auc_delta_tuned_ewma": 0.013703317244050828,
+      "auc_delta_tuned_ewma_ci95": [
+        0.005313155714210977,
+        0.022676507362200022
+      ],
+      "auc_delta_tuned_ewma_simultaneous95": [
+        -0.0001687402779752649,
+        0.02757537476607692
+      ],
+      "auc_delta_tuned_ewma_four_setting95": [
+        -0.002011068910093644,
+        0.0294177033981953
+      ],
+      "auc_delta_tuned_ewma_six_setting95": [
+        -0.0027571240839677387,
+        0.030163758572069394
+      ],
+      "auc_delta_tuned_ewma_two_setting95": [
+        -0.001355522579809679,
+        0.028762157067911333
+      ],
+      "position_auc": 0.7496267496741225,
+      "position_auc_ci95": [
+        0.7248911253920969,
+        0.7751947790394804
+      ],
+      "position_auc_delta_per_step": 0.02966958764594163,
+      "position_auc_delta_per_step_ci95": [
+        0.022512465449659635,
+        0.036742581255281556
+      ],
+      "position_auc_delta_per_step_simultaneous95": [
+        0.01836032478755293,
+        0.04097885050433033
+      ],
+      "position_auc_delta_per_step_four_setting95": [
+        0.016858357344073115,
+        0.04248081794781015
+      ],
+      "position_auc_delta_per_step_six_setting95": [
+        0.01625013220841417,
+        0.04308904308346909
+      ],
+      "position_auc_delta_per_step_two_setting95": [
+        0.017392794701564022,
+        0.04194638059031924
+      ],
+      "position_auc_delta_tuned_ewma": 0.004825525786488427,
+      "position_auc_delta_tuned_ewma_ci95": [
+        0.002540685569179288,
+        0.007116221027435388
+      ],
+      "position_auc_delta_tuned_ewma_simultaneous95": [
+        0.0011773928359164847,
+        0.00847365873706037
+      ],
+      "position_auc_delta_tuned_ewma_four_setting95": [
+        0.0006928893815484885,
+        0.008958162191428365
+      ],
+      "position_auc_delta_tuned_ewma_six_setting95": [
+        0.0004966886046678248,
+        0.00915436296830903
+      ],
+      "position_auc_delta_tuned_ewma_two_setting95": [
+        0.000865287756074991,
+        0.008785763816901864
+      ],
+      "auc_delta_tuned_ewma_position": 0.027283147823814802,
+      "auc_delta_tuned_ewma_position_ci95": [
+        0.013935276982223813,
+        0.04125556586218174
+      ],
+      "auc_delta_tuned_ewma_position_simultaneous95": [
+        0.005473164221052266,
+        0.04909313142657734
+      ],
+      "auc_delta_tuned_ewma_position_two_setting95": [
+        0.0036072764461523195,
+        0.05095901920147729
+      ],
+      "auc_delta_tuned_ewma_position_four_setting95": [
+        0.002576610685745627,
+        0.05198968496188398
+      ],
+      "auc_delta_tuned_ewma_position_six_setting95": [
+        0.0014036447372470506,
+        0.05316265091038255
+      ],
+      "position_auc_delta_tuned_ewma_position": -0.0026769660108715287,
+      "position_auc_delta_tuned_ewma_position_ci95": [
+        -0.0053367731546637345,
+        4.487099306253354e-05
+      ],
+      "position_auc_delta_tuned_ewma_position_simultaneous95": [
+        -0.007078696374816256,
+        0.0017247643530731984
+      ],
+      "position_auc_delta_tuned_ewma_position_two_setting95": [
+        -0.007455273222560886,
+        0.002101341200817828
+      ],
+      "position_auc_delta_tuned_ewma_position_four_setting95": [
+        -0.007663284051697212,
+        0.0023093520299541544
+      ],
+      "position_auc_delta_tuned_ewma_position_six_setting95": [
+        -0.007900014162339085,
+        0.0025460821405960277
+      ]
+    },
+    "colored_kernel_balanced": {
+      "auc": 0.7457928758560003,
+      "auc_ci95": [
+        0.7191194893612817,
+        0.7730324435795345
+      ],
+      "auc_delta_per_step": 0.008736277559756145,
+      "auc_delta_per_step_ci95": [
+        -0.0022886459816726544,
+        0.019588045280483836
+      ],
+      "auc_delta_per_step_simultaneous95": [
+        -0.009114391590685573,
+        0.026586946710197863
+      ],
+      "auc_delta_per_step_four_setting95": [
+        -0.01148511408993367,
+        0.02895766920944596
+      ],
+      "auc_delta_per_step_six_setting95": [
+        -0.012445143563258446,
+        0.029917698682770735
+      ],
+      "auc_delta_per_step_two_setting95": [
+        -0.010641552085082918,
+        0.028114107204595208
+      ],
+      "auc_delta_tuned_ewma": -0.012114507052344736,
+      "auc_delta_tuned_ewma_ci95": [
+        -0.019321251924649244,
+        -0.004759836115320617
+      ],
+      "auc_delta_tuned_ewma_simultaneous95": [
+        -0.02398933521341977,
+        -0.00023967889126970572
+      ],
+      "auc_delta_tuned_ewma_four_setting95": [
+        -0.02556641459676988,
+        0.001337400492080405
+      ],
+      "auc_delta_tuned_ewma_six_setting95": [
+        -0.02620505648348128,
+        0.001976042378791806
+      ],
+      "auc_delta_tuned_ewma_two_setting95": [
+        -0.025005250543680767,
+        0.000776236438991296
+      ],
+      "position_auc": 0.7494558953671634,
+      "position_auc_ci95": [
+        0.7243158496627757,
+        0.7746055668639369
+      ],
+      "position_auc_delta_per_step": 0.029498733338982563,
+      "position_auc_delta_per_step_ci95": [
+        0.021693242112246935,
+        0.037093255034412326
+      ],
+      "position_auc_delta_per_step_simultaneous95": [
+        0.017217691487040478,
+        0.04177977519092465
+      ],
+      "position_auc_delta_per_step_four_setting95": [
+        0.015586663429367573,
+        0.04341080324859756
+      ],
+      "position_auc_delta_per_step_six_setting95": [
+        0.01492617490416807,
+        0.04407129177379705
+      ],
+      "position_auc_delta_per_step_two_setting95": [
+        0.01616702376202344,
+        0.04283044291594169
+      ],
+      "position_auc_delta_tuned_ewma": 0.00465467147952936,
+      "position_auc_delta_tuned_ewma_ci95": [
+        0.0013075464562747302,
+        0.008036790367402818
+      ],
+      "position_auc_delta_tuned_ewma_simultaneous95": [
+        -0.0007891352451425459,
+        0.010098478204201265
+      ],
+      "position_auc_delta_tuned_ewma_four_setting95": [
+        -0.0015121196316084402,
+        0.01082146259066716
+      ],
+      "position_auc_delta_tuned_ewma_six_setting95": [
+        -0.0018048938048746185,
+        0.011114236763933338
+      ],
+      "position_auc_delta_tuned_ewma_two_setting95": [
+        -0.0012548638124577844,
+        0.010564206771516503
+      ],
+      "auc_delta_tuned_ewma_position": 0.0014653235274192378,
+      "auc_delta_tuned_ewma_position_ci95": [
+        -0.0014557556481220092,
+        0.004382987936467926
+      ],
+      "auc_delta_tuned_ewma_position_simultaneous95": [
+        -0.003278268489239326,
+        0.006208915544077802
+      ],
+      "auc_delta_tuned_ewma_position_two_setting95": [
+        -0.0036840922860016086,
+        0.006614739340840084
+      ],
+      "auc_delta_tuned_ewma_position_four_setting95": [
+        -0.003908258335915064,
+        0.00683890539075354
+      ],
+      "auc_delta_tuned_ewma_position_six_setting95": [
+        -0.004163374158579205,
+        0.007094021213417681
+      ],
+      "position_auc_delta_tuned_ewma_position": -0.002847820317830596,
+      "position_auc_delta_tuned_ewma_position_ci95": [
+        -0.005098248821424206,
+        -0.0005150644817986473
+      ],
+      "position_auc_delta_tuned_ewma_position_simultaneous95": [
+        -0.006575903274988,
+        0.0008802626393268082
+      ],
+      "position_auc_delta_tuned_ewma_position_two_setting95": [
+        -0.006894848238004467,
+        0.001199207602343275
+      ],
+      "position_auc_delta_tuned_ewma_position_four_setting95": [
+        -0.007071024778339471,
+        0.0013753841426782792
+      ],
+      "position_auc_delta_tuned_ewma_position_six_setting95": [
+        -0.0072715253583293445,
+        0.0015758847226681524
+      ]
+    },
+    "colored_kernel_stationary": {
+      "auc": 0.7402771857967713,
+      "auc_ci95": [
+        0.7129131183443878,
+        0.7685967029049683
+      ],
+      "auc_delta_per_step": 0.0032205875005271167,
+      "auc_delta_per_step_ci95": [
+        -0.009092135636546334,
+        0.015548263511603416
+      ],
+      "auc_delta_per_step_simultaneous95": [
+        -0.01724494737934653,
+        0.023686122380400763
+      ],
+      "auc_delta_per_step_four_setting95": [
+        -0.019962946552932834,
+        0.026404121553987067
+      ],
+      "auc_delta_per_step_six_setting95": [
+        -0.02106360650615082,
+        0.027504781507205055
+      ],
+      "auc_delta_per_step_two_setting95": [
+        -0.018995814873548032,
+        0.025436989874602266
+      ],
+      "auc_delta_tuned_ewma": -0.017630197111573764,
+      "auc_delta_tuned_ewma_ci95": [
+        -0.02656999051160327,
+        -0.008552703336621554
+      ],
+      "auc_delta_tuned_ewma_simultaneous95": [
+        -0.032334632039540734,
+        -0.0029257621836067966
+      ],
+      "auc_delta_tuned_ewma_four_setting95": [
+        -0.03428750755522403,
+        -0.000972886667923497
+      ],
+      "auc_delta_tuned_ewma_six_setting95": [
+        -0.03507832894127192,
+        -0.00018206528187560828
+      ],
+      "auc_delta_tuned_ewma_two_setting95": [
+        -0.03359262589541094,
+        -0.0016677683277365844
+      ],
+      "position_auc": 0.7505845918823372,
+      "position_auc_ci95": [
+        0.7252921872189465,
+        0.7760586425669058
+      ],
+      "position_auc_delta_per_step": 0.03062742985415634,
+      "position_auc_delta_per_step_ci95": [
+        0.022160469092893948,
+        0.0389148517545429
+      ],
+      "position_auc_delta_per_step_simultaneous95": [
+        0.017182641385862348,
+        0.044072218322450334
+      ],
+      "position_auc_delta_per_step_four_setting95": [
+        0.015397057761473279,
+        0.0458578019468394
+      ],
+      "position_auc_delta_per_step_six_setting95": [
+        0.014673981607666465,
+        0.04658087810064622
+      ],
+      "position_auc_delta_per_step_two_setting95": [
+        0.016032412807243518,
+        0.04522244690106916
+      ],
+      "position_auc_delta_tuned_ewma": 0.005783367994703137,
+      "position_auc_delta_tuned_ewma_ci95": [
+        0.0017461370573382234,
+        0.00988791665612771
+      ],
+      "position_auc_delta_tuned_ewma_simultaneous95": [
+        -0.0008735207344466424,
+        0.012440256723852915
+      ],
+      "position_auc_delta_tuned_ewma_four_setting95": [
+        -0.001757612851788693,
+        0.013324348841194968
+      ],
+      "position_auc_delta_tuned_ewma_six_setting95": [
+        -0.0021156279674556123,
+        0.013682363956861886
+      ],
+      "position_auc_delta_tuned_ewma_two_setting95": [
+        -0.0014430308966191865,
+        0.01300976688602546
+      ],
+      "auc_delta_tuned_ewma_position": -0.00405036653180979,
+      "auc_delta_tuned_ewma_position_ci95": [
+        -0.00774860963721821,
+        -0.00040706248965339734
+      ],
+      "auc_delta_tuned_ewma_position_simultaneous95": [
+        -0.010009228192340711,
+        0.0019084951287211315
+      ],
+      "auc_delta_tuned_ewma_position_two_setting95": [
+        -0.010519020740891566,
+        0.002418287677271985
+      ],
+      "auc_delta_tuned_ewma_position_four_setting95": [
+        -0.010800616307232638,
+        0.002699883243613056
+      ],
+      "auc_delta_tuned_ewma_position_six_setting95": [
+        -0.01112109072605481,
+        0.0030203576624352304
+      ],
+      "position_auc_delta_tuned_ewma_position": -0.001719123802656819,
+      "position_auc_delta_tuned_ewma_position_ci95": [
+        -0.0036992372163447,
+        0.00041326225233687553
+      ],
+      "position_auc_delta_tuned_ewma_position_simultaneous95": [
+        -0.0049598197652786485,
+        0.00152157215996501
+      ],
+      "position_auc_delta_tuned_ewma_position_two_setting95": [
+        -0.00523706779484882,
+        0.0017988201895351827
+      ],
+      "position_auc_delta_tuned_ewma_position_four_setting95": [
+        -0.005390212080942619,
+        0.0019519644756289816
+      ],
+      "position_auc_delta_tuned_ewma_position_six_setting95": [
+        -0.005564500429014131,
+        0.0021262528237004927
+      ]
+    }
+  },
+  "folds": [
+    {
+      "fold": 0,
+      "lambda": 0.10908792650918635,
+      "epsilon": 0.0002320185614849188,
+      "p_first": 0.20287141073657927,
+      "nu": 0.8906800549293288,
+      "D_eff": 0.3096947057723484,
+      "m0": -1.3947929973535456,
+      "m1": 0.6262340206157675,
+      "R": 6.59447858040625,
+      "variance_ratio": 1.175203368671254,
+      "alpha_ols_raw": 0.4584717130588009,
+      "alpha_ols_clipped": 0.4584717130588009,
+      "residual_lag1_correlation": 0.47869134654537976,
+      "rho_balanced": 0.8282997363026546,
+      "rho_stationary": 0.8895190001098396,
+      "rho_tuned": 0.4,
+      "rho_tuned_position": 0.75,
+      "rho_tuned_fixed_gain": 0.801612049436396,
+      "rho_ar1_balanced": 0.8132433470772771,
+      "rho_ar1_stationary": 0.8557641484990414,
+      "kernel_balanced": [
+        1.0,
+        0.7999628753972213,
+        0.64585553379682,
+        0.5259089048694231,
+        0.4316407232733625,
+        0.3568711454305517,
+        0.29705111368231163,
+        0.24879889004045225,
+        0.20957676058358762,
+        0.1774631733952592,
+        0.15099054354108474,
+        0.12902870416217177,
+        0.11070039711662374,
+        0.09531946326620495,
+        0.08234525957087557,
+        0.07134877565871764,
+        0.061987255179510675,
+        0.05398504839545046,
+        0.047119064754336214,
+        0.04120764582497016,
+        0.0361019991280792,
+        0.0316795621229091,
+        0.02783883025062716,
+        0.024495302306589223
+      ],
+      "kernel_stationary": [
+        1.0,
+        0.8895190017106914,
+        0.791244054404385,
+        0.7038266213833086,
+        0.6260671536302895,
+        0.5568986295010693,
+        0.49537191296784333,
+        0.4406427294986715,
+        0.3919600808547325,
+        0.34865593983234355,
+        0.31013608354016914,
+        0.27587193942511484,
+        0.24539333215742049,
+        0.21828203184712877,
+        0.19416601506003933,
+        0.17271435988234926,
+        0.1536327049836484,
+        0.13665921036716808,
+        0.12156096438037473,
+        0.10813078768261984,
+        0.09618439031363472,
+        0.08555784285193586,
+        0.0761053269621742,
+        0.06769713446425897
+      ],
+      "cusum_drift": 0.0,
+      "signed_two_tap_b": 0.6950712490117107,
+      "aggregators": {
+        "lag_logistic": {
+          "L": 8,
+          "C": 10,
+          "meta_validation_auc": 0.7212086898608779,
+          "standardizer_mean": [
+            -0.5029950397493561,
+            -0.6176841188507107,
+            -0.62432186390942,
+            -0.5877559200348883,
+            -0.5070480538311452,
+            -0.422695199738759,
+            -0.34540409660452587,
+            -0.2825261209755416
+          ],
+          "standardizer_scale": [
+            2.745746197833842,
+            2.5946027244717906,
+            2.4038923294974177,
+            2.2171651263597116,
+            2.0354439310344796,
+            1.8421528354683725,
+            1.6555326617383768,
+            1.4733868755172679
+          ],
+          "coefficients": [
+            0.6717810838248787,
+            0.2966239596617233,
+            0.12209765407576051,
+            0.03668722575977693,
+            0.0038093503179996223,
+            0.011249214880934883,
+            -0.0022467412209828583,
+            -0.04212443571451275
+          ],
+          "intercept": -0.2662037587700759
+        },
+        "lag_logistic_position": {
+          "L": 8,
+          "C": 0.01,
+          "meta_validation_auc": 0.7439802705972497,
+          "standardizer_mean": [
+            -0.5029950397493561,
+            -0.6176841188507107,
+            -0.62432186390942,
+            -0.5877559200348883,
+            -0.5070480538311452,
+            -0.422695199738759,
+            -0.34540409660452587,
+            -0.2825261209755416,
+            0.13331111481419763,
+            0.13331111481419763,
+            0.12381269788368605,
+            0.11181469755040827,
+            0.09781703049491751,
+            0.08231961339776704,
+            0.06615564072654558,
+            0.05465755707382103,
+            0.04515914014330945,
+            0.0364939176803866,
+            0.02816197300449925,
+            0.023496083986002333,
+            0.018163639393434426,
+            0.015497417097150475,
+            0.010498250291618064,
+            0.019330111648058656,
+            4.414597567072154,
+            1.411098367838153
+          ],
+          "standardizer_scale": [
+            2.745746197833842,
+            2.5946027244717906,
+            2.4038923294974177,
+            2.2171651263597116,
+            2.0354439310344796,
+            1.8421528354683725,
+            1.6555326617383768,
+            1.4733868755172679,
+            0.33991066691292043,
+            0.33991066691292043,
+            0.32936774846128997,
+            0.315138336230468,
+            0.29706709518232133,
+            0.2748510408345082,
+            0.2485539618002636,
+            0.2273105992437324,
+            0.20765305729707578,
+            0.1875156304224266,
+            0.1654354142286157,
+            0.15147282932369655,
+            0.13354295787280535,
+            0.12352022976204477,
+            0.10192172012103955,
+            0.137682455061398,
+            3.8709924797642126,
+            0.7891645740262112
+          ],
+          "coefficients": [
+            0.4711416112039853,
+            0.25056699894786133,
+            0.13963185413908355,
+            0.07944874993734015,
+            0.060748309308610166,
+            0.055496298791282546,
+            0.04913034550165162,
+            0.018373870319481803,
+            -0.19107330787753854,
+            -0.050639814549809155,
+            0.004878725079746462,
+            0.026942630652235487,
+            0.06289657981736307,
+            0.05524297749436485,
+            0.06348935273858847,
+            0.04894575962183306,
+            0.05281497966202408,
+            0.02305173609470822,
+            0.021218673477476326,
+            0.004542063774925258,
+            -0.003998720842213114,
+            0.0014076370801827803,
+            -0.027325940683458803,
+            -0.03670788667473776,
+            0.11508031306112194,
+            0.17423753660793945
+          ],
+          "intercept": -0.25984464054625644
+        },
+        "per_step_position": {
+          "L": 1,
+          "C": 0.01,
+          "meta_validation_auc": 0.7298090552663653,
+          "standardizer_mean": [
+            -0.5029950397493561,
+            0.13331111481419763,
+            0.13331111481419763,
+            0.12381269788368605,
+            0.11181469755040827,
+            0.09781703049491751,
+            0.08231961339776704,
+            0.06615564072654558,
+            0.05465755707382103,
+            0.04515914014330945,
+            0.0364939176803866,
+            0.02816197300449925,
+            0.023496083986002333,
+            0.018163639393434426,
+            0.015497417097150475,
+            0.010498250291618064,
+            0.019330111648058656,
+            4.414597567072154,
+            1.411098367838153
+          ],
+          "standardizer_scale": [
+            2.745746197833842,
+            0.33991066691292043,
+            0.33991066691292043,
+            0.32936774846128997,
+            0.315138336230468,
+            0.29706709518232133,
+            0.2748510408345082,
+            0.2485539618002636,
+            0.2273105992437324,
+            0.20765305729707578,
+            0.1875156304224266,
+            0.1654354142286157,
+            0.15147282932369655,
+            0.13354295787280535,
+            0.12352022976204477,
+            0.10192172012103955,
+            0.137682455061398,
+            3.8709924797642126,
+            0.7891645740262112
+          ],
+          "coefficients": [
+            0.6750974884891974,
+            -0.12615082226198573,
+            -0.0466170913551112,
+            -0.010223865894561972,
+            0.00919165935657337,
+            0.04066983119314434,
+            0.033041285721243874,
+            0.04093591773696451,
+            0.0340845201498125,
+            0.04043602332262133,
+            0.02193833726778944,
+            0.026110275058261266,
+            0.017645852447545286,
+            0.0006674020405665974,
+            0.017084677648660774,
+            -0.009956755978335605,
+            -0.00418884351198539,
+            0.128659848310793,
+            0.1438813581074861
+          ],
+          "intercept": -0.2852788566198245
+        },
+        "ewma_position_logistic": {
+          "rho": 0.55,
+          "C": 0.01,
+          "center": -0.5029950397493561,
+          "meta_validation_auc": 0.7445461158787063,
+          "standardizer_mean": [
+            -0.2680825062725383,
+            0.13331111481419763,
+            0.13331111481419763,
+            0.12381269788368605,
+            0.11181469755040827,
+            0.09781703049491751,
+            0.08231961339776704,
+            0.06615564072654558,
+            0.05465755707382103,
+            0.04515914014330945,
+            0.0364939176803866,
+            0.02816197300449925,
+            0.023496083986002333,
+            0.018163639393434426,
+            0.015497417097150475,
+            0.010498250291618064,
+            0.019330111648058656,
+            4.414597567072154,
+            1.411098367838153
+          ],
+          "standardizer_scale": [
+            4.342941892565014,
+            0.33991066691292043,
+            0.33991066691292043,
+            0.32936774846128997,
+            0.315138336230468,
+            0.29706709518232133,
+            0.2748510408345082,
+            0.2485539618002636,
+            0.2273105992437324,
+            0.20765305729707578,
+            0.1875156304224266,
+            0.1654354142286157,
+            0.15147282932369655,
+            0.13354295787280535,
+            0.12352022976204477,
+            0.10192172012103955,
+            0.137682455061398,
+            3.8709924797642126,
+            0.7891645740262112
+          ],
+          "coefficients": [
+            0.7685165548992228,
+            -0.16912695321823115,
+            -0.03690821528090518,
+            0.011351767200277146,
+            0.028637782524151556,
+            0.0576307670625158,
+            0.04189228618379874,
+            0.043522718153337185,
+            0.03197953452968209,
+            0.04138442724358699,
+            0.01689069815508329,
+            0.017616342308649828,
+            0.0045133658005908055,
+            -0.002075203819818976,
+            0.00507440925203814,
+            -0.01988246692435391,
+            -0.022760284572259055,
+            0.10520015142993061,
+            0.14952096490123928
+          ],
+          "intercept": -0.2682574778121083
+        }
+      },
+      "auc": {
+        "per_step": 0.7731233483322619,
+        "ewma_0.5": 0.7963036653844453,
+        "theory_balanced": 0.7788151186479877,
+        "theory_stationary": 0.7689093636168844,
+        "tuned_ewma": 0.795123477574731,
+        "finite_lmmse": 0.797261079990885,
+        "hmm": 0.7996163539339027,
+        "position_prior": 0.6580040201210118,
+        "memoryless_prior": 0.7574697045449134,
+        "fixed_gain": 0.6801546488176016,
+        "ar1_balanced": 0.780833681947888,
+        "ar1_stationary": 0.7746419473438972,
+        "kernel_balanced": 0.7809221110056765,
+        "kernel_stationary": 0.7689093636168844,
+        "lag_logistic": 0.7923668717540583,
+        "lag_logistic_position": 0.7973444073722624,
+        "per_step_position": 0.773800170736104,
+        "cusum": 0.7717093336870495,
+        "signed_ar1_two_tap": 0.7906969230089007,
+        "tuned_ewma_position": 0.7874301495471412,
+        "tuned_fixed_gain": 0.7975926889575915,
+        "ewma_position_logistic": 0.7959482485944882,
+        "colored_kernel_balanced": 0.7927103846323902,
+        "colored_kernel_stationary": 0.7891358100271749
+      },
+      "position_auc": {
+        "per_step": 0.7522255807212952,
+        "ewma_0.5": 0.7723696741335763,
+        "theory_balanced": 0.7692228065090473,
+        "theory_stationary": 0.7680013249968944,
+        "tuned_ewma": 0.7712931141567637,
+        "finite_lmmse": 0.7715208479980125,
+        "hmm": 0.7723696741335763,
+        "position_prior": 0.5,
+        "memoryless_prior": 0.7522255807212952,
+        "fixed_gain": 0.768011676535133,
+        "ar1_balanced": 0.7700302264916566,
+        "ar1_stationary": 0.768684526520641,
+        "kernel_balanced": 0.7699888203387023,
+        "kernel_stationary": 0.7680013249968944,
+        "lag_logistic": 0.7711688956979007,
+        "lag_logistic_position": 0.7726181110513022,
+        "per_step_position": 0.7522255807212952,
+        "cusum": 0.7265123597366568,
+        "signed_ar1_two_tap": 0.767939215767463,
+        "tuned_ewma_position": 0.7722868618276676,
+        "tuned_fixed_gain": 0.7707134280154031,
+        "ewma_position_logistic": 0.7726181110513022,
+        "colored_kernel_balanced": 0.7724524864394849,
+        "colored_kernel_stationary": 0.7722247525982361
+      },
+      "seconds": 4.471970319747925,
+      "same_position_pair_fraction": 0.08214039133259189,
+      "cross_position_auc": {
+        "per_step": 0.7749935153963018,
+        "ewma_0.5": 0.7984455478563752,
+        "theory_balanced": 0.7796735465223996,
+        "theory_stationary": 0.7689906251157964,
+        "tuned_ewma": 0.7972560862637565,
+        "finite_lmmse": 0.799564605180272,
+        "hmm": 0.8020546930003335,
+        "position_prior": 0.6721439952569755,
+        "memoryless_prior": 0.7579390076703596,
+        "fixed_gain": 0.6722922147700746,
+        "ar1_balanced": 0.7818004965353689,
+        "ar1_stationary": 0.775175084299848,
+        "kernel_balanced": 0.7819005447067107,
+        "kernel_stationary": 0.7689906251157964,
+        "lag_logistic": 0.7942639048430724,
+        "lag_logistic_position": 0.7995571942046169,
+        "per_step_position": 0.775730907473969,
+        "cusum": 0.7757540667728906,
+        "signed_ar1_two_tap": 0.7927335383703263,
+        "tuned_ewma_position": 0.7887853410901545,
+        "tuned_fixed_gain": 0.7999981472560863,
+        "ewma_position_logistic": 0.7980360914514396,
+        "colored_kernel_balanced": 0.7945232889909957,
+        "colored_kernel_stationary": 0.7906492014673732
+      },
+      "colored_kernel_convergence": {
+        "balanced": {
+          "horizon": 566,
+          "prefix_convergence_error": 0.0,
+          "nu_padding": 259,
+          "finite": false
+        },
+        "stationary": {
+          "horizon": 566,
+          "prefix_convergence_error": 0.0,
+          "nu_padding": 259,
+          "finite": false
+        }
+      },
+      "colored_kernel_balanced": [
+        1.0,
+        0.390179570451422,
+        0.33441461796159305,
+        0.2876774999103684,
+        0.24830639909520597,
+        0.21498186510866413,
+        0.1866496356299666,
+        0.1624621434203376,
+        0.14173390881061934,
+        0.12390731598677626,
+        0.10852620202441046,
+        0.0952153590353289,
+        0.08366453730408188,
+        0.07361589350130218,
+        0.06485408991641047,
+        0.05719844428559569,
+        0.050496673796125734,
+        0.044619884537548775,
+        0.039458538632812096,
+        0.034919192464720215,
+        0.030921845877549863,
+        0.027397777689322042,
+        0.024287770030055496,
+        0.02154064494945481
+      ],
+      "colored_kernel_stationary": [
+        1.0,
+        0.431784673032902,
+        0.38439906258405926,
+        0.34221372027312297,
+        0.3046579498813478,
+        0.27122368545547587,
+        0.2414586180360648,
+        0.21496007668348405,
+        0.1913695810222339,
+        0.1703679916087374,
+        0.15167119251529623,
+        0.13502624772288663,
+        0.12020797932530017,
+        0.10701592125352788,
+        0.09527160730944004,
+        0.08481615682044999,
+        0.07550812525316099,
+        0.06722159070843874,
+        0.05984445041143032,
+        0.05327690415092411,
+        0.047430104151555734,
+        0.042224953113917114,
+        0.03759103416208748,
+        0.033465658222589754
+      ]
+    },
+    {
+      "fold": 1,
+      "lambda": 0.10738581146744412,
+      "epsilon": 0.00022779043280182233,
+      "p_first": 0.2091136079900125,
+      "nu": 0.8923863980997541,
+      "D_eff": 0.3820459603787135,
+      "m0": -1.552357390892407,
+      "m1": 0.7177451551790843,
+      "R": 6.744431435123479,
+      "variance_ratio": 1.1897436465537818,
+      "alpha_ols_raw": 0.4644647654470156,
+      "alpha_ols_clipped": 0.4644647654470156,
+      "residual_lag1_correlation": 0.48386821037873967,
+      "rho_balanced": 0.8171790821998723,
+      "rho_stationary": 0.8909573724845263,
+      "rho_tuned": 0.5,
+      "rho_tuned_position": 0.8,
+      "rho_tuned_fixed_gain": 0.8031477582897786,
+      "rho_ar1_balanced": 0.8056612806330522,
+      "rho_ar1_stationary": 0.8575965235269868,
+      "kernel_balanced": [
+        1.0,
+        0.7870472048256107,
+        0.6258191560614719,
+        0.5023961066314848,
+        0.4069189242457918,
+        0.3323236077994073,
+        0.27349295048197264,
+        0.2266809808253144,
+        0.18911796701217837,
+        0.15873634877520268,
+        0.1339785694192159,
+        0.11366097448280224,
+        0.0968764890386128,
+        0.08292438223262556,
+        0.0712591323449958,
+        0.061452883295116736,
+        0.053167656978307345,
+        0.0461346269256013,
+        0.04013854403405411
+      ],
+      "kernel_stationary": [
+        1.0,
+        0.8909573741926698,
+        0.7938050426282971,
+        0.7072464564010079,
+        0.6301264457021126,
+        0.5614158034721142,
+        0.5001975500917828,
+        0.44565469580738126,
+        0.39705933757317746,
+        0.35376294480287906,
+        0.3151877043882395,
+        0.28081880947956134,
+        0.2501975891178216,
+        0.22291538702975083,
+        0.19860810789516953,
+        0.17695135830365472,
+        0.15765611755405048,
+        0.1404648805213677,
+        0.12514822111560486
+      ],
+      "cusum_drift": 0.0,
+      "signed_two_tap_b": 0.6877274190683165,
+      "aggregators": {
+        "lag_logistic": {
+          "L": 4,
+          "C": 0.01,
+          "meta_validation_auc": 0.7453312783493304,
+          "standardizer_mean": [
+            -0.5472396188489113,
+            -0.6695789773139711,
+            -0.6729025485165613,
+            -0.6150481811994196
+          ],
+          "standardizer_scale": [
+            2.8193953765568227,
+            2.662194872121007,
+            2.4787373300070965,
+            2.2785899287024414
+          ],
+          "coefficients": [
+            0.6712376965450637,
+            0.2979628916951327,
+            0.17044176137012487,
+            0.0909833399029877
+          ],
+          "intercept": -0.256941631754229
+        },
+        "lag_logistic_position": {
+          "L": 8,
+          "C": 0.01,
+          "meta_validation_auc": 0.7596550304083528,
+          "standardizer_mean": [
+            -0.5472396188489113,
+            -0.6695789773139711,
+            -0.6729025485165613,
+            -0.6150481811994196,
+            -0.5303562422773164,
+            -0.4536466365238946,
+            -0.3861495926044881,
+            -0.32044714512793643,
+            0.13157894736842105,
+            0.13157894736842105,
+            0.12236842105263158,
+            0.10970394736842105,
+            0.09473684210526316,
+            0.0805921052631579,
+            0.06595394736842106,
+            0.055098684210526314,
+            0.04572368421052632,
+            0.037171052631578945,
+            0.030098684210526316,
+            0.024177631578947367,
+            0.01957236842105263,
+            0.015953947368421054,
+            0.011513157894736841,
+            0.024177631578947367,
+            4.542434210526316,
+            1.4285936390125273
+          ],
+          "standardizer_scale": [
+            2.8193953765568227,
+            2.662194872121007,
+            2.4787373300070965,
+            2.2785899287024414,
+            2.0937523548142813,
+            1.9120174890697785,
+            1.7379984660198844,
+            1.5784063696293438,
+            0.33803243628067164,
+            0.33803243628067164,
+            0.3277108337875382,
+            0.3125203854154116,
+            0.292851110384072,
+            0.2722076740880022,
+            0.2482015797591669,
+            0.2281727836723527,
+            0.20888520510736128,
+            0.18918077459891117,
+            0.17085886988774623,
+            0.153600370149873,
+            0.13852541577429592,
+            0.12529732212535433,
+            0.10667991886961284,
+            0.15360037014987515,
+            4.004418858012795,
+            0.7976957986566348
+          ],
+          "coefficients": [
+            0.5278688811275006,
+            0.267961547791022,
+            0.18153608471453328,
+            0.11389447059860487,
+            0.06571141309305027,
+            0.068151248145012,
+            0.07770615791637292,
+            0.06149980414807515,
+            -0.19444740904294627,
+            -0.04005659179349545,
+            0.008938898105259276,
+            0.030278123932836708,
+            0.0563800724172829,
+            0.047204751087378344,
+            0.07135800044470947,
+            0.059133162404254966,
+            0.05200698582570237,
+            0.03720848134470989,
+            0.021677098149663208,
+            -0.008203318986871658,
+            -0.016794290915176115,
+            -0.00929411520347982,
+            -0.02994631407297422,
+            -0.04783082004533711,
+            0.1107522772674723,
+            0.166454371228574
+          ],
+          "intercept": -0.24264921528175595
+        },
+        "per_step_position": {
+          "L": 1,
+          "C": 10,
+          "meta_validation_auc": 0.7401852478678826,
+          "standardizer_mean": [
+            -0.5472396188489113,
+            0.13157894736842105,
+            0.13157894736842105,
+            0.12236842105263158,
+            0.10970394736842105,
+            0.09473684210526316,
+            0.0805921052631579,
+            0.06595394736842106,
+            0.055098684210526314,
+            0.04572368421052632,
+            0.037171052631578945,
+            0.030098684210526316,
+            0.024177631578947367,
+            0.01957236842105263,
+            0.015953947368421054,
+            0.011513157894736841,
+            0.024177631578947367,
+            4.542434210526316,
+            1.4285936390125273
+          ],
+          "standardizer_scale": [
+            2.8193953765568227,
+            0.33803243628067164,
+            0.33803243628067164,
+            0.3277108337875382,
+            0.3125203854154116,
+            0.292851110384072,
+            0.2722076740880022,
+            0.2482015797591669,
+            0.2281727836723527,
+            0.20888520510736128,
+            0.18918077459891117,
+            0.17085886988774623,
+            0.153600370149873,
+            0.13852541577429592,
+            0.12529732212535433,
+            0.10667991886961284,
+            0.15360037014987515,
+            4.004418858012795,
+            0.7976957986566348
+          ],
+          "coefficients": [
+            0.8592982501297444,
+            0.17236197094047864,
+            0.23726877415752684,
+            0.19797570661088743,
+            0.13902052761771522,
+            0.10186943034009018,
+            0.023177387253770464,
+            -0.018997467849375633,
+            -0.07626943545113056,
+            -0.11131014822246342,
+            -0.14219049955202892,
+            -0.17683326285743556,
+            -0.21147418632178602,
+            -0.22529457878239775,
+            -0.22333185257596447,
+            -0.23054005377392803,
+            -0.41787099687881496,
+            1.1798214164095377,
+            -0.09232823459825718
+          ],
+          "intercept": -0.28727458615976387
+        },
+        "ewma_position_logistic": {
+          "rho": 0.65,
+          "C": 0.1,
+          "center": -0.5472396188489113,
+          "meta_validation_auc": 0.75994983821891,
+          "standardizer_mean": [
+            -0.4228189487243557,
+            0.13157894736842105,
+            0.13157894736842105,
+            0.12236842105263158,
+            0.10970394736842105,
+            0.09473684210526316,
+            0.0805921052631579,
+            0.06595394736842106,
+            0.055098684210526314,
+            0.04572368421052632,
+            0.037171052631578945,
+            0.030098684210526316,
+            0.024177631578947367,
+            0.01957236842105263,
+            0.015953947368421054,
+            0.011513157894736841,
+            0.024177631578947367,
+            4.542434210526316,
+            1.4285936390125273
+          ],
+          "standardizer_scale": [
+            5.228447000564539,
+            0.33803243628067164,
+            0.33803243628067164,
+            0.3277108337875382,
+            0.3125203854154116,
+            0.292851110384072,
+            0.2722076740880022,
+            0.2482015797591669,
+            0.2281727836723527,
+            0.20888520510736128,
+            0.18918077459891117,
+            0.17085886988774623,
+            0.153600370149873,
+            0.13852541577429592,
+            0.12529732212535433,
+            0.10667991886961284,
+            0.15360037014987515,
+            4.004418858012795,
+            0.7976957986566348
+          ],
+          "coefficients": [
+            1.0010076493807125,
+            -0.15102912893388298,
+            0.014764441435504119,
+            0.05033807754755072,
+            0.0576113279683484,
+            0.07453866605402681,
+            0.04497151763642651,
+            0.04667056229856888,
+            0.016125593573398263,
+            0.015841183308676846,
+            0.00265463448432837,
+            -0.011438301303552337,
+            -0.04224159376847387,
+            -0.04938425503793825,
+            -0.040232510956421566,
+            -0.05889026201643683,
+            -0.09750459531168622,
+            0.22526147392987048,
+            0.11021500698420703
+          ],
+          "intercept": -0.24984209151086562
+        }
+      },
+      "auc": {
+        "per_step": 0.7416032065645248,
+        "ewma_0.5": 0.7668825319445285,
+        "theory_balanced": 0.7415369708714346,
+        "theory_stationary": 0.7235151850057531,
+        "tuned_ewma": 0.7668825319445285,
+        "finite_lmmse": 0.7921088687700599,
+        "hmm": 0.7935698389147945,
+        "position_prior": 0.6954946481559983,
+        "memoryless_prior": 0.77220409677224,
+        "fixed_gain": 0.7177242929812875,
+        "ar1_balanced": 0.7437284260885363,
+        "ar1_stationary": 0.7326822049294496,
+        "kernel_balanced": 0.7433688608974747,
+        "kernel_stationary": 0.7235151850057531,
+        "lag_logistic": 0.763093850299764,
+        "lag_logistic_position": 0.7951083994428633,
+        "per_step_position": 0.7706466117604311,
+        "cusum": 0.772205989220614,
+        "signed_ar1_two_tap": 0.7634382759038334,
+        "tuned_ewma_position": 0.7446519408950524,
+        "tuned_fixed_gain": 0.7952351934839218,
+        "ewma_position_logistic": 0.79349224853146,
+        "colored_kernel_balanced": 0.751597226427663,
+        "colored_kernel_stationary": 0.7448090141100951
+      },
+      "position_auc": {
+        "per_step": 0.7180701945017929,
+        "ewma_0.5": 0.7466043681408236,
+        "theory_balanced": 0.7533195697055308,
+        "theory_stationary": 0.7535586221884168,
+        "tuned_ewma": 0.7466043681408236,
+        "finite_lmmse": 0.7526024122568727,
+        "hmm": 0.7539715310224927,
+        "position_prior": 0.5,
+        "memoryless_prior": 0.7180701945017929,
+        "fixed_gain": 0.7535586221884168,
+        "ar1_balanced": 0.753297837661632,
+        "ar1_stationary": 0.7534716940128219,
+        "kernel_balanced": 0.7533630337933283,
+        "kernel_stationary": 0.7535586221884168,
+        "lag_logistic": 0.746734760404216,
+        "lag_logistic_position": 0.7514288818863414,
+        "per_step_position": 0.7180701945017929,
+        "cusum": 0.7414430077148756,
+        "signed_ar1_two_tap": 0.7382157991959144,
+        "tuned_ewma_position": 0.7534499619689232,
+        "tuned_fixed_gain": 0.7533630337933283,
+        "ewma_position_logistic": 0.7512332934912529,
+        "colored_kernel_balanced": 0.7502118874280126,
+        "colored_kernel_stationary": 0.7521677713788982
+      },
+      "seconds": 4.515392065048218,
+      "same_position_pair_fraction": 0.08708101192999455,
+      "cross_position_auc": {
+        "per_step": 0.7438479605141779,
+        "ewma_0.5": 0.7688168142271677,
+        "theory_balanced": 0.7404130588452345,
+        "theory_stationary": 0.7206494182225991,
+        "tuned_ewma": 0.7688168142271677,
+        "finite_lmmse": 0.7958772888115904,
+        "hmm": 0.7973470204249163,
+        "position_prior": 0.7141423836186077,
+        "memoryless_prior": 0.7773677915261369,
+        "fixed_gain": 0.7143061477899093,
+        "ar1_balanced": 0.7428156243457207,
+        "ar1_stationary": 0.7306991486336057,
+        "kernel_balanced": 0.7424155422563385,
+        "kernel_stationary": 0.7206494182225991,
+        "lag_logistic": 0.7646543021262395,
+        "lag_logistic_position": 0.7992748771250474,
+        "per_step_position": 0.7756617419947305,
+        "cusum": 0.7751403915000176,
+        "signed_ar1_two_tap": 0.7658441835734171,
+        "tuned_ewma_position": 0.7438127201228854,
+        "tuned_fixed_gain": 0.7992292719127863,
+        "ewma_position_logistic": 0.7975232223813797,
+        "colored_kernel_balanced": 0.7517293703785853,
+        "colored_kernel_stationary": 0.7441070810383893
+      },
+      "colored_kernel_convergence": {
+        "balanced": {
+          "horizon": 564,
+          "prefix_convergence_error": 0.0,
+          "nu_padding": 263,
+          "finite": false
+        },
+        "stationary": {
+          "horizon": 564,
+          "prefix_convergence_error": 0.0,
+          "nu_padding": 263,
+          "finite": false
+        }
+      },
+      "colored_kernel_balanced": [
+        1.0,
+        0.3785592697943645,
+        0.3227970930909847,
+        0.2764036381826635,
+        0.23759026486905158,
+        0.20494859733677437,
+        0.17736250893461084,
+        0.1539419148373019,
+        0.13397265023771135,
+        0.11687829059537398,
+        0.1021908937791972,
+        0.08952844849394148,
+        0.07857739340600933,
+        0.06907899221781333,
+        0.06081865717659049,
+        0.05361753916758388,
+        0.047325869268062905,
+        0.041817660525317324,
+        0.03698647128628358
+      ],
+      "colored_kernel_stationary": [
+        1.0,
+        0.42740757836784715,
+        0.38119299868316603,
+        0.33997549318137127,
+        0.30321473994328324,
+        0.27042884079243024,
+        0.24118800407268098,
+        0.2151089104923305,
+        0.19184968817625625,
+        0.1711054310539083,
+        0.15260420183350148,
+        0.13610346716524135,
+        0.12138691826199295,
+        0.10826163529878678,
+        0.0965555584191588,
+        0.08611523219564807,
+        0.07680379397649371,
+        0.06849917974768929,
+        0.06109252399096717
+      ]
+    },
+    {
+      "fold": 2,
+      "lambda": 0.1163554633471646,
+      "epsilon": 0.00021795989537925023,
+      "p_first": 0.20536828963795256,
+      "nu": 0.8834265767574562,
+      "D_eff": 0.3255700013106216,
+      "m0": -1.3011427776475324,
+      "m1": 0.7747561907761847,
+      "R": 6.618171990285983,
+      "variance_ratio": 1.0053814190304233,
+      "alpha_ols_raw": 0.4635744093062057,
+      "alpha_ols_clipped": 0.4635744093062057,
+      "residual_lag1_correlation": 0.48698192355507286,
+      "rho_balanced": 0.8183332699590484,
+      "rho_stationary": 0.8823589405012502,
+      "rho_tuned": 0.4,
+      "rho_tuned_position": 0.8,
+      "rho_tuned_fixed_gain": 0.7950839190817105,
+      "rho_ar1_balanced": 0.7964020535321834,
+      "rho_ar1_stationary": 0.8424211675383364,
+      "kernel_balanced": [
+        1.0,
+        0.7890578328724128,
+        0.6291036264821052,
+        0.5064000972518001,
+        0.41123933191580336,
+        0.3366767112362279,
+        0.277686402342957,
+        0.23059082548207507,
+        0.19267050429891275,
+        0.1618941633250402,
+        0.1367299408246494,
+        0.11601194323884684,
+        0.09884496784513548,
+        0.08453582313125697,
+        0.07254336800235112,
+        0.062441849815081635,
+        0.05389377617250078,
+        0.04662968047494393,
+        0.04043291345459437,
+        0.03512812789690657
+      ],
+      "kernel_stationary": [
+        1.0,
+        0.8823589430151298,
+        0.7785573043187771,
+        0.686967000115425,
+        0.606151476108121,
+        0.5348431757658224,
+        0.4719236592475864,
+        0.41640606115753265,
+        0.367419611988054,
+        0.3241959804768085,
+        0.2860572226632704,
+        0.2524051486310069,
+        0.222711940157632,
+        0.19651187211433702,
+        0.1733940077687308,
+        0.1529957534199745,
+        0.13499717127345215,
+        0.11911596135487569,
+        0.10510303375731916,
+        0.09273860177379165
+      ],
+      "cusum_drift": 0.0,
+      "signed_two_tap_b": 0.6728280642962841,
+      "aggregators": {
+        "lag_logistic": {
+          "L": 8,
+          "C": 10,
+          "meta_validation_auc": 0.7327817451401879,
+          "standardizer_mean": [
+            -0.3322280351997647,
+            -0.4463967922645407,
+            -0.4718439700119297,
+            -0.45534428251959524,
+            -0.39706187459445974,
+            -0.32227969562502845,
+            -0.26321261951433406,
+            -0.20755022516309776
+          ],
+          "standardizer_scale": [
+            2.773006330751006,
+            2.6309724917631185,
+            2.448045179153294,
+            2.2418855309170826,
+            2.0483026087695566,
+            1.837311205011783,
+            1.63873021689447,
+            1.4597011839206648
+          ],
+          "coefficients": [
+            0.6963836414883929,
+            0.2905381112423077,
+            0.13316313401446034,
+            0.038797840331986286,
+            -0.02252636741859932,
+            -0.011766169984414388,
+            -0.01827961355731282,
+            -0.007841272839195808
+          ],
+          "intercept": -0.14965464882714347
+        },
+        "lag_logistic_position": {
+          "L": 4,
+          "C": 0.01,
+          "meta_validation_auc": 0.7577085113725567,
+          "standardizer_mean": [
+            -0.3322280351997647,
+            -0.4463967922645407,
+            -0.4718439700119297,
+            -0.45534428251959524,
+            0.13368983957219252,
+            0.13368983957219252,
+            0.12433155080213903,
+            0.11179812834224599,
+            0.09675802139037433,
+            0.08171791443850267,
+            0.0661764705882353,
+            0.055648395721925134,
+            0.0456216577540107,
+            0.03643048128342246,
+            0.02874331550802139,
+            0.02339572192513369,
+            0.017546791443850268,
+            0.014371657754010695,
+            0.01019385026737968,
+            0.019886363636363636,
+            4.411263368983957,
+            1.4097031620627043
+          ],
+          "standardizer_scale": [
+            2.773006330751006,
+            2.6309724917631185,
+            2.448045179153294,
+            2.2418855309170826,
+            0.3403187716940439,
+            0.3403187716940439,
+            0.32995941610638063,
+            0.3151179252937271,
+            0.29562798698194037,
+            0.2739344755563168,
+            0.24859031624082853,
+            0.22924147045310023,
+            0.20866317858640585,
+            0.18735875030775445,
+            0.16708422224025832,
+            0.15115674685814215,
+            0.13129699750517507,
+            0.11901728112931177,
+            0.10044867188820726,
+            0.13960979971937915,
+            3.8848929444702653,
+            0.7897391961142961
+          ],
+          "coefficients": [
+            0.4941661080519138,
+            0.24764238970475738,
+            0.1512200782033942,
+            0.0982247616800391,
+            -0.1894116262238868,
+            -0.031493906443998215,
+            0.019179900199657922,
+            0.032812320650538025,
+            0.05824175818060329,
+            0.033844411796173146,
+            0.02819640782472811,
+            0.017351236139964536,
+            0.040692296953482,
+            0.028802459690525264,
+            0.03767000642982436,
+            0.016375675617393656,
+            0.005261623633904055,
+            0.005174744816729224,
+            -0.025909712238095007,
+            -0.002341662342033573,
+            0.13594469838490963,
+            0.17018731342034177
+          ],
+          "intercept": -0.15036953110125847
+        },
+        "per_step_position": {
+          "L": 1,
+          "C": 0.01,
+          "meta_validation_auc": 0.7444101655270567,
+          "standardizer_mean": [
+            -0.3322280351997647,
+            0.13368983957219252,
+            0.13368983957219252,
+            0.12433155080213903,
+            0.11179812834224599,
+            0.09675802139037433,
+            0.08171791443850267,
+            0.0661764705882353,
+            0.055648395721925134,
+            0.0456216577540107,
+            0.03643048128342246,
+            0.02874331550802139,
+            0.02339572192513369,
+            0.017546791443850268,
+            0.014371657754010695,
+            0.01019385026737968,
+            0.019886363636363636,
+            4.411263368983957,
+            1.4097031620627043
+          ],
+          "standardizer_scale": [
+            2.773006330751006,
+            0.3403187716940439,
+            0.3403187716940439,
+            0.32995941610638063,
+            0.3151179252937271,
+            0.29562798698194037,
+            0.2739344755563168,
+            0.24859031624082853,
+            0.22924147045310023,
+            0.20866317858640585,
+            0.18735875030775445,
+            0.16708422224025832,
+            0.15115674685814215,
+            0.13129699750517507,
+            0.11901728112931177,
+            0.10044867188820726,
+            0.13960979971937915,
+            3.8848929444702653,
+            0.7897391961142961
+          ],
+          "coefficients": [
+            0.6765907035486518,
+            -0.13425402937000527,
+            -0.0370933707340543,
+            -0.011674171089031925,
+            -0.009181554058437968,
+            0.03658253103334417,
+            0.02646970714731735,
+            0.027912550858858312,
+            0.02353505292664483,
+            0.04795012694234389,
+            0.04040850966844894,
+            0.04617903691451756,
+            0.027769162275451103,
+            0.012105790360336878,
+            0.01848999584079186,
+            -0.010867223710704881,
+            0.01769319273881686,
+            0.1582291797156911,
+            0.16156353640624171
+          ],
+          "intercept": -0.16949094173655968
+        },
+        "ewma_position_logistic": {
+          "rho": 0.55,
+          "C": 0.01,
+          "center": -0.3322280351997647,
+          "meta_validation_auc": 0.757965645091878,
+          "standardizer_mean": [
+            -0.23684722214456105,
+            0.13368983957219252,
+            0.13368983957219252,
+            0.12433155080213903,
+            0.11179812834224599,
+            0.09675802139037433,
+            0.08171791443850267,
+            0.0661764705882353,
+            0.055648395721925134,
+            0.0456216577540107,
+            0.03643048128342246,
+            0.02874331550802139,
+            0.02339572192513369,
+            0.017546791443850268,
+            0.014371657754010695,
+            0.01019385026737968,
+            0.019886363636363636,
+            4.411263368983957,
+            1.4097031620627043
+          ],
+          "standardizer_scale": [
+            4.411474821560706,
+            0.3403187716940439,
+            0.3403187716940439,
+            0.32995941610638063,
+            0.3151179252937271,
+            0.29562798698194037,
+            0.2739344755563168,
+            0.24859031624082853,
+            0.22924147045310023,
+            0.20866317858640585,
+            0.18735875030775445,
+            0.16708422224025832,
+            0.15115674685814215,
+            0.13129699750517507,
+            0.11901728112931177,
+            0.10044867188820726,
+            0.13960979971937915,
+            3.8848929444702653,
+            0.7897391961142961
+          ],
+          "coefficients": [
+            0.7511225468462821,
+            -0.17862396392513788,
+            -0.02812563548321793,
+            0.012750597460297445,
+            0.017256655087396933,
+            0.055109765488295395,
+            0.035532829411276806,
+            0.03162283850645751,
+            0.02025854928361564,
+            0.04261210191767654,
+            0.03005218830123459,
+            0.03936712249703074,
+            0.017014324193739376,
+            0.005894829328168172,
+            0.00539850431769915,
+            -0.025676072097288092,
+            -0.0023215545858777708,
+            0.1362394599045171,
+            0.16602639201871405
+          ],
+          "intercept": -0.14924706344423413
+        }
+      },
+      "auc": {
+        "per_step": 0.7126591984174,
+        "ewma_0.5": 0.7376523937357791,
+        "theory_balanced": 0.71748918811698,
+        "theory_stationary": 0.7065376534611368,
+        "tuned_ewma": 0.7356225527607438,
+        "finite_lmmse": 0.7406179896213039,
+        "hmm": 0.7361117782367602,
+        "position_prior": 0.5931227351084213,
+        "memoryless_prior": 0.6890803094751411,
+        "fixed_gain": 0.6146201920254468,
+        "ar1_balanced": 0.7209066504421708,
+        "ar1_stationary": 0.7137141464438644,
+        "kernel_balanced": 0.7189710965588769,
+        "kernel_stationary": 0.7065376534611368,
+        "lag_logistic": 0.7349305210873971,
+        "lag_logistic_position": 0.7338399930263133,
+        "per_step_position": 0.7056623846095001,
+        "cusum": 0.711984956761363,
+        "signed_ar1_two_tap": 0.7331337293391187,
+        "tuned_ewma_position": 0.7204103089592306,
+        "tuned_fixed_gain": 0.7409399889346093,
+        "ewma_position_logistic": 0.732656956875219,
+        "colored_kernel_balanced": 0.7274444818034808,
+        "colored_kernel_stationary": 0.7229951984743281
+      },
+      "position_auc": {
+        "per_step": 0.7112230154682985,
+        "ewma_0.5": 0.7465366309705932,
+        "theory_balanced": 0.7552269250382458,
+        "theory_stationary": 0.7555243923168451,
+        "tuned_ewma": 0.7411822199558049,
+        "finite_lmmse": 0.7533783783783784,
+        "hmm": 0.7479602243753187,
+        "position_prior": 0.5,
+        "memoryless_prior": 0.7112230154682985,
+        "fixed_gain": 0.7555243923168451,
+        "ar1_balanced": 0.7549082100968894,
+        "ar1_stationary": 0.7548019717831038,
+        "kernel_balanced": 0.7552481727010029,
+        "kernel_stationary": 0.7555243923168451,
+        "lag_logistic": 0.7415009348971613,
+        "lag_logistic_position": 0.7481727010028897,
+        "per_step_position": 0.7112230154682985,
+        "cusum": 0.7044025157232704,
+        "signed_ar1_two_tap": 0.7378250892401835,
+        "tuned_ewma_position": 0.755056943736189,
+        "tuned_fixed_gain": 0.7549507054224035,
+        "ewma_position_logistic": 0.7494263131055584,
+        "colored_kernel_balanced": 0.7501912289648138,
+        "colored_kernel_stationary": 0.75131735509094
+      },
+      "seconds": 4.482449531555176,
+      "same_position_pair_fraction": 0.08372693746631016,
+      "cross_position_auc": {
+        "per_step": 0.7127904335315668,
+        "ewma_0.5": 0.7368405724503881,
+        "theory_balanced": 0.7140408000015532,
+        "theory_stationary": 0.70206135726892,
+        "tuned_ewma": 0.7351145230842113,
+        "finite_lmmse": 0.7394519744723317,
+        "hmm": 0.7350290943191812,
+        "position_prior": 0.6016320777246437,
+        "memoryless_prior": 0.6870569596290839,
+        "fixed_gain": 0.601744688369456,
+        "ar1_balanced": 0.7177996656628786,
+        "ar1_stationary": 0.7099596349085232,
+        "kernel_balanced": 0.7156561802857592,
+        "kernel_stationary": 0.70206135726892,
+        "lag_logistic": 0.7343301316962076,
+        "lag_logistic_position": 0.7325303029420501,
+        "per_step_position": 0.7051542668755788,
+        "cusum": 0.7126778228867544,
+        "signed_ar1_two_tap": 0.7327050435977936,
+        "tuned_ewma_position": 0.7172443786901828,
+        "tuned_fixed_gain": 0.7396597216963823,
+        "ewma_position_logistic": 0.7311246114447363,
+        "colored_kernel_balanced": 0.7253659360565693,
+        "colored_kernel_stationary": 0.720407184559139
+      },
+      "colored_kernel_convergence": {
+        "balanced": {
+          "horizon": 524,
+          "prefix_convergence_error": 0.0,
+          "nu_padding": 242,
+          "finite": false
+        },
+        "stationary": {
+          "horizon": 524,
+          "prefix_convergence_error": 0.0,
+          "nu_padding": 242,
+          "finite": false
+        }
+      },
+      "colored_kernel_balanced": [
+        1.0,
+        0.37672241991448835,
+        0.32012761702412196,
+        0.2731202382147325,
+        0.23385860711859843,
+        0.20089657133602018,
+        0.17309060713980098,
+        0.149530336876336,
+        0.12948620572626876,
+        0.11236982087736642,
+        0.09770369655036283,
+        0.0850980305578048,
+        0.07423276994308181,
+        0.06484367885401643,
+        0.05671145247354788,
+        0.04965316234267289,
+        0.043515495886719956,
+        0.038169384144716455,
+        0.0335057092265877,
+        0.029431855919022976
+      ],
+      "colored_kernel_stationary": [
+        1.0,
+        0.41946927975695486,
+        0.3704097002452487,
+        0.327087948169344,
+        0.28883294839955737,
+        0.2550521122777349,
+        0.2252221581290824,
+        0.19888100537307152,
+        0.1756206166692272,
+        0.15508067721914162,
+        0.13694301331400419,
+        0.12092666366822377,
+        0.10678352719168839,
+        0.09429451978252497,
+        0.08326618060719998,
+        0.0735276752975813,
+        0.06492814964301441,
+        0.05733439278481237,
+        0.05062877371489702,
+        0.04470741911394662
+      ]
+    },
+    {
+      "fold": 3,
+      "lambda": 0.10455284552845528,
+      "epsilon": 0.00023223409196470042,
+      "p_first": 0.20162297128589263,
+      "nu": 0.8952149203795801,
+      "D_eff": 0.39523320209133844,
+      "m0": -1.5739566485204224,
+      "m1": 0.7370319412561557,
+      "R": 6.756350723848482,
+      "variance_ratio": 1.2935913221791069,
+      "alpha_ols_raw": 0.46672941205890867,
+      "alpha_ols_clipped": 0.46672941205890867,
+      "residual_lag1_correlation": 0.48586434424123914,
+      "rho_balanced": 0.8177459397810479,
+      "rho_stationary": 0.8936636251769906,
+      "rho_tuned": 0.4,
+      "rho_tuned_position": 0.75,
+      "rho_tuned_fixed_gain": 0.805693428341622,
+      "rho_ar1_balanced": 0.8089673886107162,
+      "rho_ar1_stationary": 0.861978236900488,
+      "kernel_balanced": [
+        1.0,
+        0.7876026802450831,
+        0.6265909750055293,
+        0.5032105511592608,
+        0.4076942093389992,
+        0.3330278148460229,
+        0.2741200768229857,
+        0.22723746046983917,
+        0.18961524115893164,
+        0.1591869176406098,
+        0.13439402933061426,
+        0.11405116854074616,
+        0.09724926473806737,
+        0.08328566353251414,
+        0.07161313935895285,
+        0.061802406458556024,
+        0.05351433555287508,
+        0.046479206585035085,
+        0.040481102456104624,
+        0.03534608754833703,
+        0.030933192852454414,
+        0.027127496847764342,
+        0.02383478180545414,
+        0.020977381984878134,
+        0.01849093912927641,
+        0.016321852720236316
+      ],
+      "kernel_stationary": [
+        1.0,
+        0.8936636268387482,
+        0.7986346779345854,
+        0.7137107628022172,
+        0.637817348799679,
+        0.569994165188996,
+        0.5093830529397227,
+        0.4552171065403067,
+        0.40681097042985137,
+        0.36355216727213174,
+        0.3248933483495005,
+        0.29034536802179944,
+        0.2594710946221924,
+        0.2318798794798885,
+        0.207222614086929,
+        0.18518731286793125,
+        0.16549516566207742,
+        0.14789700996985158,
+        0.13217017832826408,
+        0.1181156809247606,
+        0.10555568780174991,
+        0.09433127879437044,
+        0.08430043273171418,
+        0.07533623045909962,
+        0.06732524894443874,
+        0.06016612614950873
+      ],
+      "cusum_drift": 0.0,
+      "signed_two_tap_b": 0.6919192484133124,
+      "aggregators": {
+        "lag_logistic": {
+          "L": 8,
+          "C": 10,
+          "meta_validation_auc": 0.746517546051682,
+          "standardizer_mean": [
+            -0.5638099599257482,
+            -0.6551459096161939,
+            -0.6555156033477473,
+            -0.60108285723455,
+            -0.5150171583558569,
+            -0.4293534521679921,
+            -0.3508152861928291,
+            -0.2825937776115698
+          ],
+          "standardizer_scale": [
+            2.821631487472839,
+            2.677238210286057,
+            2.5078579605211213,
+            2.326360056905201,
+            2.134874927545936,
+            1.9496887230719189,
+            1.7624080538926519,
+            1.5899300367351077
+          ],
+          "coefficients": [
+            0.7583438506304868,
+            0.36021372875506685,
+            0.15312761686148255,
+            0.05864046028975853,
+            -0.005716930101333164,
+            0.000963088546842424,
+            -0.01442775936960751,
+            -0.021675962822915756
+          ],
+          "intercept": -0.2870886923377493
+        },
+        "lag_logistic_position": {
+          "L": 4,
+          "C": 0.01,
+          "meta_validation_auc": 0.7675663519154274,
+          "standardizer_mean": [
+            -0.5638099599257482,
+            -0.6551459096161939,
+            -0.6555156033477473,
+            -0.60108285723455,
+            0.13275804845668768,
+            0.13275804845668768,
+            0.12379688018586127,
+            0.1113508131430468,
+            0.09674742781281115,
+            0.08264188516428808,
+            0.06720876203119815,
+            0.05592432791237969,
+            0.04563557915698639,
+            0.036508463325589116,
+            0.028045137736475274,
+            0.023398606040491206,
+            0.018752074344507135,
+            0.014935280451377365,
+            0.010454696315964155,
+            0.019083969465648856,
+            4.419681380683704,
+            1.4132556521087785
+          ],
+          "standardizer_scale": [
+            2.821631487472839,
+            2.677238210286057,
+            2.5078579605211213,
+            2.326360056905201,
+            0.3393130546068928,
+            0.3393130546068928,
+            0.32934968140581267,
+            0.31456606548614385,
+            0.29561353660549655,
+            0.27534016049384297,
+            0.25038319499805706,
+            0.22977553712247945,
+            0.20869349072741814,
+            0.1875515807216655,
+            0.16510181097073295,
+            0.15116584030742905,
+            0.13564819959102356,
+            0.12129393162567934,
+            0.1017123180391841,
+            0.13682021625140858,
+            3.8537748742399107,
+            0.7882539274587905
+          ],
+          "coefficients": [
+            0.5566994151620615,
+            0.32331991320461045,
+            0.20175326694385434,
+            0.1438087788944481,
+            -0.19639333752606902,
+            -0.05117055579706899,
+            0.029426283002299915,
+            0.05010071526256242,
+            0.06082201257918321,
+            0.0477594728527148,
+            0.042295625905161095,
+            0.03238704327638559,
+            0.04822527671644903,
+            0.027387114541978907,
+            0.024785266887993502,
+            -0.0023652861331862935,
+            -0.012914906419806116,
+            -0.008399196849957902,
+            -0.029742615203306663,
+            -0.027416493199125307,
+            0.10197928311039868,
+            0.16401726806332637
+          ],
+          "intercept": -0.2847955506157448
+        },
+        "per_step_position": {
+          "L": 1,
+          "C": 0.01,
+          "meta_validation_auc": 0.751719409906196,
+          "standardizer_mean": [
+            -0.5638099599257482,
+            0.13275804845668768,
+            0.13275804845668768,
+            0.12379688018586127,
+            0.1113508131430468,
+            0.09674742781281115,
+            0.08264188516428808,
+            0.06720876203119815,
+            0.05592432791237969,
+            0.04563557915698639,
+            0.036508463325589116,
+            0.028045137736475274,
+            0.023398606040491206,
+            0.018752074344507135,
+            0.014935280451377365,
+            0.010454696315964155,
+            0.019083969465648856,
+            4.419681380683704,
+            1.4132556521087785
+          ],
+          "standardizer_scale": [
+            2.821631487472839,
+            0.3393130546068928,
+            0.3393130546068928,
+            0.32934968140581267,
+            0.31456606548614385,
+            0.29561353660549655,
+            0.27534016049384297,
+            0.25038319499805706,
+            0.22977553712247945,
+            0.20869349072741814,
+            0.1875515807216655,
+            0.16510181097073295,
+            0.15116584030742905,
+            0.13564819959102356,
+            0.12129393162567934,
+            0.1017123180391841,
+            0.13682021625140858,
+            3.8537748742399107,
+            0.7882539274587905
+          ],
+          "coefficients": [
+            0.8016931236801307,
+            -0.12325728506434613,
+            -0.0538019860059359,
+            0.0021915592009769495,
+            -0.0026823327620642537,
+            0.034192868742560424,
+            0.03422498923596813,
+            0.03497644225932281,
+            0.036886416060552624,
+            0.052307744355762145,
+            0.032732018555515635,
+            0.03471279135587164,
+            0.012882440456755174,
+            -0.00045751748812507715,
+            0.002973919420299708,
+            -0.01986920966007944,
+            0.003102863997278003,
+            0.1228430799390411,
+            0.14315192971634422
+          ],
+          "intercept": -0.3127018506438567
+        },
+        "ewma_position_logistic": {
+          "rho": 0.55,
+          "C": 0.01,
+          "center": -0.5638099599257482,
+          "meta_validation_auc": 0.7679425693111287,
+          "standardizer_mean": [
+            -0.24723688175673897,
+            0.13275804845668768,
+            0.13275804845668768,
+            0.12379688018586127,
+            0.1113508131430468,
+            0.09674742781281115,
+            0.08264188516428808,
+            0.06720876203119815,
+            0.05592432791237969,
+            0.04563557915698639,
+            0.036508463325589116,
+            0.028045137736475274,
+            0.023398606040491206,
+            0.018752074344507135,
+            0.014935280451377365,
+            0.010454696315964155,
+            0.019083969465648856,
+            4.419681380683704,
+            1.4132556521087785
+          ],
+          "standardizer_scale": [
+            4.563406347562607,
+            0.3393130546068928,
+            0.3393130546068928,
+            0.32934968140581267,
+            0.31456606548614385,
+            0.29561353660549655,
+            0.27534016049384297,
+            0.25038319499805706,
+            0.22977553712247945,
+            0.20869349072741814,
+            0.1875515807216655,
+            0.16510181097073295,
+            0.15116584030742905,
+            0.13564819959102356,
+            0.12129393162567934,
+            0.1017123180391841,
+            0.13682021625140858,
+            3.8537748742399107,
+            0.7882539274587905
+          ],
+          "coefficients": [
+            0.9202367382544724,
+            -0.16717535967398547,
+            -0.0428791217107326,
+            0.01960257691931544,
+            0.022522854835867103,
+            0.05079432073245569,
+            0.043246805948460254,
+            0.04225741209179313,
+            0.03411473092668902,
+            0.04985527821470385,
+            0.029457277302387855,
+            0.02670928950461856,
+            0.0011235000204721799,
+            -0.009069640254514741,
+            -0.006673003369581091,
+            -0.028931231408213614,
+            -0.022917873404149004,
+            0.09974980773647635,
+            0.1485753013338397
+          ],
+          "intercept": -0.2865725510457393
+        }
+      },
+      "auc": {
+        "per_step": 0.7026516743729859,
+        "ewma_0.5": 0.7154371584699453,
+        "theory_balanced": 0.6872425388818831,
+        "theory_stationary": 0.6727091214796134,
+        "tuned_ewma": 0.7167507356031946,
+        "finite_lmmse": 0.7312386156648452,
+        "hmm": 0.7325802157769371,
+        "position_prior": 0.6604657068796413,
+        "memoryless_prior": 0.720122250245201,
+        "fixed_gain": 0.6782489141095699,
+        "ar1_balanced": 0.6886857222922798,
+        "ar1_stationary": 0.6793820933165196,
+        "kernel_balanced": 0.6891691186773155,
+        "kernel_stationary": 0.6727091214796134,
+        "lag_logistic": 0.7141235813366962,
+        "lag_logistic_position": 0.7368694829760404,
+        "per_step_position": 0.7217721031245622,
+        "cusum": 0.7053550161132127,
+        "signed_ar1_two_tap": 0.7149660221381533,
+        "tuned_ewma_position": 0.6974656718509178,
+        "tuned_fixed_gain": 0.734995446265938,
+        "ewma_position_logistic": 0.7368747372845734,
+        "colored_kernel_balanced": 0.6997495446265938,
+        "colored_kernel_stationary": 0.6926754939050022
+      },
+      "position_auc": {
+        "per_step": 0.684282671502984,
+        "ewma_0.5": 0.7055399734283726,
+        "theory_balanced": 0.7119298171618972,
+        "theory_stationary": 0.7130686011936144,
+        "tuned_ewma": 0.7032624053649381,
+        "finite_lmmse": 0.7114658681119382,
+        "hmm": 0.7073746810350282,
+        "position_prior": 0.5,
+        "memoryless_prior": 0.684282671502984,
+        "fixed_gain": 0.7130686011936144,
+        "ar1_balanced": 0.7118243741959974,
+        "ar1_stationary": 0.7123726776186761,
+        "kernel_balanced": 0.7119087285687172,
+        "kernel_stationary": 0.7130686011936144,
+        "lag_logistic": 0.704548809548915,
+        "lag_logistic_position": 0.7084291106940256,
+        "per_step_position": 0.684282671502984,
+        "cusum": 0.6662202914443578,
+        "signed_ar1_two_tap": 0.7019127354014214,
+        "tuned_ewma_position": 0.7109808304687995,
+        "tuned_fixed_gain": 0.711950905755077,
+        "ewma_position_logistic": 0.7068896433918893,
+        "colored_kernel_balanced": 0.7077964528986271,
+        "colored_kernel_stationary": 0.7095468061325629
+      },
+      "seconds": 4.516503810882568,
+      "same_position_pair_fraction": 0.08305135210872916,
+      "cross_position_auc": {
+        "per_step": 0.7043154213328088,
+        "ewma_0.5": 0.7163335822791338,
+        "theory_balanced": 0.6850065228893248,
+        "theory_stationary": 0.6690536175772289,
+        "tuned_ewma": 0.7179724224081782,
+        "finite_lmmse": 0.7330295048525329,
+        "hmm": 0.7348631721297854,
+        "position_prior": 0.6749996657377361,
+        "memoryless_prior": 0.7233683703855094,
+        "fixed_gain": 0.6750951692417595,
+        "ar1_balanced": 0.6865899709860356,
+        "ar1_stationary": 0.6763940168964799,
+        "kernel_balanced": 0.6871095100479236,
+        "kernel_stationary": 0.6690536175772289,
+        "lag_logistic": 0.7149908030125627,
+        "lag_logistic_position": 0.739445430252836,
+        "per_step_position": 0.7251676564013134,
+        "cusum": 0.7088995895259396,
+        "signed_ar1_two_tap": 0.716148305481328,
+        "tuned_ewma_position": 0.6962415551026567,
+        "tuned_fixed_gain": 0.737082673563293,
+        "ewma_position_logistic": 0.7395905955789519,
+        "colored_kernel_balanced": 0.6990207070697424,
+        "colored_kernel_stationary": 0.6911473981980399
+      },
+      "colored_kernel_convergence": {
+        "balanced": {
+          "horizon": 594,
+          "prefix_convergence_error": 0.0,
+          "nu_padding": 271,
+          "finite": false
+        },
+        "stationary": {
+          "horizon": 594,
+          "prefix_convergence_error": 0.0,
+          "nu_padding": 271,
+          "finite": false
+        }
+      },
+      "colored_kernel_balanced": [
+        1.0,
+        0.3779439287084418,
+        0.3228680453948012,
+        0.27696903944277135,
+        0.23850901879914838,
+        0.2061162474609271,
+        0.17870122709974465,
+        0.15539336045850588,
+        0.13549285084578436,
+        0.11843395206090997,
+        0.10375672608405959,
+        0.09108521582327035,
+        0.08011048289364461,
+        0.07057735554250262,
+        0.062274021288077415,
+        0.05502381212872775,
+        0.048678688250034026,
+        0.043114043959324944,
+        0.03822454784581011,
+        0.03392079565159066,
+        0.030126604674182954,
+        0.026776816816057352,
+        0.023815506669629446,
+        0.02119451350520663,
+        0.018872233367673137,
+        0.01681262091786851
+      ],
+      "colored_kernel_stationary": [
+        1.0,
+        0.4279298814000876,
+        0.38285144534339455,
+        0.34252160359067696,
+        0.3064401358628775,
+        0.2741595154385609,
+        0.24527935837732368,
+        0.21944145746593216,
+        0.19632533929208337,
+        0.17564428933915296,
+        0.15714179580027413,
+        0.14058836800355115,
+        0.1257786899866104,
+        0.11252907391561898,
+        0.10067518176294282,
+        0.09006998698489042,
+        0.08058195091776311,
+        0.0720933912736335,
+        0.06449902249993188,
+        0.05770464989858499,
+        0.05162600130756676,
+        0.04618768185394091,
+        0.04132223881395566,
+        0.036969324981437526,
+        0.033074950167548876,
+        0.029590811548090807
+      ]
+    },
+    {
+      "fold": 4,
+      "lambda": 0.10608041843739784,
+      "epsilon": 0.00022686025408348456,
+      "p_first": 0.2128589263420724,
+      "nu": 0.8936927213085187,
+      "D_eff": 0.33699983574742637,
+      "m0": -1.4181910754401816,
+      "m1": 0.7688242805459387,
+      "R": 7.096496288656758,
+      "variance_ratio": 1.1026612357881453,
+      "alpha_ols_raw": 0.4909395225291362,
+      "alpha_ols_clipped": 0.4909395225291362,
+      "residual_lag1_correlation": 0.5179286016821885,
+      "rho_balanced": 0.8263536785141388,
+      "rho_stationary": 0.8924190763175852,
+      "rho_tuned": 0.4,
+      "rho_tuned_position": 0.6000000000000001,
+      "rho_tuned_fixed_gain": 0.8043234491776668,
+      "rho_ar1_balanced": 0.8103502109164468,
+      "rho_ar1_stationary": 0.8557104463330272,
+      "kernel_balanced": [
+        1.0,
+        0.7974082799040009,
+        0.641821204945564,
+        0.5211049892155176,
+        0.4265318807504612,
+        0.3517563637164576,
+        0.29211746362302654,
+        0.24415792673315828,
+        0.20528928776179978,
+        0.17355615480890632,
+        0.14746868300798327,
+        0.1258823862228278,
+        0.10791113076523458,
+        0.09286360488730026,
+        0.08019654536854261,
+        0.06948002786803914,
+        0.060371513606375986,
+        0.052596301826980156,
+        0.04593270390506256,
+        0.04020072298521861,
+        0.03525335435982107,
+        0.030969858194169204
+      ],
+      "kernel_stationary": [
+        1.0,
+        0.8924190788149835,
+        0.7964118122329837,
+        0.710733095830331,
+        0.6342717746642254,
+        0.5660362328641928,
+        0.5051415335085664,
+        0.4507979420049029,
+        0.4023006841357058,
+        0.3590208059430242,
+        0.3203970169150866,
+        0.2859284106904303,
+        0.25516796887538606,
+        0.22771676372686242,
+        0.20321878451585582,
+        0.18135632047554068,
+        0.16184584045605693,
+        0.14443431584983113,
+        0.12889593909997868,
+        0.11502919523459519,
+        0.10265424844808634,
+        0.09161060983648565
+      ],
+      "cusum_drift": 0.0,
+      "signed_two_tap_b": 0.678853784154867,
+      "aggregators": {
+        "lag_logistic": {
+          "L": 8,
+          "C": 1,
+          "meta_validation_auc": 0.7367629537699921,
+          "standardizer_mean": [
+            -0.44502156296788886,
+            -0.5663763812775856,
+            -0.5998048191465102,
+            -0.5597073402642377,
+            -0.4730529638775267,
+            -0.3923103979634601,
+            -0.3230393754926536,
+            -0.2648235397151232
+          ],
+          "standardizer_scale": [
+            2.870478081436384,
+            2.7343595105260166,
+            2.5538234513300266,
+            2.3497898448091132,
+            2.14107271248757,
+            1.922646488066947,
+            1.7294656458636295,
+            1.5435400351770738
+          ],
+          "coefficients": [
+            0.6844665639591974,
+            0.3000396212023018,
+            0.14964586861801282,
+            0.04975272728179192,
+            -0.007378587920783087,
+            -0.009711774100044236,
+            -0.0019166986934067327,
+            -0.01833922065689292
+          ],
+          "intercept": -0.2531541536137743
+        },
+        "lag_logistic_position": {
+          "L": 4,
+          "C": 0.1,
+          "meta_validation_auc": 0.7506004545188861,
+          "standardizer_mean": [
+            -0.44502156296788886,
+            -0.5663763812775856,
+            -0.5998048191465102,
+            -0.5597073402642377,
+            0.13199142055766375,
+            0.13199142055766375,
+            0.12390694604850684,
+            0.11252268602540835,
+            0.09684870483418578,
+            0.08265962712423693,
+            0.06682065665731728,
+            0.05527140735852169,
+            0.045372050816696916,
+            0.036462629929054614,
+            0.02821316614420063,
+            0.02293350932189408,
+            0.018148820326678767,
+            0.014849034812737172,
+            0.010394324368916021,
+            0.021613595116317438,
+            4.44745091569048,
+            1.416631590791467
+          ],
+          "standardizer_scale": [
+            2.870478081436384,
+            2.7343595105260166,
+            2.5538234513300266,
+            2.3497898448091132,
+            0.3384814403432251,
+            0.3384814403432251,
+            0.3294753629172031,
+            0.31600843525930966,
+            0.2957516410877872,
+            0.2753670517108233,
+            0.24971114612929055,
+            0.22850925339496758,
+            0.20811878296152636,
+            0.18743827396695725,
+            0.16558134979616865,
+            0.1496915611251216,
+            0.1334894776655684,
+            0.12094850548009078,
+            0.10142131131981628,
+            0.14541818188405536,
+            3.908593308677578,
+            0.7895855793741876
+          ],
+          "coefficients": [
+            0.535833003209177,
+            0.2839061281404868,
+            0.18819710086496713,
+            0.11357532334763847,
+            -0.16735396213379056,
+            0.0016793187450780294,
+            0.056331999120589255,
+            0.056798680665684706,
+            0.07055933330185254,
+            0.04143330752144914,
+            0.03412836724560147,
+            0.007862282510031656,
+            0.012164208417690453,
+            -0.00755540492046883,
+            -0.003119981892144533,
+            -0.016222756791620115,
+            -0.01903991473186754,
+            -0.030745792352481507,
+            -0.048403631698022864,
+            -0.06896168173626457,
+            0.19767556502011854,
+            0.12421067720733833
+          ],
+          "intercept": -0.25336014334298146
+        },
+        "per_step_position": {
+          "L": 1,
+          "C": 1,
+          "meta_validation_auc": 0.7358906152203558,
+          "standardizer_mean": [
+            -0.44502156296788886,
+            0.13199142055766375,
+            0.13199142055766375,
+            0.12390694604850684,
+            0.11252268602540835,
+            0.09684870483418578,
+            0.08265962712423693,
+            0.06682065665731728,
+            0.05527140735852169,
+            0.045372050816696916,
+            0.036462629929054614,
+            0.02821316614420063,
+            0.02293350932189408,
+            0.018148820326678767,
+            0.014849034812737172,
+            0.010394324368916021,
+            0.021613595116317438,
+            4.44745091569048,
+            1.416631590791467
+          ],
+          "standardizer_scale": [
+            2.870478081436384,
+            0.3384814403432251,
+            0.3384814403432251,
+            0.3294753629172031,
+            0.31600843525930966,
+            0.2957516410877872,
+            0.2753670517108233,
+            0.24971114612929055,
+            0.22850925339496758,
+            0.20811878296152636,
+            0.18743827396695725,
+            0.16558134979616865,
+            0.1496915611251216,
+            0.1334894776655684,
+            0.12094850548009078,
+            0.10142131131981628,
+            0.14541818188405536,
+            3.908593308677578,
+            0.7895855793741876
+          ],
+          "coefficients": [
+            0.7916985907961183,
+            0.03703836426155643,
+            0.12325239718385538,
+            0.11681487584567446,
+            0.06965259001696952,
+            0.06652405299066506,
+            0.02814301759508103,
+            0.005134227769145761,
+            -0.034622182507202295,
+            -0.05623013601927548,
+            -0.08421028739374364,
+            -0.08476356795386229,
+            -0.10333203869157234,
+            -0.11522910188725878,
+            -0.1283964338032371,
+            -0.13648799603676037,
+            -0.23246556863776321,
+            0.7205842066523439,
+            0.001394614100587419
+          ],
+          "intercept": -0.2759532274157647
+        },
+        "ewma_position_logistic": {
+          "rho": 0.55,
+          "C": 0.1,
+          "center": -0.44502156296788886,
+          "meta_validation_auc": 0.750554495868896,
+          "standardizer_mean": [
+            -0.27207118742381664,
+            0.13199142055766375,
+            0.13199142055766375,
+            0.12390694604850684,
+            0.11252268602540835,
+            0.09684870483418578,
+            0.08265962712423693,
+            0.06682065665731728,
+            0.05527140735852169,
+            0.045372050816696916,
+            0.036462629929054614,
+            0.02821316614420063,
+            0.02293350932189408,
+            0.018148820326678767,
+            0.014849034812737172,
+            0.010394324368916021,
+            0.021613595116317438,
+            4.44745091569048,
+            1.416631590791467
+          ],
+          "standardizer_scale": [
+            4.649598417501886,
+            0.3384814403432251,
+            0.3384814403432251,
+            0.3294753629172031,
+            0.31600843525930966,
+            0.2957516410877872,
+            0.2753670517108233,
+            0.24971114612929055,
+            0.22850925339496758,
+            0.20811878296152636,
+            0.18743827396695725,
+            0.16558134979616865,
+            0.1496915611251216,
+            0.1334894776655684,
+            0.12094850548009078,
+            0.10142131131981628,
+            0.14541818188405536,
+            3.908593308677578,
+            0.7895855793741876
+          ],
+          "coefficients": [
+            0.8915901865007066,
+            -0.14772885770632616,
+            0.009156454473525628,
+            0.046589451382693006,
+            0.03557325651123302,
+            0.06347626141209381,
+            0.04107663019903648,
+            0.036785684065404944,
+            0.011066148492170056,
+            0.013877979449738597,
+            -0.0067281812579683895,
+            -0.0007790732639985235,
+            -0.013613266463043462,
+            -0.017249834239978605,
+            -0.030437418467657948,
+            -0.04846639648036089,
+            -0.06909047914131361,
+            0.19389293803619054,
+            0.1134527665714641
+          ],
+          "intercept": -0.2530242773374975
+        }
+      },
+      "auc": {
+        "per_step": 0.7552455637940476,
+        "ewma_0.5": 0.775309313442555,
+        "theory_balanced": 0.744918157735056,
+        "theory_stationary": 0.7288808477260282,
+        "tuned_ewma": 0.7751576166585268,
+        "finite_lmmse": 0.7926027468217675,
+        "hmm": 0.7992274563779249,
+        "position_prior": 0.6816855732658468,
+        "memoryless_prior": 0.7658837632642188,
+        "fixed_gain": 0.7035262102443428,
+        "ar1_balanced": 0.7483257854933475,
+        "ar1_stationary": 0.7383840962571594,
+        "kernel_balanced": 0.7474692536518226,
+        "kernel_stationary": 0.7288808477260282,
+        "lag_logistic": 0.7748301736003197,
+        "lag_logistic_position": 0.7994198522991312,
+        "per_step_position": 0.7762990424602998,
+        "cusum": 0.7748949222276488,
+        "signed_ar1_two_tap": 0.773355754857997,
+        "tuned_ewma_position": 0.7716796903905637,
+        "tuned_fixed_gain": 0.7945063564652429,
+        "ewma_position_logistic": 0.7990813094762391,
+        "colored_kernel_balanced": 0.757462741789874,
+        "colored_kernel_stationary": 0.7517704124672558
+      },
+      "position_auc": {
+        "per_step": 0.7339843479465337,
+        "ewma_0.5": 0.766627421104878,
+        "theory_balanced": 0.7716600872636609,
+        "theory_stationary": 0.7702056929150218,
+        "tuned_ewma": 0.7616640118198398,
+        "finite_lmmse": 0.7722372278782003,
+        "hmm": 0.7748689890804996,
+        "position_prior": 0.5,
+        "memoryless_prior": 0.7339843479465337,
+        "fixed_gain": 0.7701941501027311,
+        "ar1_balanced": 0.7716831728882425,
+        "ar1_stationary": 0.7706674054066532,
+        "kernel_balanced": 0.7715215735161715,
+        "kernel_stationary": 0.7702056929150218,
+        "lag_logistic": 0.7639956599025787,
+        "lag_logistic_position": 0.7687974698155459,
+        "per_step_position": 0.7339843479465337,
+        "cusum": 0.7439573377657732,
+        "signed_ar1_two_tap": 0.7594708774845903,
+        "tuned_ewma_position": 0.7697439804233903,
+        "tuned_fixed_gain": 0.7718909435094766,
+        "ewma_position_logistic": 0.7679663873306092,
+        "colored_kernel_balanced": 0.766627421104878,
+        "colored_kernel_stationary": 0.7676662742110488
+      },
+      "seconds": 4.436328887939453,
+      "same_position_pair_fraction": 0.08013475114327576,
+      "cross_position_auc": {
+        "per_step": 0.7570977505606001,
+        "ewma_0.5": 0.7760656430058223,
+        "theory_balanced": 0.7425885144851025,
+        "theory_stationary": 0.7252808028397036,
+        "tuned_ewma": 0.7763331221655756,
+        "finite_lmmse": 0.7943769042806722,
+        "hmm": 0.8013494625277787,
+        "position_prior": 0.6975132482628938,
+        "memoryless_prior": 0.7686627047573079,
+        "fixed_gain": 0.6977183826560881,
+        "ar1_balanced": 0.7462909891701106,
+        "ar1_stationary": 0.7355717115649543,
+        "kernel_balanced": 0.7453739177652419,
+        "kernel_stationary": 0.7252808028397036,
+        "lag_logistic": 0.7757740303880459,
+        "lag_logistic_position": 0.8020875441189778,
+        "per_step_position": 0.779985318813036,
+        "cusum": 0.7775900731042665,
+        "signed_ar1_two_tap": 0.7745653463654006,
+        "tuned_ewma_position": 0.7718483212163263,
+        "tuned_fixed_gain": 0.7964765151286615,
+        "ewma_position_logistic": 0.8017919092581978,
+        "colored_kernel_balanced": 0.7566643538769395,
+        "colored_kernel_stationary": 0.7503856325479905
+      },
+      "colored_kernel_convergence": {
+        "balanced": {
+          "horizon": 578,
+          "prefix_convergence_error": 0.0,
+          "nu_padding": 267,
+          "finite": false
+        },
+        "stationary": {
+          "horizon": 578,
+          "prefix_convergence_error": 0.0,
+          "nu_padding": 267,
+          "finite": false
+        }
+      },
+      "colored_kernel_balanced": [
+        1.0,
+        0.36065874341614024,
+        0.31032618579262444,
+        0.26795647739662243,
+        0.23211725290808988,
+        0.2016643314256906,
+        0.17567832241877862,
+        0.15341619938558507,
+        0.13427409330235532,
+        0.11775854577576557,
+        0.10346417708224499,
+        0.09105624535009216,
+        0.08025695499870814,
+        0.07083465401244225,
+        0.06259526826336943,
+        0.05537547660203224,
+        0.04903724695793943,
+        0.04346344145676115,
+        0.03855426499756089,
+        0.03422438226824258,
+        0.03040056679670731,
+        0.027019775281932702
+      ],
+      "colored_kernel_stationary": [
+        1.0,
+        0.40232684050377693,
+        0.3593850335673318,
+        0.321026561863152,
+        0.2867622293524585,
+        0.25615505366888053,
+        0.2288146931633017,
+        0.20439246877047454,
+        0.18257691720992011,
+        0.1630898188098667,
+        0.1456826492959863,
+        0.1301334102936252,
+        0.1162437981220564,
+        0.1038366747736216,
+        0.0927538088244644,
+        0.08285385746607943,
+        0.07401056392197213,
+        0.06611114726059501,
+        0.059054864069405084,
+        0.05275172364668057,
+        0.047121340325587645,
+        0.042091908293873846
+      ]
+    }
+  ],
+  "simultaneous_bands": {
+    "family": "Final unified family: 24 methods x 2 metrics x 3 references (per_step, tuned_ewma, tuned_ewma_position) across 6 settings. Max-t within each setting, Bonferroni across settings; no independence assumption.",
+    "critical_values": {
+      "1": 3.1394941210523992,
+      "2": 3.4080841304048106,
+      "4": 3.5564459611380057,
+      "6": 3.7252915580250887
+    },
+    "interpretation": "Exploratory bootstrap bands conditional on fixed fitted models and existing samples; not confirmatory post-selection inference. Final manuscript uses only six-setting bands."
+  },
+  "metric_definition": "Unweighted mean over five outer folds. Pooled AUROC compares all steps within a fold; within-position AUROC combines positions weighted by n_positive*n_negative. Bootstrap resamples whole problems within fixed outer folds; paired resamples across methods and metrics. Models are not refitted in bootstrap.",
+  "protocol": "Probe StandardScaler + logistic C=.01, 5 outer problem folds, 3 inner problem folds. Train OOF raw scores fit all working-model parameters. AR1 OLS residual slope clipped to [0,1-1e-6]. Infinite stationary kernels truncated only by available history and applied to same LLR zero-start stream as EWMA. Lag logistic grid L={1,2,4,8}, C={.01,.1,1,10}; 3 grouped meta-validation folds, each meta-training raw score cross-fitted in 2 further grouped folds; choose mean meta-validation pooled AUROC. Final aggregators fit outer-train 3-fold OOF raw scores. Position features: indicators t=0..14 and t>=15, t and log(1+t). CUSUM drift grid {0,.1,.25,.5,1,2,4} times sqrt(2D), tuned on outer-train OOF pooled AUROC; continuous CUSUM score evaluates current-state discrimination, not detection delay/optimal stopping.",
+  "method_names": [
+    "per_step",
+    "ewma_0.5",
+    "theory_balanced",
+    "theory_stationary",
+    "tuned_ewma",
+    "finite_lmmse",
+    "hmm",
+    "position_prior",
+    "memoryless_prior",
+    "fixed_gain",
+    "ar1_balanced",
+    "ar1_stationary",
+    "kernel_balanced",
+    "kernel_stationary",
+    "lag_logistic",
+    "lag_logistic_position",
+    "per_step_position",
+    "cusum",
+    "signed_ar1_two_tap",
+    "tuned_ewma_position",
+    "tuned_fixed_gain",
+    "ewma_position_logistic",
+    "colored_kernel_balanced",
+    "colored_kernel_stationary"
+  ],
+  "method_protocol": {
+    "tuned_ewma_position": "Same 21-value rho grid as tuned_ewma, selected by train OOF within-position AUROC",
+    "tuned_fixed_gain": "Finite-start fixed-gain recursion; rho selected from 21 equally spaced points in [0,nu] by train OOF pooled AUROC",
+    "ewma_position_logistic": "Joint rho grid {0,.05,...,.95,.98} and C {.01,.1,1,10}; same strictly nested meta-validation as lag aggregator. One EWMA of raw scores centered by meta-training raw-score mean plus same 18 position features. Final mean uses outer-train OOF scores.",
+    "signed_ar1_two_tap": "llr_t+b*llr_(t-1), zero start; b=2(nu-alpha)/(c_w D+2(1-alpha nu)), w=.5; train fitted alpha identical to AR1 baseline",
+    "kernel_centering": "Theorem2 optimal coefficient direction applied to uncentered Gaussian working LLR, exactly as existing EWMA. Pre-trace LLRs set to zero; no position-dependent stationary centering. This makes stationary kernel equal stationary exponential for every trace.",
+    "residual_alpha": "No-intercept OLS of adjacent class-mean-centered train OOF residuals, only same-problem pairs. Clip to [0,1-1e-6]; diagnostic correlation and unclipped slope retained. Single slope is a working AR1 fit, not proof residual assumptions hold.",
+    "full_colored_kernels": "Full AR1 balanced and stationary Fisher direction from O(L) auxiliary ratio recursion; constant-innovation remote fixed point, nu^padding <=1e-13, doubled-horizon prefix check <=1e-12. Same zero-start LLR convention and alpha fit as AR1 exponential."
+  },
+  "extension_seconds": 54.78054213523865,
+  "mean_parameter_diagnostics": {
+    "setting": "general7b",
+    "D_eff": 0.3499087410600897,
+    "alpha_ols_clipped": 0.4688359644800134,
+    "nu": 0.8910801342949275,
+    "rho_balanced": 0.8215823413513524,
+    "rho_ar1_balanced": 0.806924856153935,
+    "rho_tuned": 0.42000000000000004,
+    "rho_tuned_position": 0.74,
+    "nu_minus_alpha": 0.4222441698149141,
+    "alpha_ge_nu_folds": 0,
+    "rho_ar1_minus_pooled_tuned": 0.386924856153935
+  }
+}

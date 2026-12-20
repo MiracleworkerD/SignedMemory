@@ -1,0 +1,83 @@
+[
+ {
+  "model": "qwen",
+  "point": {
+   "current": {
+    "snr": 2.471179037417381,
+    "auc": 0.9551291642777568
+   },
+   "classical": {
+    "snr": 2.454868673661674,
+    "auc": 0.9542670591470777
+   },
+   "fisher_signed": {
+    "snr": 2.4731854688773685,
+    "auc": 0.9553784266290035
+   }
+  },
+  "selected": [
+   {
+    "tau": 0.4,
+    "a": 0.5
+   },
+   {
+    "tau": 0.0,
+    "a": -0.0
+   },
+   {
+    "tau": 0.0,
+    "a": -0.0
+   },
+   {
+    "tau": 0.5,
+    "a": 0.6
+   },
+   {
+    "tau": 0.4,
+    "a": 0.5
+   }
+  ],
+  "contrasts": [
+   {
+    "left": "fisher_signed",
+    "right": "classical",
+    "metric": "snr",
+    "difference": 0.018316795215694626,
+    "simultaneous95": [
+     0.009421535292146217,
+     0.027212055139243033
+    ]
+   },
+   {
+    "left": "fisher_signed",
+    "right": "classical",
+    "metric": "auc",
+    "difference": 0.0011113674819258623,
+    "simultaneous95": [
+     0.0004488728397912488,
+     0.0017738621240604758
+    ]
+   },
+   {
+    "left": "classical",
+    "right": "current",
+    "metric": "snr",
+    "difference": -0.016310363755707158,
+    "simultaneous95": [
+     -0.02550381169046658,
+     -0.007116915820947733
+    ]
+   },
+   {
+    "left": "classical",
+    "right": "current",
+    "metric": "auc",
+    "difference": -0.0008621051306791916,
+    "simultaneous95": [
+     -0.001521929260026069,
+     -0.00020228100133231415
+    ]
+   }
+  ]
+ }
+]

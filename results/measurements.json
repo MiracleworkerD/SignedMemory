@@ -1,0 +1,637 @@
+{
+  "schema_version": 1,
+  "prm800k": {
+    "source_file": "data/prm800k/phase2_train.jsonl",
+    "audit": {
+      "input_rows": 97782,
+      "included_rows": 77031,
+      "rating_1": 406670,
+      "rating_0": 37308,
+      "rating_-1": 64957,
+      "null_choice_original_negative_retained": 64110,
+      "stop_unrated_or_invalid": 2207,
+      "empty_observed_prefix": 1109,
+      "excluded_qc_or_screening_rows": 20751,
+      "stop_conflicting_duplicate_ratings": 179,
+      "stop_no_exact_match": 14
+    },
+    "finish_reasons": {
+      "found_error": 64181,
+      "solution": 9802,
+      "give_up": 2811,
+      "bad_problem": 237
+    },
+    "primary_neutral_clean": {
+      "n_problem_clusters": 10806,
+      "counts": {
+        "n00": 374175,
+        "n01": 58838,
+        "n10": 0,
+        "n11": 0,
+        "initial0": 69803,
+        "initial1": 6119,
+        "steps0": 443978,
+        "steps1": 64957,
+        "episodes": 75922
+      },
+      "estimates": {
+        "lambda": 0.13588044700736468,
+        "epsilon": null,
+        "initial_error_probability": 0.08059587471352177,
+        "pooled_error_probability": 0.12763319480876734
+      },
+      "ci95": {
+        "lambda": [
+          0.13445576772170137,
+          0.13735400375490783
+        ],
+        "initial_error_probability": [
+          0.0777021551264203,
+          0.08343223276286185
+        ],
+        "pooled_error_probability": [
+          0.12635462116350124,
+          0.1289684701756338
+        ]
+      },
+      "bootstrap": {
+        "unit": "exact problem text",
+        "replicates": 2000,
+        "seed": 20260912,
+        "interval": "percentile",
+        "valid_replicates": {
+          "lambda": 2000,
+          "initial_error_probability": 2000,
+          "pooled_error_probability": 2000
+        }
+      },
+      "observed_epsilon_ratio_not_population_estimate": null
+    },
+    "sensitivity_neutral_error": {
+      "n_problem_clusters": 10806,
+      "counts": {
+        "n00": 329371,
+        "n01": 66763,
+        "n10": 16129,
+        "n11": 20750,
+        "initial0": 61170,
+        "initial1": 14752,
+        "steps0": 406670,
+        "steps1": 102265,
+        "episodes": 75922
+      },
+      "estimates": {
+        "lambda": 0.16853640434802364,
+        "epsilon": null,
+        "initial_error_probability": 0.19430468112009694,
+        "pooled_error_probability": 0.20093921620639177
+      },
+      "ci95": {
+        "lambda": [
+          0.1668665103272708,
+          0.17029788586867042
+        ],
+        "initial_error_probability": [
+          0.19035191141959065,
+          0.19828002597915584
+        ],
+        "pooled_error_probability": [
+          0.1985865257368111,
+          0.20327009344061006
+        ]
+      },
+      "bootstrap": {
+        "unit": "exact problem text",
+        "replicates": 2000,
+        "seed": 20260912,
+        "interval": "percentile",
+        "valid_replicates": {
+          "lambda": 2000,
+          "epsilon": 2000,
+          "initial_error_probability": 2000,
+          "pooled_error_probability": 2000
+        }
+      },
+      "observed_epsilon_ratio_not_population_estimate": 0.4373491689037121
+    },
+    "sensitivity_censor_at_neutral": {
+      "n_problem_clusters": 10693,
+      "counts": {
+        "n00": 280438,
+        "n01": 42548,
+        "n10": 0,
+        "n11": 0,
+        "initial0": 61170,
+        "initial1": 6119,
+        "steps0": 341608,
+        "steps1": 48667,
+        "episodes": 67289
+      },
+      "estimates": {
+        "lambda": 0.13173326398048213,
+        "epsilon": null,
+        "initial_error_probability": 0.09093611140008025,
+        "pooled_error_probability": 0.12469925052847351
+      },
+      "ci95": {
+        "lambda": [
+          0.13021566185366532,
+          0.13327215917112534
+        ],
+        "initial_error_probability": [
+          0.08789267371333007,
+          0.09414649262723788
+        ],
+        "pooled_error_probability": [
+          0.12328334021222082,
+          0.12616479936094435
+        ]
+      },
+      "bootstrap": {
+        "unit": "exact problem text",
+        "replicates": 2000,
+        "seed": 20260912,
+        "interval": "percentile",
+        "valid_replicates": {
+          "lambda": 2000,
+          "initial_error_probability": 2000,
+          "pooled_error_probability": 2000
+        }
+      },
+      "observed_epsilon_ratio_not_population_estimate": null
+    },
+    "interpretation": "Observed adjacent-label hazard in selected, annotated original-model prefixes; not an unconditional model error rate. Recovery is structurally censored. Cluster intervals quantify sampling variation, not selection or annotation bias."
+  },
+  "math_shepherd": {
+    "source_file": "data/math_shepherd/shard0.parquet",
+    "audit": {
+      "all": {
+        "input_rows": 329763,
+        "included_rows": 329536,
+        "multi_step_rows": 325880,
+        "rows_with_label_recovery": 6562,
+        "excluded_step_number_label_count_mismatch": 193,
+        "excluded_marker_label_text_mismatch": 33,
+        "excluded_empty_problem": 1
+      },
+      "GSM8K": {
+        "input_rows": 172283,
+        "included_rows": 172185,
+        "multi_step_rows": 171637,
+        "rows_with_label_recovery": 6546,
+        "excluded_step_number_label_count_mismatch": 96,
+        "excluded_marker_label_text_mismatch": 2
+      },
+      "MATH": {
+        "input_rows": 157480,
+        "included_rows": 157351,
+        "multi_step_rows": 154243,
+        "rows_with_label_recovery": 16,
+        "excluded_step_number_label_count_mismatch": 97,
+        "excluded_marker_label_text_mismatch": 31,
+        "excluded_empty_problem": 1
+      }
+    },
+    "summaries": {
+      "all": {
+        "n_problem_clusters": 44772,
+        "counts": {
+          "n00": 663833,
+          "n01": 140628,
+          "n10": 6804,
+          "n11": 674627,
+          "initial0": 241271,
+          "initial1": 88265,
+          "steps0": 911908,
+          "steps1": 903520,
+          "episodes": 329536
+        },
+        "estimates": {
+          "lambda": 0.17481021454116483,
+          "epsilon": 0.009984870074886526,
+          "initial_error_probability": 0.2678463051077879,
+          "pooled_error_probability": 0.49768980097255305
+        },
+        "ci95": {
+          "lambda": [
+            0.1728711638775796,
+            0.1768028745504087
+          ],
+          "epsilon": [
+            0.009571862890148303,
+            0.010405469896253933
+          ],
+          "initial_error_probability": [
+            0.26382076896358303,
+            0.2718234504218799
+          ],
+          "pooled_error_probability": [
+            0.4942747764117809,
+            0.5012064563955642
+          ]
+        },
+        "bootstrap": {
+          "unit": "exact problem text",
+          "replicates": 2000,
+          "seed": 20260912,
+          "interval": "percentile",
+          "valid_replicates": {
+            "lambda": 2000,
+            "epsilon": 2000,
+            "initial_error_probability": 2000,
+            "pooled_error_probability": 2000
+          }
+        }
+      },
+      "GSM8K": {
+        "n_problem_clusters": 7481,
+        "counts": {
+          "n00": 160342,
+          "n01": 77280,
+          "n10": 6788,
+          "n11": 196790,
+          "initial0": 121184,
+          "initial1": 51001,
+          "steps0": 288314,
+          "steps1": 325071,
+          "episodes": 172185
+        },
+        "estimates": {
+          "lambda": 0.3252224120662228,
+          "epsilon": 0.033343485052412344,
+          "initial_error_probability": 0.2961988558817551,
+          "pooled_error_probability": 0.5299624216438289
+        },
+        "ci95": {
+          "lambda": [
+            0.32001287242762405,
+            0.3306285988201057
+          ],
+          "epsilon": [
+            0.03214232113449472,
+            0.03454665387465998
+          ],
+          "initial_error_probability": [
+            0.28971897274377423,
+            0.3024511244910185
+          ],
+          "pooled_error_probability": [
+            0.5236015598124696,
+            0.5361771739309242
+          ]
+        },
+        "bootstrap": {
+          "unit": "exact problem text",
+          "replicates": 2000,
+          "seed": 20260912,
+          "interval": "percentile",
+          "valid_replicates": {
+            "lambda": 2000,
+            "epsilon": 2000,
+            "initial_error_probability": 2000,
+            "pooled_error_probability": 2000
+          }
+        }
+      },
+      "MATH": {
+        "n_problem_clusters": 37291,
+        "counts": {
+          "n00": 503491,
+          "n01": 63348,
+          "n10": 16,
+          "n11": 477837,
+          "initial0": 120087,
+          "initial1": 37264,
+          "steps0": 623594,
+          "steps1": 578449,
+          "episodes": 157351
+        },
+        "estimates": {
+          "lambda": 0.11175660108073016,
+          "epsilon": 3.348310045139405e-05,
+          "initial_error_probability": 0.2368208654536673,
+          "pooled_error_probability": 0.4812215536382642
+        },
+        "ci95": {
+          "lambda": [
+            0.11079024476996184,
+            0.11264799403559722
+          ],
+          "epsilon": [
+            1.8758490609185892e-05,
+            5.0568788725473673e-05
+          ],
+          "initial_error_probability": [
+            0.23288265764200186,
+            0.24122163895573961
+          ],
+          "pooled_error_probability": [
+            0.47702883544419167,
+            0.48544705165319696
+          ]
+        },
+        "bootstrap": {
+          "unit": "exact problem text",
+          "replicates": 2000,
+          "seed": 20260912,
+          "interval": "percentile",
+          "valid_replicates": {
+            "lambda": 2000,
+            "epsilon": 2000,
+            "initial_error_probability": 2000,
+            "pooled_error_probability": 2000
+          }
+        }
+      }
+    },
+    "by_position_counts_0_1": {
+      "all": {
+        "1": [
+          241271,
+          88265
+        ],
+        "2": [
+          188834,
+          137046
+        ],
+        "3": [
+          133385,
+          140731
+        ],
+        "4": [
+          90773,
+          115144
+        ],
+        "5": [
+          62949,
+          89770
+        ],
+        "6": [
+          45953,
+          69292
+        ],
+        "7": [
+          35333,
+          54962
+        ],
+        "8": [
+          27517,
+          44381
+        ],
+        "9": [
+          21523,
+          36235
+        ],
+        "10": [
+          16927,
+          29324
+        ],
+        "11": [
+          13293,
+          23252
+        ],
+        "12": [
+          10131,
+          18594
+        ],
+        "13": [
+          7758,
+          14662
+        ],
+        "14": [
+          5734,
+          11339
+        ],
+        "15": [
+          4124,
+          8622
+        ],
+        "16": [
+          2868,
+          6424
+        ],
+        "17": [
+          1901,
+          4719
+        ],
+        "18": [
+          1091,
+          3366
+        ],
+        "19": [
+          492,
+          2270
+        ],
+        "20": [
+          41,
+          1429
+        ],
+        "21": [
+          5,
+          1056
+        ],
+        "22": [
+          3,
+          788
+        ],
+        "23": [
+          1,
+          603
+        ],
+        "24": [
+          1,
+          461
+        ],
+        "25": [
+          0,
+          312
+        ],
+        "26": [
+          0,
+          212
+        ],
+        "27": [
+          0,
+          133
+        ],
+        "28": [
+          0,
+          81
+        ],
+        "29": [
+          0,
+          41
+        ],
+        "30": [
+          0,
+          6
+        ]
+      },
+      "GSM8K": {
+        "1": [
+          121184,
+          51001
+        ],
+        "2": [
+          86200,
+          85437
+        ],
+        "3": [
+          47523,
+          79946
+        ],
+        "4": [
+          21205,
+          52097
+        ],
+        "5": [
+          7916,
+          29198
+        ],
+        "6": [
+          2706,
+          14577
+        ],
+        "7": [
+          1062,
+          7107
+        ],
+        "8": [
+          363,
+          3459
+        ],
+        "9": [
+          124,
+          1628
+        ],
+        "10": [
+          31,
+          621
+        ]
+      },
+      "MATH": {
+        "1": [
+          120087,
+          37264
+        ],
+        "2": [
+          102634,
+          51609
+        ],
+        "3": [
+          85862,
+          60785
+        ],
+        "4": [
+          69568,
+          63047
+        ],
+        "5": [
+          55033,
+          60572
+        ],
+        "6": [
+          43247,
+          54715
+        ],
+        "7": [
+          34271,
+          47855
+        ],
+        "8": [
+          27154,
+          40922
+        ],
+        "9": [
+          21399,
+          34607
+        ],
+        "10": [
+          16896,
+          28703
+        ],
+        "11": [
+          13293,
+          23252
+        ],
+        "12": [
+          10131,
+          18594
+        ],
+        "13": [
+          7758,
+          14662
+        ],
+        "14": [
+          5734,
+          11339
+        ],
+        "15": [
+          4124,
+          8622
+        ],
+        "16": [
+          2868,
+          6424
+        ],
+        "17": [
+          1901,
+          4719
+        ],
+        "18": [
+          1091,
+          3366
+        ],
+        "19": [
+          492,
+          2270
+        ],
+        "20": [
+          41,
+          1429
+        ],
+        "21": [
+          5,
+          1056
+        ],
+        "22": [
+          3,
+          788
+        ],
+        "23": [
+          1,
+          603
+        ],
+        "24": [
+          1,
+          461
+        ],
+        "25": [
+          0,
+          312
+        ],
+        "26": [
+          0,
+          212
+        ],
+        "27": [
+          0,
+          133
+        ],
+        "28": [
+          0,
+          81
+        ],
+        "29": [
+          0,
+          41
+        ],
+        "30": [
+          0,
+          6
+        ]
+      }
+    },
+    "interpretation": "Adjacent transitions of automatic rollout-success proxy labels in local shard 0. These are not latent logical error/recovery probabilities. Exact problem text clusters all repeated solutions within each task. Pooled estimates mix MATH and GSM8K, heterogeneous positions and problem lengths; position counts condition on observed survival."
+  }
+}

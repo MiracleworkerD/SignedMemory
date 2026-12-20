@@ -1,0 +1,14 @@
+{
+  "model": "Qwen/Qwen2.5-Math-1.5B-Instruct",
+  "task": "GSM8K",
+  "n_problems": 1000,
+  "n_steps": 3558,
+  "layer": -6,
+  "token": "last nonpadding",
+  "input": "problem plus current step",
+  "max_input_tokens": 1348,
+  "seconds": 15.610061883926392,
+  "dtype": "bfloat16",
+  "batch_size": 12,
+  "cuda_peak_gib": 6.873713970184326
+}

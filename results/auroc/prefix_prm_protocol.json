@@ -1,0 +1,29 @@
+{
+  "model": "Qwen/Qwen2.5-Math-PRM-7B",
+  "format": "official chat template and <extra_0> step separators",
+  "input": "problem and full causal reasoning prefix",
+  "score": "error logit minus correct logit at separator",
+  "dtype": "bfloat16",
+  "batch_size": 1,
+  "max_context": 4096,
+  "excluded": [],
+  "lengths": {
+    "math": {
+      "n": 1000,
+      "max": 2082,
+      "median": 294.5
+    },
+    "gsm": {
+      "n": 1000,
+      "max": 1394,
+      "median": 207.0
+    }
+  },
+  "prefix_causality_check_max_abs_logit_difference": 0.0078125,
+  "seconds": 80.7904257774353,
+  "cuda_peak_gib": 13.577401161193848,
+  "n_scored": {
+    "math": 7538,
+    "gsm": 3558
+  }
+}

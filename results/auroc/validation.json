@@ -1,0 +1,54 @@
+{
+  "tests": {
+    "test_finite_kernel_independent_covariance_inverse": "passed",
+    "test_stationary_kernel_and_alpha_zero_identities": "passed",
+    "test_zero_start_and_no_cross_problem_history": "passed",
+    "test_cluster_weighted_position_matches_explicit_resampling": "passed",
+    "test_signed_two_tap_matches_colored_covariance_inverse": "passed",
+    "test_full_colored_kernel_covariance_and_white_limit": "passed",
+    "test_colored_stationary_matches_arma_identity": "passed"
+  },
+  "settings": {
+    "general7b": {
+      "original_baseline_max_score_difference": 0.0,
+      "stationary_kernel_vs_closed_form_EWMA_max_score_difference": 8.526512829121202e-14,
+      "stationary_kernel_vs_numerically_optimized_original_EWMA_max_score_difference": 3.025858093863576e-06,
+      "stationary_kernel_vs_original_AUROC_difference": 0.0,
+      "colored_prefix_max_convergence_error": 0.0,
+      "colored_prefix_max_horizon": 594
+    },
+    "math1p5b": {
+      "original_baseline_max_score_difference": 0.0,
+      "stationary_kernel_vs_closed_form_EWMA_max_score_difference": 6.927791673660977e-14,
+      "stationary_kernel_vs_numerically_optimized_original_EWMA_max_score_difference": 3.101868941257635e-06,
+      "stationary_kernel_vs_original_AUROC_difference": 0.0,
+      "colored_prefix_max_convergence_error": 0.0,
+      "colored_prefix_max_horizon": 594
+    },
+    "gsm_general7b": {
+      "original_baseline_max_score_difference": 0.0,
+      "stationary_kernel_vs_closed_form_EWMA_max_score_difference": 1.7763568394002505e-15,
+      "stationary_kernel_vs_numerically_optimized_original_EWMA_max_score_difference": 4.3078625822090544e-07,
+      "stationary_kernel_vs_original_AUROC_difference": 0.0,
+      "colored_prefix_max_convergence_error": 0.0,
+      "colored_prefix_max_horizon": 164
+    },
+    "gsm_math1p5b": {
+      "original_baseline_max_score_difference": 0.0,
+      "stationary_kernel_vs_closed_form_EWMA_max_score_difference": 1.7763568394002505e-15,
+      "stationary_kernel_vs_numerically_optimized_original_EWMA_max_score_difference": 4.096870442893419e-07,
+      "stationary_kernel_vs_original_AUROC_difference": 0.0,
+      "colored_prefix_max_convergence_error": 0.0,
+      "colored_prefix_max_horizon": 164
+    },
+    "prefix_prm_math": {
+      "colored_prefix_max_convergence_error": 0.0,
+      "colored_prefix_max_horizon": 594
+    },
+    "prefix_prm_gsm": {
+      "colored_prefix_max_convergence_error": 0.0,
+      "colored_prefix_max_horizon": 164
+    }
+  },
+  "note": "Closed-form stationary identity is accurate to floating-point precision. Original baseline uses scalar numerical optimization; its tiny score discrepancy is optimization tolerance and does not alter AUROC."
+}

@@ -1,0 +1,13 @@
+{
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "n_problems": 1000,
+  "n_steps": 7538,
+  "layer": -6,
+  "token": "last nonpadding",
+  "input": "problem plus current step",
+  "max_input_tokens": 1953,
+  "seconds": 107.13837575912476,
+  "dtype": "bfloat16",
+  "batch_size": 4,
+  "cuda_peak_gib": 19.809338092803955
+}

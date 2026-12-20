@@ -1,0 +1,953 @@
+{
+  "design": "Pseudocount sensitivity diagnostic; probes, observations, splits and moment calibration held fixed; all pseudocount settings reported",
+  "results": {
+    "math1p5b": {
+      "folds": [
+        {
+          "pseudocount": 0.1,
+          "fold": 0,
+          "lambda": 0.10898529797847205,
+          "epsilon": 4.642094513044286e-05,
+          "p_first": 0.20257435641089724,
+          "auc": {
+            "finite_lmmse": 0.7733393193003221,
+            "hmm": 0.7692715826420562,
+            "position_prior": 0.6580040201210118,
+            "theory_balanced": 0.7301230184238541,
+            "theory_stationary": 0.719139109111254
+          }
+        },
+        {
+          "pseudocount": 0.1,
+          "fold": 1,
+          "lambda": 0.10728403862355002,
+          "epsilon": 4.557469692826543e-05,
+          "p_first": 0.2088227943014246,
+          "auc": {
+            "finite_lmmse": 0.7761706685641616,
+            "hmm": 0.7852373887240356,
+            "position_prior": 0.6954946481559983,
+            "theory_balanced": 0.7208600799370193,
+            "theory_stationary": 0.7046985708229879
+          }
+        },
+        {
+          "pseudocount": 0.1,
+          "fold": 2,
+          "lambda": 0.11624930824571114,
+          "epsilon": 4.3607186464329326e-05,
+          "p_first": 0.2050737315671082,
+          "auc": {
+            "finite_lmmse": 0.7342811854555935,
+            "hmm": 0.7373748694657479,
+            "position_prior": 0.5931227351084213,
+            "theory_balanced": 0.7286364129632298,
+            "theory_stationary": 0.721637820153599
+          }
+        },
+        {
+          "pseudocount": 0.1,
+          "fold": 3,
+          "lambda": 0.10444993819530286,
+          "epsilon": 4.646408326363722e-05,
+          "p_first": 0.2013246688327918,
+          "auc": {
+            "finite_lmmse": 0.7299390500210172,
+            "hmm": 0.7271385035729299,
+            "position_prior": 0.6604657068796413,
+            "theory_balanced": 0.6783890290037831,
+            "theory_stationary": 0.6565451169959367
+          }
+        },
+        {
+          "pseudocount": 0.1,
+          "fold": 4,
+          "lambda": 0.10597737231050947,
+          "epsilon": 4.538852578068265e-05,
+          "p_first": 0.21257185703574105,
+          "auc": {
+            "finite_lmmse": 0.7530931344255503,
+            "hmm": 0.7553149373233288,
+            "position_prior": 0.6816855732658468,
+            "theory_balanced": 0.7027002027557017,
+            "theory_stationary": 0.6862318518847401
+          }
+        },
+        {
+          "pseudocount": 0.5,
+          "fold": 0,
+          "lambda": 0.10908792650918635,
+          "epsilon": 0.0002320185614849188,
+          "p_first": 0.20287141073657927,
+          "auc": {
+            "finite_lmmse": 0.7733274153886966,
+            "hmm": 0.7692222664367512,
+            "position_prior": 0.6580040201210118,
+            "theory_balanced": 0.7302046452464279,
+            "theory_stationary": 0.7192632499039184
+          }
+        },
+        {
+          "pseudocount": 0.5,
+          "fold": 1,
+          "lambda": 0.10738581146744412,
+          "epsilon": 0.00022779043280182233,
+          "p_first": 0.2091136079900125,
+          "auc": {
+            "finite_lmmse": 0.7761801308060317,
+            "hmm": 0.7852165717919215,
+            "position_prior": 0.6954946481559983,
+            "theory_balanced": 0.7209509174589718,
+            "theory_stationary": 0.704935126869739
+          }
+        },
+        {
+          "pseudocount": 0.5,
+          "fold": 2,
+          "lambda": 0.1163554633471646,
+          "epsilon": 0.00021795989537925023,
+          "p_first": 0.20536828963795256,
+          "auc": {
+            "finite_lmmse": 0.7343292185023297,
+            "hmm": 0.7374033334934436,
+            "position_prior": 0.5931227351084213,
+            "theory_balanced": 0.7286702139961182,
+            "theory_stationary": 0.7217801402920766
+          }
+        },
+        {
+          "pseudocount": 0.5,
+          "fold": 3,
+          "lambda": 0.10455284552845528,
+          "epsilon": 0.00023223409196470042,
+          "p_first": 0.20162297128589263,
+          "auc": {
+            "finite_lmmse": 0.7299250385315958,
+            "hmm": 0.7271770351688385,
+            "position_prior": 0.6604657068796413,
+            "theory_balanced": 0.6785151324085751,
+            "theory_stationary": 0.6570285133809723
+          }
+        },
+        {
+          "pseudocount": 0.5,
+          "fold": 4,
+          "lambda": 0.10608041843739784,
+          "epsilon": 0.00022686025408348456,
+          "p_first": 0.2128589263420724,
+          "auc": {
+            "finite_lmmse": 0.7530912844647695,
+            "hmm": 0.7553297370095755,
+            "position_prior": 0.6816855732658468,
+            "theory_balanced": 0.7028056505202089,
+            "theory_stationary": 0.6865888943154406
+          }
+        },
+        {
+          "pseudocount": 1.0,
+          "fold": 0,
+          "lambda": 0.10921613643817644,
+          "epsilon": 0.00046382189239332097,
+          "p_first": 0.20324189526184538,
+          "auc": {
+            "finite_lmmse": 0.7733206131534822,
+            "hmm": 0.7692018597311077,
+            "position_prior": 0.6580040201210118,
+            "theory_balanced": 0.7303202832450744,
+            "theory_stationary": 0.7195438421065161
+          }
+        },
+        {
+          "pseudocount": 1.0,
+          "fold": 1,
+          "lambda": 0.10751295336787564,
+          "epsilon": 0.0004553734061930783,
+          "p_first": 0.20947630922693267,
+          "auc": {
+            "finite_lmmse": 0.7761858081511537,
+            "hmm": 0.7851825077211894,
+            "position_prior": 0.6954946481559983,
+            "theory_balanced": 0.7211060982256404,
+            "theory_stationary": 0.705404454066493
+          }
+        },
+        {
+          "pseudocount": 1.0,
+          "fold": 2,
+          "lambda": 0.11648807466297961,
+          "epsilon": 0.00043572984749455336,
+          "p_first": 0.2057356608478803,
+          "auc": {
+            "finite_lmmse": 0.7343416715144465,
+            "hmm": 0.7374264605159461,
+            "position_prior": 0.5931227351084213,
+            "theory_balanced": 0.7287342580584332,
+            "theory_stationary": 0.7219811674876758
+          }
+        },
+        {
+          "pseudocount": 1.0,
+          "fold": 3,
+          "lambda": 0.1046814044213264,
+          "epsilon": 0.00046425255338904364,
+          "p_first": 0.20199501246882792,
+          "auc": {
+            "finite_lmmse": 0.729925038531596,
+            "hmm": 0.7271927980944375,
+            "position_prior": 0.6604657068796413,
+            "theory_balanced": 0.678672761664565,
+            "theory_stationary": 0.6576204988090235
+          }
+        },
+        {
+          "pseudocount": 1.0,
+          "fold": 4,
+          "lambda": 0.10620915032679738,
+          "epsilon": 0.00045351473922902497,
+          "p_first": 0.21321695760598502,
+          "auc": {
+            "finite_lmmse": 0.7530912844647695,
+            "hmm": 0.7553408367742604,
+            "position_prior": 0.6816855732658468,
+            "theory_balanced": 0.7029443975787714,
+            "theory_stationary": 0.6870513845106485
+          }
+        }
+      ],
+      "mean_auc": {
+        "0.1": {
+          "finite_lmmse": 0.7533646715533291,
+          "hmm": 0.7548674563456196,
+          "position_prior": 0.6577545367061839,
+          "theory_balanced": 0.7121417486167176,
+          "theory_stationary": 0.6976504937937035
+        },
+        "0.5": {
+          "finite_lmmse": 0.7533706175386847,
+          "hmm": 0.7548697887801061,
+          "position_prior": 0.6577545367061839,
+          "theory_balanced": 0.7122293119260604,
+          "theory_stationary": 0.6979191849524294
+        },
+        "1.0": {
+          "finite_lmmse": 0.7533728831630896,
+          "hmm": 0.7548688925673882,
+          "position_prior": 0.6577545367061839,
+          "theory_balanced": 0.7123555597544968,
+          "theory_stationary": 0.6983202693960714
+        }
+      }
+    },
+    "general7b": {
+      "folds": [
+        {
+          "pseudocount": 0.1,
+          "fold": 0,
+          "lambda": 0.10898529797847205,
+          "epsilon": 4.642094513044286e-05,
+          "p_first": 0.20257435641089724,
+          "auc": {
+            "finite_lmmse": 0.7972287693736162,
+            "hmm": 0.7995976477870629,
+            "position_prior": 0.6580040201210118,
+            "theory_balanced": 0.778741994619432,
+            "theory_stationary": 0.7686695848255737
+          }
+        },
+        {
+          "pseudocount": 0.1,
+          "fold": 1,
+          "lambda": 0.10728403862355002,
+          "epsilon": 4.557469692826543e-05,
+          "p_first": 0.2088227943014246,
+          "auc": {
+            "finite_lmmse": 0.792103191424938,
+            "hmm": 0.7935641615696725,
+            "position_prior": 0.6954946481559983,
+            "theory_balanced": 0.741400714588506,
+            "theory_stationary": 0.7231102010537153
+          }
+        },
+        {
+          "pseudocount": 0.1,
+          "fold": 2,
+          "lambda": 0.11624930824571114,
+          "epsilon": 4.3607186464329326e-05,
+          "p_first": 0.2050737315671082,
+          "auc": {
+            "finite_lmmse": 0.7405681775728368,
+            "hmm": 0.7360850932107955,
+            "position_prior": 0.5931227351084213,
+            "theory_balanced": 0.717373553004467,
+            "theory_stationary": 0.7062939302239941
+          }
+        },
+        {
+          "pseudocount": 0.1,
+          "fold": 3,
+          "lambda": 0.10444993819530286,
+          "epsilon": 4.646408326363722e-05,
+          "p_first": 0.2013246688327918,
+          "auc": {
+            "finite_lmmse": 0.7311913268880481,
+            "hmm": 0.7324926439680538,
+            "position_prior": 0.6604657068796413,
+            "theory_balanced": 0.6871321984026902,
+            "theory_stationary": 0.6723973658399887
+          }
+        },
+        {
+          "pseudocount": 0.1,
+          "fold": 4,
+          "lambda": 0.10597737231050947,
+          "epsilon": 4.538852578068265e-05,
+          "p_first": 0.21257185703574105,
+          "auc": {
+            "finite_lmmse": 0.7925990469002058,
+            "hmm": 0.7991442081427873,
+            "position_prior": 0.6816855732658468,
+            "theory_balanced": 0.7448108600097678,
+            "theory_stationary": 0.7284960558836151
+          }
+        },
+        {
+          "pseudocount": 0.5,
+          "fold": 0,
+          "lambda": 0.10908792650918635,
+          "epsilon": 0.0002320185614849188,
+          "p_first": 0.20287141073657927,
+          "auc": {
+            "finite_lmmse": 0.797261079990885,
+            "hmm": 0.7996163539339027,
+            "position_prior": 0.6580040201210118,
+            "theory_balanced": 0.7788151186479877,
+            "theory_stationary": 0.7689093636168844
+          }
+        },
+        {
+          "pseudocount": 0.5,
+          "fold": 1,
+          "lambda": 0.10738581146744412,
+          "epsilon": 0.00022779043280182233,
+          "p_first": 0.2091136079900125,
+          "auc": {
+            "finite_lmmse": 0.7921088687700599,
+            "hmm": 0.7935698389147945,
+            "position_prior": 0.6954946481559983,
+            "theory_balanced": 0.7415369708714346,
+            "theory_stationary": 0.7235151850057531
+          }
+        },
+        {
+          "pseudocount": 0.5,
+          "fold": 2,
+          "lambda": 0.1163554633471646,
+          "epsilon": 0.00021795989537925023,
+          "p_first": 0.20536828963795256,
+          "auc": {
+            "finite_lmmse": 0.7406179896213039,
+            "hmm": 0.7361117782367602,
+            "position_prior": 0.5931227351084213,
+            "theory_balanced": 0.71748918811698,
+            "theory_stationary": 0.7065376534611368
+          }
+        },
+        {
+          "pseudocount": 0.5,
+          "fold": 3,
+          "lambda": 0.10455284552845528,
+          "epsilon": 0.00023223409196470042,
+          "p_first": 0.20162297128589263,
+          "auc": {
+            "finite_lmmse": 0.7312386156648452,
+            "hmm": 0.7325802157769371,
+            "position_prior": 0.6604657068796413,
+            "theory_balanced": 0.6872425388818831,
+            "theory_stationary": 0.6727091214796134
+          }
+        },
+        {
+          "pseudocount": 0.5,
+          "fold": 4,
+          "lambda": 0.10608041843739784,
+          "epsilon": 0.00022686025408348456,
+          "p_first": 0.2128589263420724,
+          "auc": {
+            "finite_lmmse": 0.7926027468217675,
+            "hmm": 0.7992274563779249,
+            "position_prior": 0.6816855732658468,
+            "theory_balanced": 0.744918157735056,
+            "theory_stationary": 0.7288808477260282
+          }
+        },
+        {
+          "pseudocount": 1.0,
+          "fold": 0,
+          "lambda": 0.10921613643817644,
+          "epsilon": 0.00046382189239332097,
+          "p_first": 0.20324189526184538,
+          "auc": {
+            "finite_lmmse": 0.797301893402172,
+            "hmm": 0.799655466786386,
+            "position_prior": 0.6580040201210118,
+            "theory_balanced": 0.7789018471469724,
+            "theory_stationary": 0.76913723849657
+          }
+        },
+        {
+          "pseudocount": 1.0,
+          "fold": 1,
+          "lambda": 0.10751295336787564,
+          "epsilon": 0.0004553734061930783,
+          "p_first": 0.20947630922693267,
+          "auc": {
+            "finite_lmmse": 0.7921088687700599,
+            "hmm": 0.7935717313631685,
+            "position_prior": 0.6954946481559983,
+            "theory_balanced": 0.7416410555320052,
+            "theory_stationary": 0.7240583176890933
+          }
+        },
+        {
+          "pseudocount": 1.0,
+          "fold": 2,
+          "lambda": 0.11648807466297961,
+          "epsilon": 0.00043572984749455336,
+          "p_first": 0.2057356608478803,
+          "auc": {
+            "finite_lmmse": 0.7406375586403446,
+            "hmm": 0.736117115241953,
+            "position_prior": 0.5931227351084213,
+            "theory_balanced": 0.7175959282208381,
+            "theory_stationary": 0.7067778186948176
+          }
+        },
+        {
+          "pseudocount": 1.0,
+          "fold": 3,
+          "lambda": 0.1046814044213264,
+          "epsilon": 0.00046425255338904364,
+          "p_first": 0.20199501246882792,
+          "auc": {
+            "finite_lmmse": 0.7312543785904442,
+            "hmm": 0.7326520246602213,
+            "position_prior": 0.6604657068796413,
+            "theory_balanced": 0.687352879361076,
+            "theory_stationary": 0.6731259632898977
+          }
+        },
+        {
+          "pseudocount": 1.0,
+          "fold": 4,
+          "lambda": 0.10620915032679738,
+          "epsilon": 0.00045351473922902497,
+          "p_first": 0.21321695760598502,
+          "auc": {
+            "finite_lmmse": 0.7926471458805073,
+            "hmm": 0.7992441060249522,
+            "position_prior": 0.6816855732658468,
+            "theory_balanced": 0.7450754044014267,
+            "theory_stationary": 0.7293599875682635
+          }
+        }
+      ],
+      "mean_auc": {
+        "0.1": {
+          "finite_lmmse": 0.770738102431929,
+          "hmm": 0.7721767509356743,
+          "position_prior": 0.6577545367061839,
+          "theory_balanced": 0.7338918641249726,
+          "theory_stationary": 0.7197934275653773
+        },
+        "0.5": {
+          "finite_lmmse": 0.7707658601737724,
+          "hmm": 0.7722211286480639,
+          "position_prior": 0.6577545367061839,
+          "theory_balanced": 0.7340003948506683,
+          "theory_stationary": 0.7201104342578832
+        },
+        "1.0": {
+          "finite_lmmse": 0.7707899690567056,
+          "hmm": 0.7722480888153361,
+          "position_prior": 0.6577545367061839,
+          "theory_balanced": 0.7341134229324637,
+          "theory_stationary": 0.7204918651477283
+        }
+      }
+    },
+    "gsm_math1p5b": {
+      "folds": [
+        {
+          "pseudocount": 0.1,
+          "fold": 0,
+          "lambda": 0.30173648406731113,
+          "epsilon": 0.03554553264604811,
+          "p_first": 0.2950512371907023,
+          "auc": {
+            "finite_lmmse": 0.7482850377169641,
+            "hmm": 0.7472841344628078,
+            "position_prior": 0.6944885221622765,
+            "theory_balanced": 0.7077199749367316,
+            "theory_stationary": 0.7057344432780803
+          }
+        },
+        {
+          "pseudocount": 0.1,
+          "fold": 1,
+          "lambda": 0.31405344795365353,
+          "epsilon": 0.037362864831297866,
+          "p_first": 0.31504623844038987,
+          "auc": {
+            "finite_lmmse": 0.7625928540733009,
+            "hmm": 0.7617947694763337,
+            "position_prior": 0.7010712750936214,
+            "theory_balanced": 0.7308382957824299,
+            "theory_stationary": 0.7290272576585426
+          }
+        },
+        {
+          "pseudocount": 0.1,
+          "fold": 2,
+          "lambda": 0.3178777178963018,
+          "epsilon": 0.03812166050143855,
+          "p_first": 0.30254936265933513,
+          "auc": {
+            "finite_lmmse": 0.7625025872912254,
+            "hmm": 0.7633305204833855,
+            "position_prior": 0.6470258092250863,
+            "theory_balanced": 0.7483640358558759,
+            "theory_stationary": 0.7470186444186158
+          }
+        },
+        {
+          "pseudocount": 0.1,
+          "fold": 3,
+          "lambda": 0.30996068152031453,
+          "epsilon": 0.032456689626382804,
+          "p_first": 0.3087978005498625,
+          "auc": {
+            "finite_lmmse": 0.7690738596032429,
+            "hmm": 0.7697762169835992,
+            "position_prior": 0.6826988455934546,
+            "theory_balanced": 0.7564388986438526,
+            "theory_stationary": 0.7549295774647888
+          }
+        },
+        {
+          "pseudocount": 0.1,
+          "fold": 4,
+          "lambda": 0.3048142805625676,
+          "epsilon": 0.03640323584318606,
+          "p_first": 0.3087978005498625,
+          "auc": {
+            "finite_lmmse": 0.7929210670689892,
+            "hmm": 0.7910094637223974,
+            "position_prior": 0.7231518310245508,
+            "theory_balanced": 0.753137429707859,
+            "theory_stationary": 0.7504371828281443
+          }
+        },
+        {
+          "pseudocount": 0.5,
+          "fold": 0,
+          "lambda": 0.3018783542039356,
+          "epsilon": 0.03594420600858369,
+          "p_first": 0.29525593008739076,
+          "auc": {
+            "finite_lmmse": 0.7482606254424725,
+            "hmm": 0.7472841344628078,
+            "position_prior": 0.6944885221622765,
+            "theory_balanced": 0.7077199749367314,
+            "theory_stationary": 0.7058158175263856
+          }
+        },
+        {
+          "pseudocount": 0.5,
+          "fold": 1,
+          "lambda": 0.3141923436041083,
+          "epsilon": 0.037745604963805586,
+          "p_first": 0.315230961298377,
+          "auc": {
+            "finite_lmmse": 0.762592854073301,
+            "hmm": 0.7617640739149119,
+            "position_prior": 0.7010712750936214,
+            "theory_balanced": 0.7308382957824298,
+            "theory_stationary": 0.7290195837681872
+          }
+        },
+        {
+          "pseudocount": 0.5,
+          "fold": 2,
+          "lambda": 0.3180129990714949,
+          "epsilon": 0.038501026694045176,
+          "p_first": 0.30274656679151063,
+          "auc": {
+            "finite_lmmse": 0.762510548187304,
+            "hmm": 0.7633225595873072,
+            "position_prior": 0.6470258092250863,
+            "theory_balanced": 0.7483879185441114,
+            "theory_stationary": 0.7470345662107727
+          }
+        },
+        {
+          "pseudocount": 0.5,
+          "fold": 3,
+          "lambda": 0.3101028999064546,
+          "epsilon": 0.032846715328467155,
+          "p_first": 0.3089887640449438,
+          "auc": {
+            "finite_lmmse": 0.7691112190383682,
+            "hmm": 0.7697986326446744,
+            "position_prior": 0.6826988455934546,
+            "theory_balanced": 0.7564986737400531,
+            "theory_stationary": 0.754959465012889
+          }
+        },
+        {
+          "pseudocount": 0.5,
+          "fold": 4,
+          "lambda": 0.30495495495495495,
+          "epsilon": 0.03678756476683938,
+          "p_first": 0.3089887640449438,
+          "auc": {
+            "finite_lmmse": 0.7929124948566726,
+            "hmm": 0.7910266081470306,
+            "position_prior": 0.7231518310245508,
+            "theory_balanced": 0.7532402962556577,
+            "theory_stationary": 0.7505143327389934
+          }
+        },
+        {
+          "pseudocount": 1.0,
+          "fold": 0,
+          "lambda": 0.30205540661304736,
+          "epsilon": 0.03644158628081458,
+          "p_first": 0.2955112219451372,
+          "auc": {
+            "finite_lmmse": 0.7482199383183198,
+            "hmm": 0.7473004093124691,
+            "position_prior": 0.6944885221622765,
+            "theory_balanced": 0.707728112361562,
+            "theory_stationary": 0.7059134666243521
+          }
+        },
+        {
+          "pseudocount": 1.0,
+          "fold": 1,
+          "lambda": 0.314365671641791,
+          "epsilon": 0.038223140495867766,
+          "p_first": 0.31546134663341646,
+          "auc": {
+            "finite_lmmse": 0.7625391368408129,
+            "hmm": 0.7617487261342011,
+            "position_prior": 0.7010712750936214,
+            "theory_balanced": 0.730892013014918,
+            "theory_stationary": 0.729050279329609
+          }
+        },
+        {
+          "pseudocount": 1.0,
+          "fold": 2,
+          "lambda": 0.3181818181818182,
+          "epsilon": 0.038974358974358976,
+          "p_first": 0.3029925187032419,
+          "auc": {
+            "finite_lmmse": 0.7625025872912254,
+            "hmm": 0.7633066377951503,
+            "position_prior": 0.6470258092250863,
+            "theory_balanced": 0.7483640358558759,
+            "theory_stationary": 0.7470186444186158
+          }
+        },
+        {
+          "pseudocount": 1.0,
+          "fold": 3,
+          "lambda": 0.3102803738317757,
+          "epsilon": 0.03333333333333333,
+          "p_first": 0.3092269326683292,
+          "auc": {
+            "finite_lmmse": 0.7691635222475437,
+            "hmm": 0.7697986326446744,
+            "position_prior": 0.6826988455934546,
+            "theory_balanced": 0.7565061456270781,
+            "theory_stationary": 0.7550715433182651
+          }
+        },
+        {
+          "pseudocount": 1.0,
+          "fold": 4,
+          "lambda": 0.3051305130513051,
+          "epsilon": 0.037267080745341616,
+          "p_first": 0.3092269326683292,
+          "auc": {
+            "finite_lmmse": 0.7929467837059387,
+            "hmm": 0.791000891510081,
+            "position_prior": 0.7231518310245508,
+            "theory_balanced": 0.7532917295295569,
+            "theory_stationary": 0.7505314771636264
+          }
+        }
+      ],
+      "mean_auc": {
+        "0.1": {
+          "finite_lmmse": 0.7670750811507445,
+          "hmm": 0.7666390210257047,
+          "position_prior": 0.6896872566197979,
+          "theory_balanced": 0.7392997269853498,
+          "theory_stationary": 0.7374294211296343
+        },
+        "0.5": {
+          "finite_lmmse": 0.7670775483196236,
+          "hmm": 0.7666392017513464,
+          "position_prior": 0.6896872566197979,
+          "theory_balanced": 0.7393370318517967,
+          "theory_stationary": 0.7374687530514455
+        },
+        "1.0": {
+          "finite_lmmse": 0.7670743936807682,
+          "hmm": 0.7666310594793153,
+          "position_prior": 0.6896872566197979,
+          "theory_balanced": 0.7393564072777983,
+          "theory_stationary": 0.7375170821708936
+        }
+      }
+    },
+    "gsm_general7b": {
+      "folds": [
+        {
+          "pseudocount": 0.1,
+          "fold": 0,
+          "lambda": 0.30173648406731113,
+          "epsilon": 0.03554553264604811,
+          "p_first": 0.2950512371907023,
+          "auc": {
+            "finite_lmmse": 0.7804197283727591,
+            "hmm": 0.7759929692649464,
+            "position_prior": 0.6944885221622765,
+            "theory_balanced": 0.747406195835266,
+            "theory_stationary": 0.7454776261504286
+          }
+        },
+        {
+          "pseudocount": 0.1,
+          "fold": 1,
+          "lambda": 0.31405344795365353,
+          "epsilon": 0.037362864831297866,
+          "p_first": 0.31504623844038987,
+          "auc": {
+            "finite_lmmse": 0.7548652464853584,
+            "hmm": 0.75548683160415,
+            "position_prior": 0.7010712750936214,
+            "theory_balanced": 0.709266989993247,
+            "theory_stationary": 0.7071950395972741
+          }
+        },
+        {
+          "pseudocount": 0.1,
+          "fold": 2,
+          "lambda": 0.3178777178963018,
+          "epsilon": 0.03812166050143855,
+          "p_first": 0.30254936265933513,
+          "auc": {
+            "finite_lmmse": 0.7597481172480774,
+            "hmm": 0.7563249319343386,
+            "position_prior": 0.6470258092250863,
+            "theory_balanced": 0.7469231136656742,
+            "theory_stationary": 0.7448453197891955
+          }
+        },
+        {
+          "pseudocount": 0.1,
+          "fold": 3,
+          "lambda": 0.30996068152031453,
+          "epsilon": 0.032456689626382804,
+          "p_first": 0.3087978005498625,
+          "auc": {
+            "finite_lmmse": 0.7808495535547503,
+            "hmm": 0.7834796577875742,
+            "position_prior": 0.6826988455934546,
+            "theory_balanced": 0.7576269286808384,
+            "theory_stationary": 0.7552658123809167
+          }
+        },
+        {
+          "pseudocount": 0.1,
+          "fold": 4,
+          "lambda": 0.3048142805625676,
+          "epsilon": 0.03640323584318606,
+          "p_first": 0.3087978005498625,
+          "auc": {
+            "finite_lmmse": 0.7996588259498012,
+            "hmm": 0.7983644218900013,
+            "position_prior": 0.7231518310245508,
+            "theory_balanced": 0.7650013715539707,
+            "theory_stationary": 0.7636983952818543
+          }
+        },
+        {
+          "pseudocount": 0.5,
+          "fold": 0,
+          "lambda": 0.3018783542039356,
+          "epsilon": 0.03594420600858369,
+          "p_first": 0.29525593008739076,
+          "auc": {
+            "finite_lmmse": 0.7804604154969118,
+            "hmm": 0.7760255189642685,
+            "position_prior": 0.6944885221622765,
+            "theory_balanced": 0.7474468829594187,
+            "theory_stationary": 0.7455427255490729
+          }
+        },
+        {
+          "pseudocount": 0.5,
+          "fold": 1,
+          "lambda": 0.3141923436041083,
+          "epsilon": 0.037745604963805586,
+          "p_first": 0.315230961298377,
+          "auc": {
+            "finite_lmmse": 0.7548115292528701,
+            "hmm": 0.7554407882620172,
+            "position_prior": 0.7010712750936214,
+            "theory_balanced": 0.7093437288968015,
+            "theory_stationary": 0.707225735158696
+          }
+        },
+        {
+          "pseudocount": 0.5,
+          "fold": 2,
+          "lambda": 0.3180129990714949,
+          "epsilon": 0.038501026694045176,
+          "p_first": 0.30274656679151063,
+          "auc": {
+            "finite_lmmse": 0.7597560781441559,
+            "hmm": 0.7562930883500247,
+            "position_prior": 0.6470258092250863,
+            "theory_balanced": 0.746986800834302,
+            "theory_stationary": 0.7448214371009602
+          }
+        },
+        {
+          "pseudocount": 0.5,
+          "fold": 3,
+          "lambda": 0.3101028999064546,
+          "epsilon": 0.032846715328467155,
+          "p_first": 0.3089887640449438,
+          "auc": {
+            "finite_lmmse": 0.7809018567639257,
+            "hmm": 0.7834871296745993,
+            "position_prior": 0.6826988455934546,
+            "theory_balanced": 0.7576418724548886,
+            "theory_stationary": 0.7552882280419919
+          }
+        },
+        {
+          "pseudocount": 0.5,
+          "fold": 4,
+          "lambda": 0.30495495495495495,
+          "epsilon": 0.03678756476683938,
+          "p_first": 0.3089887640449438,
+          "auc": {
+            "finite_lmmse": 0.7996073926759019,
+            "hmm": 0.7983558496776848,
+            "position_prior": 0.7231518310245508,
+            "theory_balanced": 0.7650270881909202,
+            "theory_stationary": 0.7638269784666027
+          }
+        },
+        {
+          "pseudocount": 1.0,
+          "fold": 0,
+          "lambda": 0.30205540661304736,
+          "epsilon": 0.03644158628081458,
+          "p_first": 0.2955112219451372,
+          "auc": {
+            "finite_lmmse": 0.7804360032224201,
+            "hmm": 0.7760255189642685,
+            "position_prior": 0.6944885221622765,
+            "theory_balanced": 0.7475038449332324,
+            "theory_stationary": 0.7455590003987338
+          }
+        },
+        {
+          "pseudocount": 1.0,
+          "fold": 1,
+          "lambda": 0.314365671641791,
+          "epsilon": 0.038223140495867766,
+          "p_first": 0.31546134663341646,
+          "auc": {
+            "finite_lmmse": 0.75481152925287,
+            "hmm": 0.7554331143716618,
+            "position_prior": 0.7010712750936214,
+            "theory_balanced": 0.709351402787157,
+            "theory_stationary": 0.7072641046104733
+          }
+        },
+        {
+          "pseudocount": 1.0,
+          "fold": 2,
+          "lambda": 0.3181818181818182,
+          "epsilon": 0.038974358974358976,
+          "p_first": 0.3029925187032419,
+          "auc": {
+            "finite_lmmse": 0.7597560781441559,
+            "hmm": 0.7562930883500247,
+            "position_prior": 0.6470258092250863,
+            "theory_balanced": 0.7469868008343018,
+            "theory_stationary": 0.7448532806852739
+          }
+        },
+        {
+          "pseudocount": 1.0,
+          "fold": 3,
+          "lambda": 0.3102803738317757,
+          "epsilon": 0.03333333333333333,
+          "p_first": 0.3092269326683292,
+          "auc": {
+            "finite_lmmse": 0.7808644973288004,
+            "hmm": 0.7834796577875743,
+            "position_prior": 0.6826988455934546,
+            "theory_balanced": 0.757694175664064,
+            "theory_stationary": 0.7553106437030672
+          }
+        },
+        {
+          "pseudocount": 1.0,
+          "fold": 4,
+          "lambda": 0.3051305130513051,
+          "epsilon": 0.037267080745341616,
+          "p_first": 0.3092269326683292,
+          "auc": {
+            "finite_lmmse": 0.7996159648882184,
+            "hmm": 0.7983472774653683,
+            "position_prior": 0.7231518310245508,
+            "theory_balanced": 0.7649585104923879,
+            "theory_stationary": 0.7637926896173365
+          }
+        }
+      ],
+      "mean_auc": {
+        "0.1": {
+          "finite_lmmse": 0.7751082943221492,
+          "hmm": 0.7739297624962023,
+          "position_prior": 0.6896872566197979,
+          "theory_balanced": 0.7452449199457991,
+          "theory_stationary": 0.7432964386399339
+        },
+        "0.5": {
+          "finite_lmmse": 0.7751074544667531,
+          "hmm": 0.7739204749857189,
+          "position_prior": 0.6896872566197979,
+          "theory_balanced": 0.7452892746672661,
+          "theory_stationary": 0.7433410208634648
+        },
+        "1.0": {
+          "finite_lmmse": 0.775096814567293,
+          "hmm": 0.7739157313877796,
+          "position_prior": 0.6896872566197979,
+          "theory_balanced": 0.7452989469422286,
+          "theory_stationary": 0.7433559438029771
+        }
+      }
+    }
+  }
+}

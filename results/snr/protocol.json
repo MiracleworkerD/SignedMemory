@@ -1,0 +1,35 @@
+{
+  "snr": "Signed class-mean gap divided by sqrt(mean of two unbiased ddof=1 class variances); no test sign reversal.",
+  "position_snr": "Average per-position signed SNR weighted by eligible positive-negative pair counts. Training-only >=80/class position eligibility, fixed in bootstrap. Not SNR of pooled position residuals.",
+  "undefined": "Fewer than two observations per class -> undefined. Exactly constant non-discriminating scores ->0. Nonzero mean gap with zero class variance ->undefined, not capped; retained as missing and audited. Primary bootstrap is conditional on jointly defined statistics: remove any class-support-undefined draw across the full contrast family, never by contrast magnitude.",
+  "snr_tuning": "EWMA rho grid 0,.05,...,.95,.98, selected only on outer-training cross-fitted raw scores; distinct pooled and within-position SNR objectives.",
+  "uncertainty": "20000 paired problem resamples within fixed outer folds. Five prespecified contrasts x two SNR metrics x six settings, max-t within setting and Bonferroni across settings. AUROC uses a separate uncertainty family.",
+  "contrasts": [
+    [
+      "colored_minus_per_step",
+      "colored_kernel_balanced",
+      "per_step"
+    ],
+    [
+      "colored_minus_white",
+      "colored_kernel_balanced",
+      "kernel_balanced"
+    ],
+    [
+      "colored_minus_snr_tuned",
+      "colored_kernel_balanced",
+      "matched_snr_tuned"
+    ],
+    [
+      "finite_minus_colored",
+      "finite_colored_fisher",
+      "colored_kernel_balanced"
+    ],
+    [
+      "finite_minus_snr_tuned",
+      "finite_colored_fisher",
+      "matched_snr_tuned"
+    ]
+  ],
+  "diagnostics": "Lags0..5 residual covariance/correlation vs fitted R*alpha^lag and alpha^lag; historical conditional observation mean gap vs train delta*nu^lag; train/test class-centered residual means by observed transitions and positions. Counts and class support retained. Descriptive diagnostics, not verification of path-conditional model."
+}
